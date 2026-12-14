@@ -1,0 +1,9 @@
+model,"CPU forecasts, all leads (s)","CPU inference, fold 2 validation (s)",CPU epochs (best epoch),"GPU forecasts, all leads (s)","GPU inference, fold 2 validation (s)",GPU epochs (best epoch),tuning trials timed,"mean time per trial, CPU (s)","100 trials, CPU (h)",basis,"CPU refit vs frozen forecasts, largest difference (psu)","GPU refit vs frozen forecasts, largest difference (psu)"
+MLR,0.064,0.0017,none (no epochs),not applicable,not applicable,not applicable,0,no tuning,no tuning,"closed form, no settings tuned",0.000498,not run
+random forest,80.837,0.2686,none (no epochs),not applicable,not applicable,not applicable,5,73.7,2.05,upper bound: 5 sampled complete trials; pruned trials stop early,0.000499,not run
+XGBoost,1.158,0.0191,none (no epochs),0.874,0.0367,none (no epochs),5,5.1,0.14,upper bound: 5 sampled complete trials; pruned trials stop early,0.000498,2.074174
+DLinear,15.013,0.0106,37 (22),14.663,0.0009,37 (22),5,30.7,0.85,upper bound: 5 sampled complete trials; pruned trials stop early,0.0005,0.000499
+GRU,77.854,0.1248,43 (28),2.81,0.0022,41 (26),5,455.9,12.66,upper bound: 5 sampled complete trials; pruned trials stop early,2.827029,0.000499
+LSTM,45.744,0.0856,67 (52),3.751,0.002,51 (36),5,176.7,4.91,upper bound: 5 sampled complete trials; pruned trials stop early,3.762164,0.0005
+TCN,17.538,0.025,22 (7),2.252,0.0015,24 (9),5,69.7,1.94,upper bound: 5 sampled complete trials; pruned trials stop early,1.694013,0.0005
+Transformer,not completed (stop rule): above 24 min (lower bound),not completed (stop rule),not completed (stop rule),63.862,0.0597,122 (107),0,above 1925 (lower bound),over about 53 (lower bound),"lower bound, stop rule: the CPU warm up and timed fits (four fold 2 fits and one fold 1 fit) ran 105 minutes without finishing; per trial = fold 1 + fold 2 fit, with the fold 1 to fold 2 time ratio of the T4 (0.32)",not run,0.000499

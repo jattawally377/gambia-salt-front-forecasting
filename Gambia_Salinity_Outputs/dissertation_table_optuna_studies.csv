@@ -1,0 +1,28 @@
+study,file,trials,completed,pruned,best score,first trial,why it was run,kept
+dlinear_e2,dlinear_e2.db,100,57,43,1.0138947971461127,2026-11-19,"DLinear, first study under the lead weighted loss and baseline skip (main result)",kept (final)
+gru_e2_l0,gru_e2_l0.db,96,50,46,0.988435810370466,2026-11-19,"GRU, first study at lambda 0 (main result)",kept (final)
+lstm_e2_l0,lstm_e2_l0.db,96,58,38,0.9866668923108858,2026-11-20,"LSTM, first study at lambda 0 (main result)",kept (final)
+rf_common_nostart,rf_common_nostart.db,100,54,46,0.9924712097821822,2026-11-23,"random forest, without start (common inputs)",kept (final)
+tcn_e2_l0,tcn_e2_l0.db,96,32,64,0.9935956231960099,2026-11-23,"TCN, first study at lambda 0 (main result)",kept (final)
+transformer_e2_l0,transformer_e2_l0.db,96,33,63,0.9797026950939214,2026-11-24,"Transformer, first study at lambda 0 (main result)",kept (final)
+xgb_common_nostart,xgb_common_nostart.db,100,89,11,0.9309513364993698,2026-11-24,"XGBoost, without start (common inputs)",kept (final)
+transformer_e2_l0_w1,transformer_e2_l0_w1.db,13,11,2,0.9952374778689121,2026-11-24,"Transformer, edge rule study (stopped after runtime losses)",not completed
+rf_common,rf_common.db,100,83,17,1.0083359897728454,2026-11-23,"random forest, with damped persistence start (common inputs)",not kept: without start scored lower
+xgb_common,xgb_common.db,100,73,27,1.002771979690223,2026-11-23,"XGBoost, damped persistence as base margin (common inputs)",not kept: without start scored lower
+dlinear_e2_w1,dlinear_e2_w1.db,100,48,52,1.0007028237977766,2026-11-19,"DLinear, edge rule study (sensitivity)",sensitivity only
+gru_e2_l0_w1,gru_e2_l0_w1.db,96,33,63,0.9805037942946158,2026-11-20,"GRU, edge rule study (sensitivity)",sensitivity only
+lstm_e2_l0_w1,lstm_e2_l0_w1.db,96,43,53,0.9842771570532416,2026-11-20,"LSTM, edge rule study (sensitivity)",sensitivity only
+tcn_e2_l0_w1,tcn_e2_l0_w1.db,96,62,34,0.9909463953558577,2026-11-23,"TCN, edge rule study (sensitivity)",sensitivity only
+dlinear_deep,dlinear_deep.db,100,52,48,1.2247246679661896,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded
+dlinear_deep_w1,dlinear_deep_w1.db,101,63,37,1.166651572355868,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded
+dlinear_deep_w2,dlinear_deep_w2.db,100,73,27,1.167187569457486,2026-11-18,"earlier study, superseded (see the notebook step that made it)",superseded
+gru_l0,gru_l0.db,96,43,53,1.1462491658958043,2026-11-18,"earlier study, superseded (see the notebook step that made it)",superseded
+gru_l0_w1,gru_l0_w1.db,96,49,47,1.219057025500514,2026-11-19,"earlier study, superseded (see the notebook step that made it)",superseded
+rf,rf.db,100,55,45,0.9967223031868588,2026-11-06,"earlier study, superseded (see the notebook step that made it)",superseded
+smoke_gru_fold1,smoke_gru_fold1.db,5,5,0,1.2989816768090716,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded
+xgb,xgb.db,100,92,8,0.997147475323627,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded
+xgb,xgb_v1_replaced.db,100,85,15,0.9376245286355825,2026-11-06,"earlier study, superseded (see the notebook step that made it)",superseded
+xgb,xgb_v2_replaced.db,100,82,18,0.9396160100594635,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded
+xgb,xgb_v3_replaced.db,100,80,20,0.9394445344716716,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded
+xgb,xgb_v4_replaced.db,100,89,11,0.9360581323407893,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded
+xgb,xgb_v5_replaced.db,100,92,8,0.997147475323627,2026-11-14,"earlier study, superseded (see the notebook step that made it)",superseded

@@ -1,0 +1,209 @@
+rows,table,station,season,model,lead,n,RMSE,skill against damped persistence
+validation,station,Ballingho,,Damped persistence,1,729,0.47842956621336913,0.0
+validation,station,Bansang,,Damped persistence,1,391,0.00624909775155101,0.0
+validation,station,Kaur,,Damped persistence,1,704,0.319675360371217,0.0
+validation,station,Kuntaur,,Damped persistence,1,730,0.03230416422506866,0.0
+validation,station,Pakaliba,,Damped persistence,1,656,0.556216772401932,0.0
+validation,station,Tendaba,,Damped persistence,1,57,0.1166526432669358,0.0
+validation,station,Ballingho,,Damped persistence,7,729,1.6615163048403958,0.0
+validation,station,Bansang,,Damped persistence,7,379,0.015284553076273601,0.0
+validation,station,Kaur,,Damped persistence,7,698,1.5985638354069855,0.0
+validation,station,Kuntaur,,Damped persistence,7,730,0.31417110802097814,0.0
+validation,station,Pakaliba,,Damped persistence,7,656,1.5825075393762331,0.0
+validation,station,Tendaba,,Damped persistence,7,51,0.09289782171742854,0.0
+validation,station,Ballingho,,Damped persistence,14,729,2.6022606629747407,0.0
+validation,station,Bansang,,Damped persistence,14,365,0.02009207104839366,0.0
+validation,station,Kaur,,Damped persistence,14,691,2.162737725202858,0.0
+validation,station,Kuntaur,,Damped persistence,14,730,0.4005560838782046,0.0
+validation,station,Pakaliba,,Damped persistence,14,656,2.1297933750037044,0.0
+validation,station,Tendaba,,Damped persistence,14,44,0.43134131781255636,0.0
+validation,station,Ballingho,,Damped persistence,30,729,4.129343846657147,0.0
+validation,station,Bansang,,Damped persistence,30,333,0.026979141251746355,0.0
+validation,station,Kaur,,Damped persistence,30,685,2.30728447874244,0.0
+validation,station,Kuntaur,,Damped persistence,30,730,0.31600148617598695,0.0
+validation,station,Pakaliba,,Damped persistence,30,656,2.630046922214094,0.0
+validation,station,Tendaba,,Damped persistence,30,28,0.307083932483101,0.0
+validation,station,Ballingho,,GRU,1,729,0.48713408576926576,-0.01819394153415388
+validation,station,Bansang,,GRU,1,391,0.01262584367401477,-1.0204266561330502
+validation,station,Kaur,,GRU,1,704,0.3314956795854725,-0.03697600966345771
+validation,station,Kuntaur,,GRU,1,730,0.040953755384913366,-0.26775468015768866
+validation,station,Pakaliba,,GRU,1,656,0.5488762156994961,0.013197294771851165
+validation,station,Tendaba,,GRU,1,57,0.12072373716207203,-0.03489928544371157
+validation,station,Ballingho,,GRU,7,729,1.7139560365503244,-0.03156137051268115
+validation,station,Bansang,,GRU,7,379,0.041137575848574755,-1.69144774095051
+validation,station,Kaur,,GRU,7,698,1.6342158216724172,-0.022302510213084492
+validation,station,Kuntaur,,GRU,7,730,0.31567949685569235,-0.004801169796343929
+validation,station,Pakaliba,,GRU,7,656,1.3947724204368785,0.118631421505488
+validation,station,Tendaba,,GRU,7,51,0.10486794411584094,-0.12885256270940837
+validation,station,Ballingho,,GRU,14,729,2.6094786385975133,-0.0027737327491710317
+validation,station,Bansang,,GRU,14,365,0.04086537973166169,-1.0339057946407588
+validation,station,Kaur,,GRU,14,691,2.2264425169599047,-0.02945562516188649
+validation,station,Kuntaur,,GRU,14,730,0.4152481181325091,-0.036679094003654766
+validation,station,Pakaliba,,GRU,14,656,1.8388988753239064,0.1365834371981235
+validation,station,Tendaba,,GRU,14,44,0.4043184087023718,0.06264855230476118
+validation,station,Ballingho,,GRU,30,729,4.146598196897313,-0.004178472629285723
+validation,station,Bansang,,GRU,30,333,0.06856355502380246,-1.5413542404491603
+validation,station,Kaur,,GRU,30,685,2.3254860698762583,-0.007888750304313907
+validation,station,Kuntaur,,GRU,30,730,0.31108553911699705,0.015556721325836187
+validation,station,Pakaliba,,GRU,30,656,2.3820282555407024,0.09430199308558274
+validation,station,Tendaba,,GRU,30,28,0.25280591960277954,0.17675302136919335
+validation,station,Ballingho,,Random forest,1,729,0.5475453031129361,-0.14446376599715194
+validation,station,Bansang,,Random forest,1,391,0.01114157432879168,-0.7829092729468616
+validation,station,Kaur,,Random forest,1,704,0.3299928918777801,-0.03227502893742584
+validation,station,Kuntaur,,Random forest,1,730,0.03453101903663802,-0.06893398622092439
+validation,station,Pakaliba,,Random forest,1,656,0.5625721671682163,-0.011426111332169198
+validation,station,Tendaba,,Random forest,1,57,0.02377199893579648,0.7962155141105624
+validation,station,Ballingho,,Random forest,7,729,2.0198516945698275,-0.21566769383214268
+validation,station,Bansang,,Random forest,7,379,0.026280261133753192,-0.7194000375809719
+validation,station,Kaur,,Random forest,7,698,1.1884065534989228,0.25657860688662393
+validation,station,Kuntaur,,Random forest,7,730,0.17060782489872361,0.45695889741926354
+validation,station,Pakaliba,,Random forest,7,656,1.422316443706099,0.10122611847604568
+validation,station,Tendaba,,Random forest,7,51,0.04207304733064001,0.5471040488051971
+validation,station,Ballingho,,Random forest,14,729,2.682328398568211,-0.030768530121783266
+validation,station,Bansang,,Random forest,14,365,0.04511179576991621,-1.2452536456426104
+validation,station,Kaur,,Random forest,14,691,1.6468647925560211,0.23852773576530173
+validation,station,Kuntaur,,Random forest,14,730,0.2171690064433313,0.4578312121970791
+validation,station,Pakaliba,,Random forest,14,656,2.2747392700176867,-0.06805631791099476
+validation,station,Tendaba,,Random forest,14,44,0.036026294650889745,0.9164784518358027
+validation,station,Ballingho,,Random forest,30,729,2.9783619759966893,0.27873238785678234
+validation,station,Bansang,,Random forest,30,333,0.14963424441405748,-4.546293820763168
+validation,station,Kaur,,Random forest,30,685,2.6597550549760895,-0.15276424709698544
+validation,station,Kuntaur,,Random forest,30,730,0.3167454478282175,-0.0023542979535742248
+validation,station,Pakaliba,,Random forest,30,656,3.1074616734824776,-0.18152328281142371
+validation,station,Tendaba,,Random forest,30,28,0.06183308863614784,0.7986443376045064
+validation,station,Ballingho,,XGBoost,1,729,0.5317103398300468,-0.11136597187832575
+validation,station,Bansang,,XGBoost,1,391,0.0941031705264591,-14.05868115170753
+validation,station,Kaur,,XGBoost,1,704,0.3034574843518097,0.05073233045103831
+validation,station,Kuntaur,,XGBoost,1,730,0.0767991388828453,-1.3773758190359766
+validation,station,Pakaliba,,XGBoost,1,656,0.5916702419279722,-0.06374038196104759
+validation,station,Tendaba,,XGBoost,1,57,0.04191892305349593,0.6406517513917536
+validation,station,Ballingho,,XGBoost,7,729,1.4812520881565963,0.10849379940398218
+validation,station,Bansang,,XGBoost,7,379,0.24670293758463543,-15.14067067277194
+validation,station,Kaur,,XGBoost,7,698,1.2176152148101596,0.23830679273426614
+validation,station,Kuntaur,,XGBoost,7,730,0.18207991818906868,0.42044346682282874
+validation,station,Pakaliba,,XGBoost,7,656,1.6802610334421224,-0.06177126593938387
+validation,station,Tendaba,,XGBoost,7,51,0.3733515902562928,-3.018948812297591
+validation,station,Ballingho,,XGBoost,14,729,2.0041737511318463,0.2298335905977993
+validation,station,Bansang,,XGBoost,14,365,0.37215911828106574,-17.52268575920746
+validation,station,Kaur,,XGBoost,14,691,1.5208308979066711,0.29680289931409876
+validation,station,Kuntaur,,XGBoost,14,730,0.287422897803067,0.2824403139250221
+validation,station,Pakaliba,,XGBoost,14,656,2.348466815911642,-0.1026735473376883
+validation,station,Tendaba,,XGBoost,14,44,0.5818145681161497,-0.34884960955440625
+validation,station,Ballingho,,XGBoost,30,729,2.7675330994596026,0.32978865354116227
+validation,station,Bansang,,XGBoost,30,333,0.5318951531186434,-18.71505127444388
+validation,station,Kaur,,XGBoost,30,685,2.274677091335598,0.014132365430991167
+validation,station,Kuntaur,,XGBoost,30,730,0.4763745242808257,-0.5075072274043804
+validation,station,Pakaliba,,XGBoost,30,656,3.260162851731078,-0.2395835314552195
+validation,station,Tendaba,,XGBoost,30,28,0.8545788414537472,-1.7828836062621907
+validation,season,,high flow Aug-Oct,Damped persistence,1,862,0.1699066847782965,0.0
+validation,season,,low flow Nov-Jul,Damped persistence,1,2405,0.4171118306205448,0.0
+validation,season,,high flow Aug-Oct,Damped persistence,7,850,0.9037471931916885,0.0
+validation,season,,low flow Nov-Jul,Damped persistence,7,2393,1.418838569813908,0.0
+validation,season,,high flow Aug-Oct,Damped persistence,14,836,1.7595672973514476,0.0
+validation,season,,low flow Nov-Jul,Damped persistence,14,2379,1.9102924685330929,0.0
+validation,season,,high flow Aug-Oct,Damped persistence,30,804,2.9307146614421886,0.0
+validation,season,,low flow Nov-Jul,Damped persistence,30,2357,2.418371970190042,0.0
+validation,season,,high flow Aug-Oct,GRU,1,862,0.1735842532009277,-0.02164463645106074
+validation,season,,low flow Nov-Jul,GRU,1,2405,0.41994333416344837,-0.0067883558677563904
+validation,season,,high flow Aug-Oct,GRU,7,850,0.9034042559459092,0.0003794614781243988
+validation,season,,low flow Nov-Jul,GRU,7,2393,1.3957837414690095,0.016249084875048503
+validation,season,,high flow Aug-Oct,GRU,14,836,1.7104558416353497,0.027911098251270028
+validation,season,,low flow Nov-Jul,GRU,14,2379,1.8673403966767872,0.022484552791692924
+validation,season,,high flow Aug-Oct,GRU,30,804,2.87090069045129,0.020409346490751323
+validation,season,,low flow Nov-Jul,GRU,30,2357,2.385128122538633,0.013746374859280541
+validation,season,,high flow Aug-Oct,Random forest,1,862,0.24013274700710066,-0.41332136119564056
+validation,season,,low flow Nov-Jul,Random forest,1,2405,0.4345196330339055,-0.041734137311480346
+validation,season,,high flow Aug-Oct,Random forest,7,850,1.181211517541472,-0.30701542028571716
+validation,season,,low flow Nov-Jul,Random forest,7,2393,1.3125568413051079,0.07490755521450188
+validation,season,,high flow Aug-Oct,Random forest,14,836,1.8178431061082163,-0.03311939750442461
+validation,season,,low flow Nov-Jul,Random forest,14,2379,1.8091159335011098,0.05296389777931554
+validation,season,,high flow Aug-Oct,Random forest,30,804,2.19430930050854,0.25127159959382317
+validation,season,,low flow Nov-Jul,Random forest,30,2357,2.424654365623145,-0.002597778799350303
+validation,season,,high flow Aug-Oct,XGBoost,1,862,0.1719237975022621,-0.011871885597659837
+validation,season,,low flow Nov-Jul,XGBoost,1,2405,0.4481268450678255,-0.07435659257408056
+validation,season,,high flow Aug-Oct,XGBoost,7,850,0.7683860495482241,0.14977766422202732
+validation,season,,low flow Nov-Jul,XGBoost,7,2393,1.2991596086804356,0.08434994909193183
+validation,season,,high flow Aug-Oct,XGBoost,14,836,1.4056310854752168,0.20114957376679254
+validation,season,,low flow Nov-Jul,XGBoost,14,2379,1.6679402578493059,0.12686654775427575
+validation,season,,high flow Aug-Oct,XGBoost,30,804,2.2614499004750437,0.22836230690496606
+validation,season,,low flow Nov-Jul,XGBoost,30,2357,2.281506193357538,0.056594179274145784
+test set 1,station,Ballingho,,Damped persistence,1,354,0.5851614634752051,0.0
+test set 1,station,Kaur,,Damped persistence,1,356,0.3004960119728788,0.0
+test set 1,station,Kuntaur,,Damped persistence,1,307,0.0951024465002316,0.0
+test set 1,station,Ballingho,,Damped persistence,7,342,1.6483410041131996,0.0
+test set 1,station,Kaur,,Damped persistence,7,344,1.2165399344899903,0.0
+test set 1,station,Kuntaur,,Damped persistence,7,295,0.2918087299317233,0.0
+test set 1,station,Ballingho,,Damped persistence,14,328,2.2680786681822283,0.0
+test set 1,station,Kaur,,Damped persistence,14,330,2.5008800029126736,0.0
+test set 1,station,Kuntaur,,Damped persistence,14,281,0.3722182968056571,0.0
+test set 1,station,Ballingho,,Damped persistence,30,300,3.3779195548139382,0.0
+test set 1,station,Kaur,,Damped persistence,30,303,3.4528589012324584,0.0
+test set 1,station,Kuntaur,,Damped persistence,30,249,0.396886046176181,0.0
+test set 1,station,Ballingho,,GRU,1,354,0.5873285261830132,-0.0037033585481487
+test set 1,station,Kaur,,GRU,1,356,0.3012867057154405,-0.0026312952953035
+test set 1,station,Kuntaur,,GRU,1,307,0.0989216464024053,-0.0401587976200419
+test set 1,station,Ballingho,,GRU,7,342,1.6555959708003865,-0.0044013748787921
+test set 1,station,Kaur,,GRU,7,344,1.215110874375132,0.0011746923174023
+test set 1,station,Kuntaur,,GRU,7,295,0.2827122963051424,0.0311725890747315
+test set 1,station,Ballingho,,GRU,14,328,2.2373217698923087,0.0135607722612945
+test set 1,station,Kaur,,GRU,14,330,2.499509492279916,0.0005480113524686
+test set 1,station,Kuntaur,,GRU,14,281,0.3631486047176446,0.0243665939204166
+test set 1,station,Ballingho,,GRU,30,300,3.150689857895382,0.0672691262273332
+test set 1,station,Kaur,,GRU,30,303,3.448778292219972,0.0011818058974347
+test set 1,station,Kuntaur,,GRU,30,249,0.3902739541750323,0.0166599256004419
+test set 1,station,Ballingho,,Random forest,1,354,0.674124005107559,-0.1520307593463448
+test set 1,station,Kaur,,Random forest,1,356,0.321255621936259,-0.0690844774514143
+test set 1,station,Kuntaur,,Random forest,1,307,0.1035819874334358,-0.0891621745312676
+test set 1,station,Ballingho,,Random forest,7,342,1.6792901727821168,-0.0187759502382625
+test set 1,station,Kaur,,Random forest,7,344,0.9417374063217012,0.2258886209793801
+test set 1,station,Kuntaur,,Random forest,7,295,0.4235514554691988,-0.4514694456478407
+test set 1,station,Ballingho,,Random forest,14,328,1.910033537835284,0.1578627476065028
+test set 1,station,Kaur,,Random forest,14,330,1.3858811103882152,0.4458426198881451
+test set 1,station,Kuntaur,,Random forest,14,281,0.349262731213218,0.0616723191456241
+test set 1,station,Ballingho,,Random forest,30,300,3.480760080114495,-0.0304449302689866
+test set 1,station,Kaur,,Random forest,30,303,2.465504595656109,0.2859526942221485
+test set 1,station,Kuntaur,,Random forest,30,249,0.4008015070848789,-0.0098654536898477
+test set 1,station,Ballingho,,XGBoost,1,354,0.7667573781828253,-0.3103347127972908
+test set 1,station,Kaur,,XGBoost,1,356,0.386336463237023,-0.2856625307622775
+test set 1,station,Kuntaur,,XGBoost,1,307,0.2445834072980831,-1.5717888056380065
+test set 1,station,Ballingho,,XGBoost,7,342,1.810021263283607,-0.0980866572917602
+test set 1,station,Kaur,,XGBoost,7,344,1.1381100669747397,0.0644696201840105
+test set 1,station,Kuntaur,,XGBoost,7,295,0.3804787347611473,-0.3038634411320415
+test set 1,station,Ballingho,,XGBoost,14,328,2.1365258386394417,0.0580018812346666
+test set 1,station,Kaur,,XGBoost,14,330,1.997580543845511,0.2012489437641911
+test set 1,station,Kuntaur,,XGBoost,14,281,0.3938829235777476,-0.0582040887243164
+test set 1,station,Ballingho,,XGBoost,30,300,2.9677090884357464,0.121438790865695
+test set 1,station,Kaur,,XGBoost,30,303,1.7565158210147818,0.4912865334903162
+test set 1,station,Kuntaur,,XGBoost,30,249,0.5383843822924703,-0.3565213175911883
+test set 1,season,,high flow Aug-Oct,Damped persistence,1,198,0.370118718082335,0.0
+test set 1,season,,low flow Nov-Jul,Damped persistence,1,819,0.396895194546346,0.0
+test set 1,season,,high flow Aug-Oct,Damped persistence,7,198,1.6332302272292487,0.0
+test set 1,season,,low flow Nov-Jul,Damped persistence,7,783,1.0929354605145418,0.0
+test set 1,season,,high flow Aug-Oct,Damped persistence,14,198,2.44092028278308,0.0
+test set 1,season,,low flow Nov-Jul,Damped persistence,14,741,1.876940453828253,0.0
+test set 1,season,,high flow Aug-Oct,Damped persistence,30,198,3.023948562420865,0.0
+test set 1,season,,low flow Nov-Jul,Damped persistence,30,654,2.8371166232599108,0.0
+test set 1,season,,high flow Aug-Oct,GRU,1,198,0.3611503157647749,0.0242311503833886
+test set 1,season,,low flow Nov-Jul,GRU,1,819,0.4008667702606689,-0.0100066107347622
+test set 1,season,,high flow Aug-Oct,GRU,7,198,1.6005430163840992,0.0200138414659413
+test set 1,season,,low flow Nov-Jul,GRU,7,783,1.108247000147223,-0.0140095551712384
+test set 1,season,,high flow Aug-Oct,GRU,14,198,2.3658311826802723,0.0307626187681935
+test set 1,season,,low flow Nov-Jul,GRU,14,741,1.8847891324787045,-0.0041816343371166
+test set 1,season,,high flow Aug-Oct,GRU,30,198,2.8219649474733006,0.066794659624059
+test set 1,season,,low flow Nov-Jul,GRU,30,654,2.7769016591907554,0.0212240003020979
+test set 1,season,,high flow Aug-Oct,Random forest,1,198,0.3814566943286865,-0.0306333500372422
+test set 1,season,,low flow Nov-Jul,Random forest,1,819,0.4584000622463881,-0.1549650097687442
+test set 1,season,,high flow Aug-Oct,Random forest,7,198,1.3965047313483223,0.1449431267767605
+test set 1,season,,low flow Nov-Jul,Random forest,7,783,1.0935229480700526,-0.0005375317909752
+test set 1,season,,high flow Aug-Oct,Random forest,14,198,1.535228220866335,0.3710453259391559
+test set 1,season,,low flow Nov-Jul,Random forest,14,741,1.3735721804969785,0.2681855315679261
+test set 1,season,,high flow Aug-Oct,Random forest,30,198,2.178740237461025,0.2795048617768804
+test set 1,season,,low flow Nov-Jul,Random forest,30,654,2.64536669166958,0.067586200023743
+test set 1,season,,high flow Aug-Oct,XGBoost,1,198,0.4838437312795586,-0.3072663111621523
+test set 1,season,,low flow Nov-Jul,XGBoost,1,819,0.5336880460947445,-0.3446573640296999
+test set 1,season,,high flow Aug-Oct,XGBoost,7,198,1.6539714482095795,-0.0126995083941827
+test set 1,season,,low flow Nov-Jul,XGBoost,7,783,1.1673977863172706,-0.0681305790624386
+test set 1,season,,high flow Aug-Oct,XGBoost,14,198,1.902907237527625,0.2204140172255132
+test set 1,season,,low flow Nov-Jul,XGBoost,14,741,1.699674557506979,0.0944440703804525
+test set 1,season,,high flow Aug-Oct,XGBoost,30,198,1.9077334607441905,0.3691250292905355
+test set 1,season,,low flow Nov-Jul,XGBoost,30,654,2.1161291340757784,0.2541268424685698

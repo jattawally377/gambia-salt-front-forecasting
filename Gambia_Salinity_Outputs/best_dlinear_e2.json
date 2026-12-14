@@ -1,0 +1,1 @@
+{"kept_study": 2, "setting": {"kernel": 11, "lr": 0.0032747428040968795, "wd": 2.9782005531071967, "batch": 32, "window": 15}, "widened": ["wd: (1e-06, 1.0) to (1e-06, 3.0)"], "skip": true}

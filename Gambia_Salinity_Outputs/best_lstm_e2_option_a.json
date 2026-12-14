@@ -1,0 +1,1 @@
+{"setting": {"lr": 0.009566126046280238, "wd": 0.0001057833146462279, "dropout": 0.4291583541581895, "batch": 256, "window": 90, "head": 47, "layers": 1, "hidden": 16}, "lambda": 0.01, "penalty": "option A (lead weighted)"}

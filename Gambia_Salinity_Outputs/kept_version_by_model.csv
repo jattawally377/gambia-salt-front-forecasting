@@ -1,0 +1,5 @@
+model,tuning score with start,tuning score without start,kept,why
+MLR,1.0308660409788362,1.2011891011687508,with start,lower tuning score (mean RMSE relative to the strongest baseline over both folds and four leads)
+random forest,1.0083359897728454,0.9924712097821822,without start,lower tuning score (mean RMSE relative to the strongest baseline over both folds and four leads)
+XGBoost,1.002771979690223,0.9309513364993698,without start,lower tuning score (mean RMSE relative to the strongest baseline over both folds and four leads)
+networks (Step 33b test),1.0621,1.1723,with start,lower tuning score (mean RMSE relative to the strongest baseline over both folds and four leads)

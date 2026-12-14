@@ -1,0 +1,8 @@
+CPU runtime: Colab CPU runtime, Intel(R) Xeon(R) CPU @ 2.20GHz, 2 logical CPUs, 12.7 GB RAM; threads: PyTorch 2, XGBoost n_jobs 2, random forest n_jobs -1 (2); torch 2.14.1+cpu, xgboost 3.4.1.
+GPU runtime: Colab T4 GPU runtime, Tesla T4, host Intel(R) Xeon(R) CPU @ 2.00GHz, 2 logical CPUs, 12.7 GB RAM; torch 2.14.1+cu130, xgboost 3.4.1.
+Times: time.perf_counter(); median of three repeats on fold 2 after one discarded warm up run; preprocessing not timed for any model.
+Networks on the T4: torch.cuda.synchronize() before reading the clock at the start and at the end of every fit and inference.
+XGBoost on the T4 (device cuda): torch.cuda.synchronize() was not called; XGBoost's fit and predict calls block until they finish, so the clock is read after the work is done.
+Tuning cost: mean over five sampled complete trials (both folds, all four leads), times 100; an upper bound, because pruned trials stop early. Transformer: a lower bound instead (stop rule), see its basis column.
+Peak memory was not recorded.
+Reproduction (fold 2, seed 42, tolerance 0.001 psu): each model reproduces on the hardware it was frozen on (networks: T4; MLR, random forest, XGBoost: CPU), largest difference 0.0005 psu (rounding of the saved files). Networks refitted on the CPU differ by up to 3.8 psu (DLinear reproduces); XGBoost on the T4 by up to 2.07 psu.

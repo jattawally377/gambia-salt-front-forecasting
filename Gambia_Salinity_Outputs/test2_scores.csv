@@ -1,0 +1,449 @@
+model,lead,n,RMSE,MAE,bias (mean error),target,rows,table,station
+Climatology (development),1,158,2.7991943349608333,1.2057396839130992,0.0033048189279670883,"PSS-78, main",common rows,lead,
+Climatology (development),7,158,2.8003658198525105,1.2073483676306227,0.002808067030274597,"PSS-78, main",common rows,lead,
+Climatology (development),14,158,2.796702148509584,1.2083436308203905,0.0035015671306275558,"PSS-78, main",common rows,lead,
+Climatology (development),30,158,2.757468261896596,1.2035962923450603,0.009385301831002002,"PSS-78, main",common rows,lead,
+"GRU, no salinity inputs",1,158,2.8841359220492806,1.2354538900100385,0.10049404825205842,"PSS-78, main",common rows,lead,
+"GRU, no salinity inputs",7,158,2.914759808245502,1.2645768319529536,0.08489284140857653,"PSS-78, main",common rows,lead,
+"GRU, no salinity inputs",14,158,3.0040166129676784,1.3003324443071738,0.1689090264369725,"PSS-78, main",common rows,lead,
+"GRU, no salinity inputs",30,158,2.9659675581067337,1.2885805364249228,0.09015221143758453,"PSS-78, main",common rows,lead,
+Persistence (previous visit),1,158,3.9443955363145866,1.3750815571771542,-0.03776130771501814,"PSS-78, main",common rows,lead,
+Persistence (previous visit),7,158,3.9784323692887518,1.4129438853637135,-0.10635029455153397,"PSS-78, main",common rows,lead,
+Persistence (previous visit),14,158,4.122528784713935,1.5626030428970232,0.01925156367005958,"PSS-78, main",common rows,lead,
+Persistence (previous visit),30,158,4.8880899850487,2.013613080790915,-0.028709521698044912,"PSS-78, main",common rows,lead,
+"XGBoost, no salinity inputs",1,158,2.2885147866973483,1.2549484668672712,0.22441587374655772,"PSS-78, main",common rows,lead,
+"XGBoost, no salinity inputs",7,158,2.504946247992595,1.348393610947238,0.15187605576263652,"PSS-78, main",common rows,lead,
+"XGBoost, no salinity inputs",14,158,2.6302179806364325,1.3984768385941921,0.129378732765794,"PSS-78, main",common rows,lead,
+"XGBoost, no salinity inputs",30,158,2.6164645432569236,1.3641811607537666,0.07093851512508333,"PSS-78, main",common rows,lead,
+Climatology (development),1,28,6.2063356280719635,4.616708186586431,-0.014731494807193395,"PSS-78, main",common rows,station,Ballingho
+Climatology (development),1,29,0.04922226040055502,0.04429287150618292,0.04429287150618292,"PSS-78, main",common rows,station,Bansang
+Climatology (development),1,22,0.007405434905624535,0.00670817142791616,0.005731012247591664,"PSS-78, main",common rows,station,Basse
+Climatology (development),1,28,1.131617167580862,0.720173891975865,0.14321148261246935,"PSS-78, main",common rows,station,Kaur
+Climatology (development),1,26,0.1185133028638721,0.04962671480512551,0.031048706772769177,"PSS-78, main",common rows,station,Kuntaur
+Climatology (development),1,25,2.219857107870586,1.5340721691399475,-0.21172480748589004,"PSS-78, main",common rows,station,Pakaliba
+Climatology (development),7,28,6.206205840727854,4.611905717951582,0.00979066007758376,"PSS-78, main",common rows,station,Ballingho
+Climatology (development),7,29,0.04922226040055502,0.04429287150618292,0.04429287150618292,"PSS-78, main",common rows,station,Bansang
+Climatology (development),7,22,0.007405434905624535,0.00670817142791616,0.005731012247591664,"PSS-78, main",common rows,station,Basse
+Climatology (development),7,28,1.14860259075591,0.7346097737103546,0.11636595297211631,"PSS-78, main",common rows,station,Kaur
+Climatology (development),7,26,0.11804215469407942,0.04902811713507841,0.03053207959279651,"PSS-78, main",common rows,station,Kuntaur
+Climatology (development),7,25,2.219857107870586,1.5340721691399475,-0.21172480748589004,"PSS-78, main",common rows,station,Pakaliba
+Climatology (development),14,28,6.193069635798195,4.59936205560946,0.045902119894504496,"PSS-78, main",common rows,station,Ballingho
+Climatology (development),14,29,0.04922226040055502,0.04429287150618292,0.04429287150618292,"PSS-78, main",common rows,station,Bansang
+Climatology (development),14,22,0.007405434905624535,0.00670817142791616,0.005731012247591664,"PSS-78, main",common rows,station,Basse
+Climatology (development),14,28,1.169012486168531,0.7533751847120193,0.08477343581018275,"PSS-78, main",common rows,station,Kaur
+Climatology (development),14,26,0.117428132517639,0.04837591027031414,0.02987987272803225,"PSS-78, main",common rows,station,Kuntaur
+Climatology (development),14,25,2.219857107870586,1.5340721691399475,-0.21172480748589004,"PSS-78, main",common rows,station,Pakaliba
+Climatology (development),30,28,6.07218341357167,4.507802856352716,0.1461983671983887,"PSS-78, main",common rows,station,Ballingho
+Climatology (development),30,29,0.04922226040055502,0.04429287150618292,0.04429287150618292,"PSS-78, main",common rows,station,Bansang
+Climatology (development),30,22,0.007405434905624535,0.00670817142791616,0.005731012247591664,"PSS-78, main",common rows,station,Basse
+Climatology (development),30,28,1.2726286769682063,0.8176662109613712,0.017198642704670038,"PSS-78, main",common rows,station,Kaur
+Climatology (development),30,26,0.11771209125022256,0.048892424312804834,0.030396386770522938,"PSS-78, main",common rows,station,Kuntaur
+Climatology (development),30,25,2.219857107870586,1.5340721691399475,-0.21172480748589004,"PSS-78, main",common rows,station,Pakaliba
+"GRU, no salinity inputs",1,28,6.4177695672134245,4.814689206644558,0.5937762519858857,"PSS-78, main",common rows,station,Ballingho
+"GRU, no salinity inputs",1,29,0.030039727464264348,0.017610270019146227,0.014076510170994205,"PSS-78, main",common rows,station,Bansang
+"GRU, no salinity inputs",1,22,0.0202936000310332,0.014626311963720924,0.0015855721298426067,"PSS-78, main",common rows,station,Basse
+"GRU, no salinity inputs",1,28,1.135373011545567,0.7048755523142644,0.11812131675996085,"PSS-78, main",common rows,station,Kaur
+"GRU, no salinity inputs",1,26,0.11640346064937351,0.0599180298697612,0.01429724114367639,"PSS-78, main",common rows,station,Kuntaur
+"GRU, no salinity inputs",1,25,2.2319760994298385,1.530542236014725,-0.19479607810437724,"PSS-78, main",common rows,station,Pakaliba
+"GRU, no salinity inputs",7,28,6.500971317661592,4.874642681217284,0.4370448784884678,"PSS-78, main",common rows,station,Ballingho
+"GRU, no salinity inputs",7,29,0.0369193731865705,0.027340054339348815,0.02418779117698101,"PSS-78, main",common rows,station,Bansang
+"GRU, no salinity inputs",7,22,0.013024758297943806,0.010982234235192087,0.0005272169549685666,"PSS-78, main",common rows,station,Basse
+"GRU, no salinity inputs",7,28,1.157951891209582,0.7724350040254476,0.12190695273661387,"PSS-78, main",common rows,station,Kaur
+"GRU, no salinity inputs",7,26,0.1005657278831832,0.05137633102306286,0.023527561754212226,"PSS-78, main",common rows,station,Kuntaur
+"GRU, no salinity inputs",7,25,2.2012418321134204,1.5725883570462067,-0.14249374617993876,"PSS-78, main",common rows,station,Pakaliba
+"GRU, no salinity inputs",14,28,6.715847410277747,5.070489962177347,0.7407334748903635,"PSS-78, main",common rows,station,Ballingho
+"GRU, no salinity inputs",14,29,0.03177131463424105,0.025863495606870558,0.025863495606870558,"PSS-78, main",common rows,station,Bansang
+"GRU, no salinity inputs",14,22,0.019608346665627777,0.011864525279962256,0.009291963310454076,"PSS-78, main",common rows,station,Basse
+"GRU, no salinity inputs",14,28,1.1290428383238198,0.7130843490562379,0.15427233977613902,"PSS-78, main",common rows,station,Kaur
+"GRU, no salinity inputs",14,26,0.15174726335540267,0.06688306277196235,0.03871338346608601,"PSS-78, main",common rows,station,Kuntaur
+"GRU, no salinity inputs",14,25,2.250406377344539,1.6304969970065428,-0.013341966766715485,"PSS-78, main",common rows,station,Pakaliba
+"GRU, no salinity inputs",30,28,6.602106116758686,4.924119016945092,0.37834060018968113,"PSS-78, main",common rows,station,Ballingho
+"GRU, no salinity inputs",30,29,0.05260527060284929,0.04193349964564019,0.04193349964564019,"PSS-78, main",common rows,station,Bansang
+"GRU, no salinity inputs",30,22,0.031000550897854303,0.021658424581704864,0.021658424581704864,"PSS-78, main",common rows,station,Basse
+"GRU, no salinity inputs",30,28,1.2723724059587467,0.834174025936328,0.08705639400490892,"PSS-78, main",common rows,station,Kaur
+"GRU, no salinity inputs",30,26,0.12965754387878237,0.07341654495393016,0.05504898133681416,"PSS-78, main",common rows,station,Kuntaur
+"GRU, no salinity inputs",30,25,2.2234489499939163,1.5504853022053902,-0.07643587102353616,"PSS-78, main",common rows,station,Pakaliba
+Persistence (previous visit),1,28,7.768133306070899,3.8721565993454967,0.0002619197199600294,"PSS-78, main",common rows,station,Ballingho
+Persistence (previous visit),1,29,0.004324247218663378,0.002869084125498065,-0.00031071046641005176,"PSS-78, main",common rows,station,Bansang
+Persistence (previous visit),1,22,0.005449550349795789,0.0033125173421776903,0.00019088712861090333,"PSS-78, main",common rows,station,Basse
+Persistence (previous visit),1,28,2.748044781026955,1.249957942947536,-0.16488404086767847,"PSS-78, main",common rows,station,Kaur
+Persistence (previous visit),1,26,0.28306510738973395,0.10535600460062712,-0.0038231567583470465,"PSS-78, main",common rows,station,Kuntaur
+Persistence (previous visit),1,25,4.711865610707581,2.83793375636007,-0.05010616257693093,"PSS-78, main",common rows,station,Pakaliba
+Persistence (previous visit),7,28,7.656940545850073,3.7854635267259766,-0.08643115289955985,"PSS-78, main",common rows,station,Ballingho
+Persistence (previous visit),7,29,0.004324247218663378,0.002869084125498065,-0.00031071046641005176,"PSS-78, main",common rows,station,Bansang
+Persistence (previous visit),7,22,0.005449550349795789,0.0033125173421776903,0.00019088712861090333,"PSS-78, main",common rows,station,Basse
+Persistence (previous visit),7,28,2.748044781026955,1.249957942947536,-0.16488404086767847,"PSS-78, main",common rows,station,Kaur
+Persistence (previous visit),7,26,0.28306510738973395,0.10535600460062712,-0.0038231567583470465,"PSS-78, main",common rows,station,Kuntaur
+Persistence (previous visit),7,25,5.082022670869238,3.1743199118329875,-0.38649231804984857,"PSS-78, main",common rows,station,Pakaliba
+Persistence (previous visit),14,28,7.927002639390071,4.2249477697938795,0.2381277383815255,"PSS-78, main",common rows,station,Ballingho
+Persistence (previous visit),14,29,0.004617577082643789,0.0032237605142342064,-0.0003854858722966101,"PSS-78, main",common rows,station,Bansang
+Persistence (previous visit),14,22,0.005438329092324016,0.0032098762996222692,0.00023843699727476577,"PSS-78, main",common rows,station,Basse
+Persistence (previous visit),14,28,3.0619370019132335,1.4852508201970822,0.111646318661509,"PSS-78, main",common rows,station,Kaur
+Persistence (previous visit),14,26,0.34513084760831375,0.1414065951421231,-0.034496793105425805,"PSS-78, main",common rows,station,Kuntaur
+Persistence (previous visit),14,25,5.138836465801223,3.3266016980313218,-0.2339630576095165,"PSS-78, main",common rows,station,Pakaliba
+Persistence (previous visit),30,28,9.2182892471791,5.425771298249187,-0.0027229921212458606,"PSS-78, main",common rows,station,Ballingho
+Persistence (previous visit),30,29,0.004663549108301469,0.003488455059116677,-0.00045808812642609707,"PSS-78, main",common rows,station,Bansang
+Persistence (previous visit),30,22,0.005552198834688401,0.0034785312838186877,-0.0003433026008448494,"PSS-78, main",common rows,station,Basse
+Persistence (previous visit),30,28,3.629411053003454,2.001040392553446,0.09315517806819115,"PSS-78, main",common rows,station,Kaur
+Persistence (previous visit),30,26,0.34580229409104984,0.14785227295891337,-0.027957741125736714,"PSS-78, main",common rows,station,Kuntaur
+Persistence (previous visit),30,25,6.399578428280513,4.247131497624028,-0.2528186861060586,"PSS-78, main",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",1,28,4.667292250415624,3.808668570312171,0.5238358318521589,"PSS-78, main",common rows,station,Ballingho
+"XGBoost, no salinity inputs",1,29,0.7165610195308684,0.3828587910219983,0.36689958527074606,"PSS-78, main",common rows,station,Bansang
+"XGBoost, no salinity inputs",1,22,0.17317104916610104,0.08539571820878746,0.05850543657221141,"PSS-78, main",common rows,station,Basse
+"XGBoost, no salinity inputs",1,28,1.450099635743667,0.9880478384467667,0.1396063707273792,"PSS-78, main",common rows,station,Kaur
+"XGBoost, no salinity inputs",1,26,0.5170116155258341,0.27208601469866806,0.2440308657825227,"PSS-78, main",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",1,25,2.3338733929415016,1.7567180478952786,-0.055627348322272736,"PSS-78, main",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",7,28,5.184889820243445,4.127093682260877,0.25176367416265555,"PSS-78, main",common rows,station,Ballingho
+"XGBoost, no salinity inputs",7,29,0.8156976883682775,0.4369585780486421,0.4209993722973897,"PSS-78, main",common rows,station,Bansang
+"XGBoost, no salinity inputs",7,22,0.2528188808700807,0.10678468966164915,0.08027651046390803,"PSS-78, main",common rows,station,Basse
+"XGBoost, no salinity inputs",7,28,1.5094685743357674,1.077574689437182,0.08378239269073719,"PSS-78, main",common rows,station,Kaur
+"XGBoost, no salinity inputs",7,26,0.5425976373071615,0.28005206843057673,0.25796936768960543,"PSS-78, main",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",7,25,2.4209981734646906,1.800522416278244,-0.24324566592633767,"PSS-78, main",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",14,28,5.483827444157785,4.310841348483585,0.15389327318892687,"PSS-78, main",common rows,station,Ballingho
+"XGBoost, no salinity inputs",14,29,0.7783492762378359,0.42209740379971256,0.40613819804846013,"PSS-78, main",common rows,station,Bansang
+"XGBoost, no salinity inputs",14,22,0.2784073424311805,0.10432426525409498,0.07428905151687804,"PSS-78, main",common rows,station,Basse
+"XGBoost, no salinity inputs",14,28,1.6173342860580049,1.163529176985119,0.12129148016389125,"PSS-78, main",common rows,station,Kaur
+"XGBoost, no salinity inputs",14,26,0.5075790549309228,0.27390549879195353,0.25015034092727234,"PSS-78, main",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",14,25,2.4642308475178507,1.840778570815445,-0.2871843623107676,"PSS-78, main",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",30,28,5.310703062249712,4.132278379674698,0.1856205531244912,"PSS-78, main",common rows,station,Ballingho
+"XGBoost, no salinity inputs",30,29,0.5563825331740984,0.29778719333494236,0.27936557153256475,"PSS-78, main",common rows,station,Bansang
+"XGBoost, no salinity inputs",30,22,0.38796594560350306,0.12714928576488507,0.09528957416079842,"PSS-78, main",common rows,station,Basse
+"XGBoost, no salinity inputs",30,28,1.682032041326998,1.1593866567892483,-0.0908436735256635,"PSS-78, main",common rows,station,Kaur
+"XGBoost, no salinity inputs",30,26,0.43248682679917627,0.22455281671676708,0.14809112458573126,"PSS-78, main",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",30,25,2.7969976475447473,2.004100649997117,-0.21975234736859842,"PSS-78, main",common rows,station,Pakaliba
+Climatology (development),1,164,2.7694389912422968,1.1924384152759968,0.033995069741540214,"PSS-78, main",all rows with a forecast,lead,
+Climatology (development),7,164,2.770579746848515,1.193988244711172,0.0335164916937633,"PSS-78, main",all rows with a forecast,lead,
+Climatology (development),14,164,2.7670122025323964,1.1949470958330215,0.0341846198392253,"PSS-78, main",all rows with a forecast,lead,
+Climatology (development),30,164,2.7288124185864757,1.1903734404726423,0.03985309595300065,"PSS-78, main",all rows with a forecast,lead,
+"GRU, no salinity inputs",1,169,2.853652283981148,1.270340551196548,0.20925383523346605,"PSS-78, main",all rows with a forecast,lead,
+"GRU, no salinity inputs",7,169,2.885114881266794,1.2994516297515717,0.19592860612128593,"PSS-78, main",all rows with a forecast,lead,
+"GRU, no salinity inputs",14,169,2.9727760909091767,1.3356256466029204,0.27784517309113477,"PSS-78, main",all rows with a forecast,lead,
+"GRU, no salinity inputs",30,169,2.935681999554034,1.3240031544627893,0.20357903997758547,"PSS-78, main",all rows with a forecast,lead,
+Persistence (previous visit),1,163,3.8834275409494587,1.3329964396457752,-0.03666462954827957,"PSS-78, main",all rows with a forecast,lead,
+Persistence (previous visit),7,163,3.916938270165608,1.3696973467223175,-0.10314965973336851,"PSS-78, main",all rows with a forecast,lead,
+Persistence (previous visit),14,163,4.058807453703849,1.514806040820019,0.018559072483498838,"PSS-78, main",all rows with a forecast,lead,
+Persistence (previous visit),30,163,4.812535450823014,1.9519901226730216,-0.027939521645121222,"PSS-78, main",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",1,169,2.2673007598378816,1.2582129360554855,0.29422409195770105,"PSS-78, main",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",7,169,2.474854056770538,1.3508773389862343,0.23170728775179705,"PSS-78, main",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",14,169,2.5893328447459822,1.395440454072733,0.20841403004705397,"PSS-78, main",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",30,169,2.5609135293656196,1.3357897042372564,0.12619027850480188,"PSS-78, main",all rows with a forecast,lead,
+Climatology (development),1,29,6.153542155301936,4.610155493773423,0.1384206289795788,"PSS-78, main",all rows with a forecast,station,Ballingho
+Climatology (development),1,30,0.04987211132895157,0.045016121221150104,0.045016121221150104,"PSS-78, main",all rows with a forecast,station,Bansang
+Climatology (development),1,23,0.007567926721145081,0.006874172050919185,0.00593949805234793,"PSS-78, main",all rows with a forecast,station,Basse
+Climatology (development),1,29,1.1119758274669116,0.6971017657159129,0.14003461184780683,"PSS-78, main",all rows with a forecast,station,Kaur
+Climatology (development),1,27,0.11632482791329546,0.04827030377698271,0.030380370116195123,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Climatology (development),1,26,2.17883252235303,1.4937519917034066,-0.1848989473598986,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Climatology (development),7,29,6.153415768310616,4.605518627505293,0.162097192316605,"PSS-78, main",all rows with a forecast,station,Ballingho
+Climatology (development),7,30,0.04987211132895157,0.045016121221150104,0.045016121221150104,"PSS-78, main",all rows with a forecast,station,Bansang
+Climatology (development),7,23,0.007567926721145081,0.006874172050919185,0.00593949805234793,"PSS-78, main",all rows with a forecast,station,Basse
+Climatology (development),7,29,1.128665231147252,0.7110398584250753,0.11411479012608662,"PSS-78, main",all rows with a forecast,station,Kaur
+Climatology (development),7,27,0.11586259445944697,0.04769387639101142,0.02988287727622145,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Climatology (development),7,26,2.17883252235303,1.4937519917034066,-0.1848989473598986,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Climatology (development),14,29,6.140623968775843,4.593407505243934,0.19696342938121814,"PSS-78, main",all rows with a forecast,station,Ballingho
+Climatology (development),14,30,0.04987211132895157,0.045016121221150104,0.045016121221150104,"PSS-78, main",all rows with a forecast,station,Bansang
+Climatology (development),14,23,0.007567926721145081,0.006874172050919185,0.00593949805234793,"PSS-78, main",all rows with a forecast,station,Basse
+Climatology (development),14,29,1.1487194488552126,0.7291581862887514,0.08361167010766798,"PSS-78, main",all rows with a forecast,station,Kaur
+Climatology (development),14,27,0.11526019164824668,0.04706582533605323,0.029254826221263266,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Climatology (development),14,26,2.17883252235303,1.4937519917034066,-0.1848989473598986,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Climatology (development),30,29,6.022930367351805,4.505005519754663,0.2938011853987615,"PSS-78, main",all rows with a forecast,station,Ballingho
+Climatology (development),30,30,0.04987211132895157,0.045016121221150104,0.045016121221150104,"PSS-78, main",all rows with a forecast,station,Bansang
+Climatology (development),30,23,0.007567926721145081,0.006874172050919185,0.00593949805234793,"PSS-78, main",all rows with a forecast,station,Basse
+Climatology (development),30,29,1.25053029273844,0.7912322805984707,0.01836704228165573,"PSS-78, main",all rows with a forecast,station,Kaur
+Climatology (development),30,27,0.11553877674316368,0.047563209228822054,0.029752210114032084,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Climatology (development),30,26,2.17883252235303,1.4937519917034066,-0.1848989473598986,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",1,29,6.356615336192868,4.797112588707302,0.7217483566230676,"PSS-78, main",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",1,30,0.03079569579094762,0.018615629910639978,0.01519966205742636,"PSS-78, main",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",1,28,1.2429034019037042,0.5373921805320702,0.5271458849483086,"PSS-78, main",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",1,29,1.1156260496053654,0.6806811531636847,0.11415982228366754,"PSS-78, main",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",1,27,0.11423024886573112,0.05785126563383273,0.013920135749454776,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",1,26,2.1900418743613614,1.487080788985665,-0.17189835920577964,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",7,29,6.441250861718426,4.86017633149292,0.5755991426513046,"PSS-78, main",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",7,30,0.03642423743775757,0.026980069869033767,0.02393288214541156,"PSS-78, main",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",7,28,1.259323906433908,0.5409858310379906,0.5322669712815883,"PSS-78, main",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",7,29,1.1378408434091947,0.7473021680409171,0.11620041090176311,"PSS-78, main",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",7,27,0.0986865935463174,0.04954826827302755,0.02258140625323734,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",7,26,2.1597876393373383,1.526755397424145,-0.12236200952407213,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",14,29,6.659032925601064,5.061255675007178,0.8808011355576777,"PSS-78, main",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",14,30,0.03160370550947263,0.025877449532714276,0.025877449532714276,"PSS-78, main",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",14,28,1.2591668200289488,0.5415000320947926,0.5394787334044647,"PSS-78, main",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",14,29,1.1094173095348359,0.6894331218827503,0.14989049223299972,"PSS-78, main",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",14,27,0.14891269799936085,0.06455746374033076,0.03743110589022761,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",14,26,2.2089436070173374,1.5872839715561922,0.006669583312674685,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",30,29,6.543969986160526,4.913929709142273,0.5249022722749807,"PSS-78, main",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",30,30,0.05272915590669984,0.04240915526486119,0.04240915526486119,"PSS-78, main",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",30,28,1.2673253316172337,0.5536923273805047,0.5536923273805047,"PSS-78, main",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",30,29,1.250243195332978,0.8056538974435268,0.0842989424752601,"PSS-78, main",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",30,27,0.12726432096648696,0.07123356075978826,0.05354627727663951,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",30,26,2.1818825289610215,1.5072939441580337,-0.057053337792856866,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),1,28,7.768133306070899,3.8721565993454967,0.0002619197199600294,"PSS-78, main",all rows with a forecast,station,Ballingho
+Persistence (previous visit),1,29,0.004324247218663378,0.002869084125498065,-0.00031071046641005176,"PSS-78, main",all rows with a forecast,station,Bansang
+Persistence (previous visit),1,27,0.005182103825993847,0.0032744077703306365,-0.0002166103913800148,"PSS-78, main",all rows with a forecast,station,Basse
+Persistence (previous visit),1,28,2.748044781026955,1.249957942947536,-0.16488404086767847,"PSS-78, main",all rows with a forecast,station,Kaur
+Persistence (previous visit),1,26,0.28306510738973395,0.10535600460062712,-0.0038231567583470465,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),1,25,4.711865610707581,2.83793375636007,-0.05010616257693093,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),7,28,7.656940545850073,3.7854635267259766,-0.08643115289955985,"PSS-78, main",all rows with a forecast,station,Ballingho
+Persistence (previous visit),7,29,0.004324247218663378,0.002869084125498065,-0.00031071046641005176,"PSS-78, main",all rows with a forecast,station,Bansang
+Persistence (previous visit),7,27,0.005182103825993847,0.0032744077703306365,-0.0002166103913800148,"PSS-78, main",all rows with a forecast,station,Basse
+Persistence (previous visit),7,28,2.748044781026955,1.249957942947536,-0.16488404086767847,"PSS-78, main",all rows with a forecast,station,Kaur
+Persistence (previous visit),7,26,0.28306510738973395,0.10535600460062712,-0.0038231567583470465,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),7,25,5.082022670869238,3.1743199118329875,-0.38649231804984857,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),14,28,7.927002639390071,4.2249477697938795,0.2381277383815255,"PSS-78, main",all rows with a forecast,station,Ballingho
+Persistence (previous visit),14,29,0.004617577082643789,0.0032237605142342064,-0.0003854858722966101,"PSS-78, main",all rows with a forecast,station,Bansang
+Persistence (previous visit),14,27,0.00540963182705308,0.003434116834264083,-0.0004212085599658422,"PSS-78, main",all rows with a forecast,station,Basse
+Persistence (previous visit),14,28,3.0619370019132335,1.4852508201970822,0.111646318661509,"PSS-78, main",all rows with a forecast,station,Kaur
+Persistence (previous visit),14,26,0.34513084760831375,0.1414065951421231,-0.034496793105425805,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),14,25,5.138836465801223,3.3266016980313218,-0.2339630576095165,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),30,28,9.2182892471791,5.425771298249187,-0.0027229921212458606,"PSS-78, main",all rows with a forecast,station,Ballingho
+Persistence (previous visit),30,29,0.004663549108301469,0.003488455059116677,-0.00045808812642609707,"PSS-78, main",all rows with a forecast,station,Bansang
+Persistence (previous visit),30,27,0.005511440601285516,0.003705589591925279,-0.0009477872993422368,"PSS-78, main",all rows with a forecast,station,Basse
+Persistence (previous visit),30,28,3.629411053003454,2.001040392553446,0.09315517806819115,"PSS-78, main",all rows with a forecast,station,Kaur
+Persistence (previous visit),30,26,0.34580229409104984,0.14785227295891337,-0.027957741125736714,"PSS-78, main",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),30,25,6.399578428280513,4.247131497624028,-0.2528186861060586,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",1,29,4.6925576695379805,3.861879319530151,0.6903166754997943,"PSS-78, main",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",1,30,0.7045213982996975,0.3705451283983857,0.3542213020179339,"PSS-78, main",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",1,28,0.6581871289609427,0.33480289407529895,0.3125015620946402,"PSS-78, main",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",1,29,1.4285804722993085,0.9730624913128834,0.1538776259286473,"PSS-78, main",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",1,27,0.5073553261111575,0.26256831073523274,0.23443312972813615,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",1,26,2.2957536693519534,1.724788246269917,-0.01785155778542114,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",7,29,5.187218625215966,4.165883760009703,0.4241858211562485,"PSS-78, main",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",7,30,0.801991265927371,0.42284158919080794,0.4065177628103562,"PSS-78, main",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",7,28,0.7623948474323976,0.3845586986774938,0.3625575900416339,"PSS-78, main",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",7,29,1.4879406029601814,1.0624205988473423,0.10289700198870569,"PSS-78, main",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",7,27,0.5324626694684073,0.2702393254400337,0.24785539082384545,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",7,26,2.380756865926891,1.766465032932474,-0.19869658457193187,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",14,29,5.4673702918531735,4.334072973203399,0.3204679349878672,"PSS-78, main",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",14,30,0.7652707832748125,0.4084757874168427,0.3921519610363909,"PSS-78, main",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",14,28,0.7365511888939795,0.3689096320712903,0.3441372820115565,"PSS-78, main",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",14,29,1.5955834244817162,1.1498749262853627,0.1435764603890045,"PSS-78, main",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",14,27,0.4980992454289133,0.26432040652876687,0.24032595764530248,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",14,26,2.4252204874050736,1.8105597444746035,-0.23555846045444742,"PSS-78, main",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",30,29,5.287897443269157,4.148534266249991,0.33796808889117064,"PSS-78, main",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",30,30,0.5470364109349576,0.2883092506342315,0.269605088737692,"PSS-78, main",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",30,28,0.5261609538464752,0.24908620784036348,0.222880323742375,"PSS-78, main",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",30,29,1.6552948141087953,1.1363548339560956,-0.07076410565830228,"PSS-78, main",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",30,27,0.42441220752164005,0.21679560156747618,0.14204671227937404,"PSS-78, main",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",30,26,2.7484437689921544,1.9619039818938786,-0.1764162078808472,"PSS-78, main",all rows with a forecast,station,Pakaliba
+Climatology (development),1,158,3.410642774171421,1.4154443083114805,-0.3043617309989341,"PSS-78, alternative temperature",common rows,lead,
+Climatology (development),7,158,3.4100337964813474,1.4170664808438265,-0.3048584828966266,"PSS-78, alternative temperature",common rows,lead,
+Climatology (development),14,158,3.4034454210607437,1.418061744033594,-0.30416498279627363,"PSS-78, alternative temperature",common rows,lead,
+Climatology (development),30,158,3.3578228534580905,1.4133144055582638,-0.29828124809589923,"PSS-78, alternative temperature",common rows,lead,
+"GRU, no salinity inputs",1,158,3.4495047477675524,1.4341123327333358,-0.20717250167484286,"PSS-78, alternative temperature",common rows,lead,
+"GRU, no salinity inputs",7,158,3.4886825593328714,1.464622326802871,-0.2227737085183247,"PSS-78, alternative temperature",common rows,lead,
+"GRU, no salinity inputs",14,158,3.543823100186089,1.4961534784252473,-0.13875752348992879,"PSS-78, alternative temperature",common rows,lead,
+"GRU, no salinity inputs",30,158,3.543868135060263,1.497115404816464,-0.2175143384893167,"PSS-78, alternative temperature",common rows,lead,
+Persistence (previous visit),1,158,4.292307556426079,1.5332850591471683,-0.3454278576419194,"PSS-78, alternative temperature",common rows,lead,
+Persistence (previous visit),7,158,4.362855131388349,1.5711473873337276,-0.4140168444784352,"PSS-78, alternative temperature",common rows,lead,
+Persistence (previous visit),14,158,4.5020926280576425,1.7191007021686473,-0.2884149862568417,"PSS-78, alternative temperature",common rows,lead,
+Persistence (previous visit),30,158,5.278236890271192,2.171504422782396,-0.33637607162494626,"PSS-78, alternative temperature",common rows,lead,
+"XGBoost, no salinity inputs",1,158,2.847946930367289,1.4503407608535601,-0.0832506761803435,"PSS-78, alternative temperature",common rows,lead,
+"XGBoost, no salinity inputs",7,158,3.092855589077564,1.5651009112488208,-0.15579049416426466,"PSS-78, alternative temperature",common rows,lead,
+"XGBoost, no salinity inputs",14,158,3.220363697551022,1.6144883640055323,-0.17828781716110723,"PSS-78, alternative temperature",common rows,lead,
+"XGBoost, no salinity inputs",30,158,3.242463952392123,1.6100206647837572,-0.23672803480181792,"PSS-78, alternative temperature",common rows,lead,
+Climatology (development),1,28,7.540402944787723,5.388840443293492,-1.0770821892556097,"PSS-78, alternative temperature",common rows,station,Ballingho
+Climatology (development),1,29,0.04728025073171259,0.04194528414070238,0.04194528414070238,"PSS-78, alternative temperature",common rows,station,Bansang
+Climatology (development),1,22,0.005692961062924807,0.00439539715603492,0.0028739560971779406,"PSS-78, alternative temperature",common rows,station,Basse
+Climatology (development),1,28,1.3600347941491466,0.8438770841673895,-0.09986783520532203,"PSS-78, alternative temperature",common rows,station,Kaur
+Climatology (development),1,26,0.12098003571647375,0.04731473452114746,0.017262587214256282,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Climatology (development),1,25,2.783379373736653,1.8632325947698505,-0.6745208141885783,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Climatology (development),7,28,7.533999293493742,5.384037974658644,-1.0525600343708326,"PSS-78, alternative temperature",common rows,station,Ballingho
+Climatology (development),7,29,0.04728025073171259,0.04194528414070238,0.04194528414070238,"PSS-78, alternative temperature",common rows,station,Bansang
+Climatology (development),7,22,0.005692961062924807,0.00439539715603492,0.0028739560971779406,"PSS-78, alternative temperature",common rows,station,Basse
+Climatology (development),7,28,1.3866724098650045,0.858312965901879,-0.1267133648456751,"PSS-78, alternative temperature",common rows,station,Kaur
+Climatology (development),7,26,0.12065508060794414,0.0467981073411748,0.01674596003428362,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Climatology (development),7,25,2.783379373736653,1.8632325947698505,-0.6745208141885783,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Climatology (development),14,28,7.5110504228645265,5.371494312316521,-1.0164485745539118,"PSS-78, alternative temperature",common rows,station,Ballingho
+Climatology (development),14,29,0.04728025073171259,0.04194528414070238,0.04194528414070238,"PSS-78, alternative temperature",common rows,station,Bansang
+Climatology (development),14,22,0.005692961062924807,0.00439539715603492,0.0028739560971779406,"PSS-78, alternative temperature",common rows,station,Basse
+Climatology (development),14,28,1.419480538139892,0.8770783769035437,-0.1583058820076087,"PSS-78, alternative temperature",common rows,station,Kaur
+Climatology (development),14,26,0.12018904985967725,0.04614590047641053,0.016093753169519352,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Climatology (development),14,25,2.783379373736653,1.8632325947698505,-0.6745208141885783,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Climatology (development),30,28,7.367173801719388,5.279935113059778,-0.9161523272500277,"PSS-78, alternative temperature",common rows,station,Ballingho
+Climatology (development),30,29,0.04728025073171259,0.04194528414070238,0.04194528414070238,"PSS-78, alternative temperature",common rows,station,Bansang
+Climatology (development),30,22,0.005692961062924807,0.00439539715603492,0.0028739560971779406,"PSS-78, alternative temperature",common rows,station,Basse
+Climatology (development),30,28,1.5539904224456023,0.9413694031528956,-0.22588067511312135,"PSS-78, alternative temperature",common rows,station,Kaur
+Climatology (development),30,26,0.1203478090610609,0.04666241451890123,0.016610267212010046,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Climatology (development),30,25,2.783379373736653,1.8632325947698505,-0.6745208141885783,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"GRU, no salinity inputs",1,28,7.634111512260009,5.476917806903087,-0.4685744424625305,"PSS-78, alternative temperature",common rows,station,Ballingho
+"GRU, no salinity inputs",1,29,0.02871836551580449,0.017006655321799326,0.01172892280551368,"PSS-78, alternative temperature",common rows,station,Bansang
+"GRU, no salinity inputs",1,22,0.020418570363579348,0.015506571808067509,-0.001271484020571116,"PSS-78, alternative temperature",common rows,station,Basse
+"GRU, no salinity inputs",1,28,1.3515022422567087,0.8298255530824034,-0.12495800105783057,"PSS-78, alternative temperature",common rows,station,Kaur
+"GRU, no salinity inputs",1,26,0.12113938145312235,0.05946426506816605,0.0005111215851634975,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"GRU, no salinity inputs",1,25,2.804756021478842,1.9048210406556543,-0.6575920848070657,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"GRU, no salinity inputs",7,28,7.740924798590725,5.573763491210049,-0.6253058159599485,"PSS-78, alternative temperature",common rows,station,Ballingho
+"GRU, no salinity inputs",7,29,0.03562605555664079,0.02650236058716031,0.02184020381150049,"PSS-78, alternative temperature",common rows,station,Bansang
+"GRU, no salinity inputs",7,22,0.01313570930487501,0.010865276697716844,-0.002329839195445156,"PSS-78, alternative temperature",common rows,station,Basse
+"GRU, no salinity inputs",7,28,1.3918049023516623,0.8887766293690419,-0.12117236508117755,"PSS-78, alternative temperature",common rows,station,Kaur
+"GRU, no salinity inputs",7,26,0.10182937804684658,0.0525067905762781,0.009741442195699326,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"GRU, no salinity inputs",7,25,2.761448108779656,1.923456926371139,-0.6052897528826269,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"GRU, no salinity inputs",14,28,7.879450141157616,5.808621184524601,-0.3216172195580527,"PSS-78, alternative temperature",common rows,station,Ballingho
+"GRU, no salinity inputs",14,29,0.02993183383525856,0.023697475215708242,0.023515908241390035,"PSS-78, alternative temperature",common rows,station,Bansang
+"GRU, no salinity inputs",14,22,0.01848030892530448,0.011677361539653016,0.0064349071600403535,"PSS-78, alternative temperature",common rows,station,Basse
+"GRU, no salinity inputs",14,28,1.338531279257598,0.8403922365673087,-0.0888069780416524,"PSS-78, alternative temperature",common rows,station,Kaur
+"GRU, no salinity inputs",14,26,0.15442548238578194,0.06404838656921406,0.024927263907573105,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"GRU, no salinity inputs",14,25,2.7932135243019705,1.9044194805875239,-0.4761379734694038,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"GRU, no salinity inputs",30,28,7.8448745795914245,5.662250239292346,-0.6840100942587352,"PSS-78, alternative temperature",common rows,station,Ballingho
+"GRU, no salinity inputs",30,29,0.05058734150517116,0.03958591228015966,0.03958591228015966,"PSS-78, alternative temperature",common rows,station,Bansang
+"GRU, no salinity inputs",30,22,0.0292994553955223,0.018801368431291147,0.018801368431291147,"PSS-78, alternative temperature",common rows,station,Basse
+"GRU, no salinity inputs",30,28,1.5300905230771005,0.962928369971857,-0.1560229238128825,"PSS-78, alternative temperature",common rows,station,Kaur
+"GRU, no salinity inputs",30,26,0.13085392412041674,0.07009873067648839,0.041262861778301255,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"GRU, no salinity inputs",30,25,2.7932301503624744,1.9062017736960792,-0.5392318777262244,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Persistence (previous visit),1,28,8.514716156594984,4.414408484110244,-1.0620887747284569,"PSS-78, alternative temperature",common rows,station,Ballingho
+Persistence (previous visit),1,29,0.005401953017077567,0.004368583037143067,-0.0026582978318905786,"PSS-78, alternative temperature",common rows,station,Bansang
+Persistence (previous visit),1,22,0.006468677452538118,0.004850054385340041,-0.002666169021802819,"PSS-78, alternative temperature",common rows,station,Basse
+Persistence (previous visit),1,28,2.9432383653017884,1.3819539503607479,-0.40796335868546996,"PSS-78, alternative temperature",common rows,station,Kaur
+Persistence (previous visit),1,26,0.30431984822006136,0.11699691478218453,-0.017609276316859948,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Persistence (previous visit),1,25,5.04381602762282,3.067423251646935,-0.5129021692796193,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Persistence (previous visit),7,28,8.428529691084933,4.327715411490725,-1.1487818473479767,"PSS-78, alternative temperature",common rows,station,Ballingho
+Persistence (previous visit),7,29,0.005401953017077567,0.004368583037143067,-0.0026582978318905786,"PSS-78, alternative temperature",common rows,station,Bansang
+Persistence (previous visit),7,22,0.006468677452538118,0.004850054385340041,-0.002666169021802819,"PSS-78, alternative temperature",common rows,station,Basse
+Persistence (previous visit),7,28,2.9432383653017884,1.3819539503607479,-0.40796335868546996,"PSS-78, alternative temperature",common rows,station,Kaur
+Persistence (previous visit),7,26,0.30431984822006136,0.11699691478218453,-0.017609276316859948,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Persistence (previous visit),7,25,5.5618871508467755,3.403809407119853,-0.8492883247525369,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Persistence (previous visit),14,28,8.700291253946153,4.765787351413699,-0.8242229560668916,"PSS-78, alternative temperature",common rows,station,Ballingho
+Persistence (previous visit),14,29,0.005673912042181966,0.004532744641881466,-0.002733073237777137,"PSS-78, alternative temperature",common rows,station,Bansang
+Persistence (previous visit),14,22,0.006445901601670036,0.004802504516676179,-0.0026186191531389564,"PSS-78, alternative temperature",common rows,station,Basse
+Persistence (previous visit),14,28,3.228781882614479,1.61370799391842,-0.13143299915628245,"PSS-78, alternative temperature",common rows,station,Kaur
+Persistence (previous visit),14,26,0.37681960157689415,0.1528416128771554,-0.04828291266393872,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Persistence (previous visit),14,25,5.612200756245356,3.5512421857823817,-0.6967590643122048,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Persistence (previous visit),30,28,10.038406994247895,5.953645702399808,-1.0650736865696626,"PSS-78, alternative temperature",common rows,station,Ballingho
+Persistence (previous visit),30,29,0.005738791195250335,0.004602883823679986,-0.0028056754919066236,"PSS-78, alternative temperature",common rows,station,Bansang
+Persistence (previous visit),30,22,0.006829975543890578,0.005269369701161416,-0.003200358751258572,"PSS-78, alternative temperature",common rows,station,Basse
+Persistence (previous visit),30,28,3.8922222635098698,2.1677818131012088,-0.14992413974960014,"PSS-78, alternative temperature",common rows,station,Kaur
+Persistence (previous visit),30,26,0.3772913360559115,0.15821509811115783,-0.04174386068424962,"PSS-78, alternative temperature",common rows,station,Kuntaur
+Persistence (previous visit),30,25,6.789434949289565,4.453389042015509,-0.7156146928087469,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",1,28,5.9306391700210686,4.616993785629075,-0.5385148625962575,"PSS-78, alternative temperature",common rows,station,Ballingho
+"XGBoost, no salinity inputs",1,29,0.7149590523694027,0.38296858762133235,0.3645519979052655,"PSS-78, alternative temperature",common rows,station,Bansang
+"XGBoost, no salinity inputs",1,22,0.1722062425623196,0.08687012237735367,0.05564838042179769,"PSS-78, alternative temperature",common rows,station,Basse
+"XGBoost, no salinity inputs",1,28,1.6981744218820807,1.088519701019146,-0.10347294709041217,"PSS-78, alternative temperature",common rows,station,Kaur
+"XGBoost, no salinity inputs",1,26,0.4979656521360754,0.25673835196907047,0.23024474622400976,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",1,25,2.785731177885357,1.9882813481678427,-0.518423355024961,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",7,28,6.4764864978638865,4.99731845161827,-0.8105870202857607,"PSS-78, alternative temperature",common rows,station,Ballingho
+"XGBoost, no salinity inputs",7,29,0.8140707887136881,0.4370683746479762,0.41865178493190924,"PSS-78, alternative temperature",common rows,station,Bansang
+"XGBoost, no salinity inputs",7,22,0.2518535876638307,0.10785116705713683,0.0774194543134943,"PSS-78, alternative temperature",common rows,station,Basse
+"XGBoost, no salinity inputs",7,28,1.817584163742805,1.181281154260256,-0.15929692512705423,"PSS-78, alternative temperature",common rows,station,Kaur
+"XGBoost, no salinity inputs",7,26,0.5161769614456189,0.2694262302513057,0.2441832481310925,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",7,25,2.945438480732561,2.089294579445309,-0.706041672629026,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",14,28,6.7771616939594415,5.1612329788301405,-0.9084574212594895,"PSS-78, alternative temperature",common rows,station,Ballingho
+"XGBoost, no salinity inputs",14,29,0.7767024218507496,0.4222072003990465,0.40379061068297956,"PSS-78, alternative temperature",common rows,station,Bansang
+"XGBoost, no salinity inputs",14,22,0.27760241042891604,0.10615676256344689,0.07143199536646432,"PSS-78, alternative temperature",common rows,station,Basse
+"XGBoost, no salinity inputs",14,28,1.9125571803461905,1.2823131498871965,-0.12178783765390018,"PSS-78, alternative temperature",common rows,station,Kaur
+"XGBoost, no salinity inputs",14,26,0.48261684165146096,0.26352476812529796,0.23636422136875945,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",14,25,2.999153202554865,2.1295507339825095,-0.7499803690134559,"PSS-78, alternative temperature",common rows,station,Pakaliba
+"XGBoost, no salinity inputs",30,28,6.629890824086771,5.026891602661753,-0.8767301413239251,"PSS-78, alternative temperature",common rows,station,Ballingho
+"XGBoost, no salinity inputs",30,29,0.5548529921099797,0.29804334049991893,0.27701798416708434,"PSS-78, alternative temperature",common rows,station,Bansang
+"XGBoost, no salinity inputs",30,22,0.387205205101853,0.12924086409325117,0.09243251801038466,"PSS-78, alternative temperature",common rows,station,Basse
+"XGBoost, no salinity inputs",30,28,2.0597680259949964,1.3810880750634664,-0.333922991343455,"PSS-78, alternative temperature",common rows,station,Kaur
+"XGBoost, no salinity inputs",30,26,0.43829977300153494,0.2365945325336079,0.13430500502721834,"PSS-78, alternative temperature",common rows,station,Kuntaur
+"XGBoost, no salinity inputs",30,25,3.4314811099039333,2.292872813164181,-0.6825483540712867,"PSS-78, alternative temperature",common rows,station,Pakaliba
+Climatology (development),1,164,3.3652693123980706,1.3937812384168522,-0.26310506774805914,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Climatology (development),7,164,3.3646747045649823,1.395344063173625,-0.26358364579583604,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Climatology (development),14,164,3.358241863950556,1.3963029142954744,-0.2629155176503741,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Climatology (development),30,164,3.313699949398928,1.3917292589350951,-0.2572470415365987,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"GRU, no salinity inputs",1,169,3.389376239863959,1.4554203741330025,-0.07915859713259185,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"GRU, no salinity inputs",7,169,3.4287692340698235,1.4859269889400022,-0.09248382624477192,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"GRU, no salinity inputs",14,169,3.4840097327993593,1.5179294170718092,-0.01056725927492304,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"GRU, no salinity inputs",30,169,3.483096152490634,1.5182709691755005,-0.08483339238847237,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Persistence (previous visit),1,163,4.225962012085452,1.4864194224798695,-0.33499955844410706,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Persistence (previous visit),7,163,4.29541913928252,1.5231203295564117,-0.401484588629196,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Persistence (previous visit),14,163,4.432504531029717,1.6665755074188642,-0.27977585641232877,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Persistence (previous visit),30,163,5.196651999679636,2.105110520988047,-0.3262744505409487,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",1,169,2.7970042849166825,1.4401990241296252,0.00581165959164324,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",7,169,3.032790745749653,1.5527910661007078,-0.056705144614260725,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",14,169,3.1510006382352636,1.5967036934199974,-0.0799984023190039,"PSS-78, alternative temperature",all rows with a forecast,lead,
+"XGBoost, no salinity inputs",30,169,3.1597352524252775,1.5649394561392354,-0.16222215386125596,"PSS-78, alternative temperature",all rows with a forecast,lead,
+Climatology (development),1,29,7.453738256031719,5.35400899092264,-0.8889507922282162,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Climatology (development),1,30,0.047934828428723555,0.04268283377741387,0.04268283377741387,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Climatology (development),1,23,0.005828784390239503,0.004563884716678359,0.003108593269076032,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Climatology (development),1,29,1.3363982790178577,0.8160683260855195,-0.09513366503296056,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Climatology (development),1,27,0.1187346009513924,0.045938317442952833,0.01699921262890947,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Climatology (development),1,26,2.7306997126480863,1.8085419990139007,-0.6316055095999732,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+Climatology (development),7,29,7.447483564039036,5.3493721246545105,-0.8652742288911898,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Climatology (development),7,30,0.047934828428723555,0.04268283377741387,0.04268283377741387,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Climatology (development),7,23,0.005828784390239503,0.004563884716678359,0.003108593269076032,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Climatology (development),7,29,1.3625722494258987,0.8300064187946818,-0.12105348675468075,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Climatology (development),7,27,0.11841576359052605,0.04544082460297915,0.01650171978893579,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Climatology (development),7,26,2.7306997126480863,1.8085419990139007,-0.6316055095999732,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+Climatology (development),14,29,7.425069042927325,5.337261002393151,-0.8304079918265769,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Climatology (development),14,30,0.047934828428723555,0.04268283377741387,0.04268283377741387,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Climatology (development),14,23,0.005828784390239503,0.004563884716678359,0.003108593269076032,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Climatology (development),14,29,1.3948093484455244,0.848124746658358,-0.1515566067730994,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Climatology (development),14,27,0.11795850695035903,0.04481277354802097,0.015873668733977605,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Climatology (development),14,26,2.7306997126480863,1.8085419990139007,-0.6316055095999732,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+Climatology (development),30,29,7.284561513400251,5.248859016903882,-0.7335702358090335,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Climatology (development),30,30,0.047934828428723555,0.04268283377741387,0.04268283377741387,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Climatology (development),30,23,0.005828784390239503,0.004563884716678359,0.003108593269076032,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Climatology (development),30,29,1.5269782535076468,0.9101988409680772,-0.2168012345991117,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Climatology (development),30,27,0.11811427708777515,0.04531015744078979,0.016371052626746423,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Climatology (development),30,26,2.7306997126480863,1.8085419990139007,-0.6316055095999732,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",1,29,7.542871998047159,5.434852210664834,-0.3056230645847273,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",1,30,0.02945054649791517,0.01796818271276625,0.012866374613690125,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",1,28,1.24144391425953,0.5373861669713557,0.5242034088202826,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",1,29,1.3279974722600303,0.8015702289656529,-0.12100845459709983,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",1,27,0.11887514287334092,0.05730867198654196,0.0005389782621691258,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",1,26,2.7511759535333655,1.8452538530375304,-0.6186049214458542,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",7,29,7.650189962878589,5.5335360180214375,-0.45177227855649005,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",7,30,0.03512883908000062,0.026106346251479826,0.02159959470167533,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",7,28,1.2578650964842808,0.5403574020134269,0.5293244951535622,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",7,29,1.367639061176068,0.8601030177052181,-0.11896786597900424,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",7,27,0.0999302539312027,0.050742493903359914,0.00920024876595169,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",7,26,2.708626514079344,1.8624186198260129,-0.5690685717641465,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",14,29,7.79258745034236,5.772280587257272,-0.14657028565011695,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",14,30,0.02976301223054982,0.02371967683081898,0.023544162088978044,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",14,28,1.2576933809577737,0.5406553285747057,0.5365362572764386,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",14,29,1.3152531016030697,0.8118800777332983,-0.08527778464776764,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",14,27,0.1515389580554664,0.061722140595633246,0.024049948402941963,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",14,26,2.740472585943531,1.848960573050415,-0.4400369789273998,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"GRU, no salinity inputs",30,29,7.7552211677443745,5.6249546213923685,-0.5024691489328139,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"GRU, no salinity inputs",30,30,0.05071492546912799,0.04007586782112494,0.04007586782112494,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"GRU, no salinity inputs",30,28,1.2658320356530859,0.5507498512524786,0.5507498512524786,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"GRU, no salinity inputs",30,29,1.503478717854841,0.9299504548348618,-0.1508693344055072,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"GRU, no salinity inputs",30,27,0.12842732478370267,0.06793299354316369,0.04016511978935386,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"GRU, no salinity inputs",30,26,2.7400174488026265,1.8476186109500534,-0.5037599000329314,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),1,28,8.514716156594984,4.414408484110244,-1.0620887747284569,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Persistence (previous visit),1,29,0.005401953017077567,0.004368583037143067,-0.0026582978318905786,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Persistence (previous visit),1,27,0.006430960736550987,0.004963989460876304,-0.003184527312808937,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Persistence (previous visit),1,28,2.9432383653017884,1.3819539503607479,-0.40796335868546996,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Persistence (previous visit),1,26,0.30431984822006136,0.11699691478218453,-0.017609276316859948,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),1,25,5.04381602762282,3.067423251646935,-0.5129021692796193,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),7,28,8.428529691084933,4.327715411490725,-1.1487818473479767,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Persistence (previous visit),7,29,0.005401953017077567,0.004368583037143067,-0.0026582978318905786,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Persistence (previous visit),7,27,0.006430960736550987,0.004963989460876304,-0.003184527312808937,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Persistence (previous visit),7,28,2.9432383653017884,1.3819539503607479,-0.40796335868546996,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Persistence (previous visit),7,26,0.30431984822006136,0.11699691478218453,-0.017609276316859948,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),7,25,5.5618871508467755,3.403809407119853,-0.8492883247525369,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),14,28,8.700291253946153,4.765787351413699,-0.8242229560668916,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Persistence (previous visit),14,29,0.005673912042181966,0.004532744641881466,-0.002733073237777137,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Persistence (previous visit),14,27,0.006725205061192198,0.005168587629462133,-0.0033891254813947645,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Persistence (previous visit),14,28,3.228781882614479,1.61370799391842,-0.13143299915628245,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Persistence (previous visit),14,26,0.37681960157689415,0.1528416128771554,-0.04828291266393872,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),14,25,5.612200756245356,3.5512421857823817,-0.6967590643122048,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+Persistence (previous visit),30,28,10.038406994247895,5.953645702399808,-1.0650736865696626,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+Persistence (previous visit),30,29,0.005738791195250335,0.004602883823679986,-0.0028056754919066236,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+Persistence (previous visit),30,27,0.007058953231275734,0.005601564994766069,-0.003915704220771159,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+Persistence (previous visit),30,28,3.8922222635098698,2.1677818131012088,-0.14992413974960014,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+Persistence (previous visit),30,26,0.3772913360559115,0.15821509811115783,-0.04174386068424962,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+Persistence (previous visit),30,25,6.789434949289565,4.453389042015509,-0.7156146928087469,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",1,29,5.910131756700462,4.6406777422337,-0.3370547457080006,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",1,30,0.7029476772966398,0.3707152181015136,0.35188801457419755,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",1,28,0.6566011869685988,0.33542482067691065,0.3095590859666141,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",1,29,1.6716468964579816,1.0695988023950393,-0.08129065095212003,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",1,27,0.4886692862376908,0.24789471490804155,0.22105197224085046,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",1,26,2.737106186854932,1.9457348638137388,-0.4645581200254955,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",7,29,6.436798159302237,5.004447269373037,-0.6031856000515464,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",7,30,0.8003928698289234,0.42301167889393604,0.40418447536661994,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",7,28,0.7608042889600121,0.38486011138597237,0.3596151139136078,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",7,29,1.7897319714046944,1.162079974171548,-0.13227127489206172,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",7,27,0.5065397359552473,0.26011267177241626,0.23447423333655973,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",7,26,2.8932818124705144,2.0424201724902384,-0.6454031468120063,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",14,29,6.72208881531884,5.153487244901095,-0.7069034862199277,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",14,30,0.763652824069383,0.4086458771199705,0.3898186735926546,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",14,28,0.7349876508477955,0.36981291756923357,0.3411948058835304,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",14,29,1.8844999286883113,1.264091895616882,-0.09159181649176294,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",14,27,0.4736077834626101,0.2544297823177421,0.2269448001580168,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",14,26,2.9475827667367507,2.086514884032368,-0.682265022694522,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba
+"XGBoost, no salinity inputs",30,29,6.569279336802697,5.0106452480833426,-0.689403332316624,"PSS-78, alternative temperature",all rows with a forecast,station,Ballingho
+"XGBoost, no salinity inputs",30,30,0.5455342825422634,0.28862081255081395,0.2672718012939558,"PSS-78, alternative temperature",all rows with a forecast,station,Bansang
+"XGBoost, no salinity inputs",30,28,0.5247440268295851,0.25019305699610367,0.2199378476143488,"PSS-78, alternative temperature",all rows with a forecast,station,Basse
+"XGBoost, no salinity inputs",30,29,2.025887104816926,1.3499403712331308,-0.3059323825390698,"PSS-78, alternative temperature",all rows with a forecast,station,Kaur
+"XGBoost, no salinity inputs",30,27,0.4301204195458741,0.22849696285907764,0.12866555479208838,"PSS-78, alternative temperature",all rows with a forecast,station,Kuntaur
+"XGBoost, no salinity inputs",30,26,3.3690931242145425,2.237859121451643,-0.6231227701209217,"PSS-78, alternative temperature",all rows with a forecast,station,Pakaliba

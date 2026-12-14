@@ -1,0 +1,5 @@
+series,years,first,last,lag 1 autocorrelation,MK trend,MK p,Hamed Rao trend,Hamed Rao p,Sen slope per year (m3/s),Pettitt change year,Pettitt K,Pettitt p
+low flow season mean (Nov-Jul),43,1981/82,2023/24,0.318,decreasing,0.0011,decreasing,0.0003,-0.456,2000/01,326,0.0008
+annual minimum 30 day mean,43,1981/82,2023/24,0.908,decreasing,0.0,decreasing,0.0,-0.162,2000/01,456,0.0
+"low flow season mean, sensitivity",44,1981/82,2024/25,0.245,decreasing,0.0061,decreasing,0.0035,-0.411,2000/01,308,0.0029
+"annual minimum 30 day mean, sensitivity",44,1981/82,2024/25,0.903,decreasing,0.0,decreasing,0.0,-0.158,2004/05,478,0.0

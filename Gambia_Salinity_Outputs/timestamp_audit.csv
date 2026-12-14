@@ -1,0 +1,36 @@
+feature,uses_target_date,latest_data
+distance_km,False,fixed
+q_lag1,False,origin
+q_lag7,False,origin
+q_lag14,False,origin
+q_lag30,False,origin
+q_mean7,False,origin
+q_mean14,False,origin
+q_mean30,False,origin
+q_mean60,False,origin
+q_mean90,False,origin
+q_mean120,False,origin
+q_mean180,False,origin
+q_pow_m13,False,origin
+q_recession,False,origin
+rain_lag7,False,origin
+rain_lag14,False,origin
+rain_lag21,False,origin
+rain_lag30,False,origin
+rain_lag45,False,origin
+rain_lag60,False,origin
+rain_total90,False,origin
+rain_total120,False,origin
+rain_total165,False,origin
+evap_mean7,False,origin
+wind_mean7,False,origin
+evap_mean30,False,origin
+wind_mean30,False,origin
+doy_sin,False,origin
+doy_cos,False,origin
+tide_range_target,True,target date tide
+spring_neap_sin,True,target date tide
+spring_neap_cos,True,target date tide
+tide_over_q,True,target date tide
+sal_last,False,origin
+sal_last_age,False,origin

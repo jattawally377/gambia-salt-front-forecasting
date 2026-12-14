@@ -1,0 +1,9 @@
+model,fold,lead,seed,params,train_s,infer_ms_per_row,hardware
+"MLR common, no start",1,1,42,37,0.014027857000002086,0.00021095905511895263,"Colab CPU runtime, 2 threads, x86_64"
+"MLR common, no start",1,7,42,37,0.029181647000001476,0.00021231863517577162,"Colab CPU runtime, 2 threads, x86_64"
+"MLR common, no start",1,14,42,37,0.006223395999995773,0.00020697690288299658,"Colab CPU runtime, 2 threads, x86_64"
+"MLR common, no start",1,30,42,37,0.003926304999993135,0.00016026719161493682,"Colab CPU runtime, 2 threads, x86_64"
+"MLR common, no start",2,1,42,37,0.017407487999975046,0.00018377282229897337,"Colab CPU runtime, 2 threads, x86_64"
+"MLR common, no start",2,7,42,37,0.016834318999997322,0.00020753170731646156,"Colab CPU runtime, 2 threads, x86_64"
+"MLR common, no start",2,14,42,37,0.009744944999994232,0.0002405498257845301,"Colab CPU runtime, 2 threads, x86_64"
+"MLR common, no start",2,30,42,37,0.008395294999985481,0.0001979428571411033,"Colab CPU runtime, 2 threads, x86_64"

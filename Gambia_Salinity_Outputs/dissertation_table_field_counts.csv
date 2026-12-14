@@ -1,0 +1,14 @@
+station,records (all dates),records in test set 2 period,visit days in test set 2 period,readings with conductivity in test set 2 period,visit days with a field salinity,scored rows per lead
+Ballingho,35,29,29,29,29,28
+Bansang,48,42,32,33,30,29
+Basse,35,29,29,29,28,22
+Demba Wundu,1,0,0,0,0,0
+Fatoto,37,31,31,31,0,0
+Janjanbureh,37,31,31,31,0,0
+Kaur,36,30,30,30,29,28
+Kuntaur,47,41,33,33,27,26
+Pakaliba,39,33,31,31,26,25
+Sami Warf,38,33,33,33,0,0
+Senegambia Bridge,1,0,0,0,0,0
+Wali Kunda,38,32,30,30,0,0
+Total,392,331,309,310,169,158

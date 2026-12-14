@@ -1,0 +1,4 @@
+,rows compared (DWR above 2),median absolute difference from DWR
+"EC equals TDS rows, EC as recorded",14683,4.7991
+"EC equals TDS rows, EC / 0.64",14683,0.0642
+all other rows,178097,0.0534

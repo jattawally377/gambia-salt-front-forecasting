@@ -1,0 +1,95 @@
+model,lead,seed,train_and_predict_s,hardware,lambda,train_s,epochs,best_epoch
+MLR,1.0,42,0.0227411869999514,"Colab CPU runtime, 2 threads, x86_64",,,,
+MLR,7.0,42,0.0084470140000121,"Colab CPU runtime, 2 threads, x86_64",,,,
+MLR,14.0,42,0.0085476790000029,"Colab CPU runtime, 2 threads, x86_64",,,,
+MLR,30.0,42,0.0083055990000957,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,1.0,42,16.184267492999993,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,1.0,123,16.530636709000078,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,1.0,2024,16.383393455999908,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,1.0,7,16.15319119800006,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,1.0,31415,16.227469758999973,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,7.0,42,17.133691565999925,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,7.0,123,18.146657519000087,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,7.0,2024,18.23490614100001,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,7.0,7,17.228700489999937,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,7.0,31415,17.430721957999936,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,14.0,42,16.68405531799999,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,14.0,123,16.648074328000007,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,14.0,2024,17.382242317000077,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,14.0,7,17.922613856999988,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,14.0,31415,16.852633089999927,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,30.0,42,16.191765758999964,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,30.0,123,16.21343471499995,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,30.0,2024,16.188691374999962,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,30.0,7,16.394622000000027,"Colab CPU runtime, 2 threads, x86_64",,,,
+Random forest,30.0,31415,16.57654413299997,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,1.0,42,0.9835555429999658,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,1.0,123,1.214077660999919,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,1.0,2024,0.3424079559999882,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,1.0,7,0.2863653910000039,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,1.0,31415,0.320719537000059,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,7.0,42,0.2863986370000475,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,7.0,123,0.284300241999972,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,7.0,2024,0.2735961889999316,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,7.0,7,0.3053778759999659,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,7.0,31415,0.2755847920000178,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,14.0,42,0.3021926579999672,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,14.0,123,0.3198459100000264,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,14.0,2024,0.2981944039999007,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,14.0,7,0.2998724779999975,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,14.0,31415,0.3633547870000484,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,30.0,42,0.3011167879999448,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,30.0,123,0.2956980110000131,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,30.0,2024,0.2974995480000189,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,30.0,7,0.3166140390000009,"Colab CPU runtime, 2 threads, x86_64",,,,
+XGBoost,30.0,31415,0.3065968779999366,"Colab CPU runtime, 2 threads, x86_64",,,,
+DLinear,,42,,Colab Tesla T4 GPU,0.0,18.237467527389526,33.0,18.0
+DLinear,,123,,Colab Tesla T4 GPU,0.0,24.007455110549927,44.0,29.0
+DLinear,,2024,,Colab Tesla T4 GPU,0.0,15.162117958068848,28.0,13.0
+DLinear,,7,,Colab Tesla T4 GPU,0.0,10.878907203674316,20.0,5.0
+DLinear,,31415,,Colab Tesla T4 GPU,0.0,19.916985750198364,37.0,22.0
+DLinear physics,,42,,Colab Tesla T4 GPU,10.0,26.634337663650516,33.0,18.0
+DLinear physics,,123,,Colab Tesla T4 GPU,10.0,35.79956269264221,44.0,29.0
+DLinear physics,,2024,,Colab Tesla T4 GPU,10.0,22.35838794708252,28.0,13.0
+DLinear physics,,7,,Colab Tesla T4 GPU,10.0,16.602048873901367,20.0,5.0
+DLinear physics,,31415,,Colab Tesla T4 GPU,10.0,29.566964864730835,37.0,22.0
+GRU,,42,,Colab Tesla T4 GPU,0.0,2.06621527671814,23.0,8.0
+GRU,,123,,Colab Tesla T4 GPU,0.0,1.5344057083129885,17.0,2.0
+GRU,,2024,,Colab Tesla T4 GPU,0.0,1.7385234832763672,19.0,4.0
+GRU,,7,,Colab Tesla T4 GPU,0.0,1.8143010139465328,16.0,1.0
+GRU,,31415,,Colab Tesla T4 GPU,0.0,2.097807645797729,19.0,4.0
+GRU physics,,42,,Colab Tesla T4 GPU,10.0,4.463600158691406,31.0,16.0
+GRU physics,,123,,Colab Tesla T4 GPU,10.0,3.182915449142456,22.0,7.0
+GRU physics,,2024,,Colab Tesla T4 GPU,10.0,3.5553131103515625,20.0,5.0
+GRU physics,,7,,Colab Tesla T4 GPU,10.0,2.469700813293457,16.0,1.0
+GRU physics,,31415,,Colab Tesla T4 GPU,10.0,3.754569530487061,26.0,11.0
+LSTM,,42,,Colab Tesla T4 GPU,0.0,2.929006099700928,30.0,15.0
+LSTM,,123,,Colab Tesla T4 GPU,0.0,3.469316244125366,30.0,15.0
+LSTM,,2024,,Colab Tesla T4 GPU,0.0,2.015617847442627,21.0,6.0
+LSTM,,7,,Colab Tesla T4 GPU,0.0,1.7861590385437012,19.0,4.0
+LSTM,,31415,,Colab Tesla T4 GPU,0.0,1.9586021900177,21.0,6.0
+LSTM physics,,42,,Colab Tesla T4 GPU,0.01,7.231111764907837,43.0,28.0
+LSTM physics,,123,,Colab Tesla T4 GPU,0.01,3.2776596546173096,22.0,7.0
+LSTM physics,,2024,,Colab Tesla T4 GPU,0.01,2.957593441009521,20.0,5.0
+LSTM physics,,7,,Colab Tesla T4 GPU,0.01,3.978294849395752,22.0,7.0
+LSTM physics,,31415,,Colab Tesla T4 GPU,0.01,4.788264989852905,28.0,13.0
+TCN,,42,,Colab Tesla T4 GPU,0.0,2.874842643737793,23.0,8.0
+TCN,,123,,Colab Tesla T4 GPU,0.0,2.752041816711426,23.0,8.0
+TCN,,2024,,Colab Tesla T4 GPU,0.0,2.746742010116577,21.0,6.0
+TCN,,7,,Colab Tesla T4 GPU,0.0,2.8531928062438965,26.0,11.0
+TCN,,31415,,Colab Tesla T4 GPU,0.0,2.919302225112915,26.0,11.0
+TCN physics,,42,,Colab Tesla T4 GPU,0.01,4.9798619747161865,23.0,8.0
+TCN physics,,123,,Colab Tesla T4 GPU,0.01,4.064259767532349,21.0,6.0
+TCN physics,,2024,,Colab Tesla T4 GPU,0.01,4.205166578292847,22.0,7.0
+TCN physics,,7,,Colab Tesla T4 GPU,0.01,4.765867471694946,22.0,7.0
+TCN physics,,31415,,Colab Tesla T4 GPU,0.01,5.256245851516724,28.0,13.0
+Transformer,,42,,Colab Tesla T4 GPU,0.0,13.217321157455444,19.0,4.0
+Transformer,,123,,Colab Tesla T4 GPU,0.0,14.75576138496399,21.0,6.0
+Transformer,,2024,,Colab Tesla T4 GPU,0.0,13.754656791687012,20.0,5.0
+Transformer,,7,,Colab Tesla T4 GPU,0.0,16.28011393547058,24.0,9.0
+Transformer,,31415,,Colab Tesla T4 GPU,0.0,12.135457515716553,18.0,3.0
+Transformer physics,,42,,Colab Tesla T4 GPU,0.1,28.06481146812439,19.0,4.0
+Transformer physics,,123,,Colab Tesla T4 GPU,0.1,31.94460368156433,22.0,7.0
+Transformer physics,,2024,,Colab Tesla T4 GPU,0.1,26.30183696746826,19.0,4.0
+Transformer physics,,7,,Colab Tesla T4 GPU,0.1,30.882457733154297,22.0,7.0
+Transformer physics,,31415,,Colab Tesla T4 GPU,0.1,27.399489879608154,20.0,5.0

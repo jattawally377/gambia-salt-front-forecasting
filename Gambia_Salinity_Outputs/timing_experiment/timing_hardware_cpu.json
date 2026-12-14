@@ -1,0 +1,12 @@
+{
+ "runtime": "Colab CPU runtime",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "ram_gb": 12.7,
+ "logical_cpus": 2,
+ "torch_threads": 2,
+ "xgboost_n_jobs": 2,
+ "random_forest_n_jobs": "-1 (2)",
+ "gpu": "none",
+ "torch": "2.14.1+cpu",
+ "xgboost": "3.4.1"
+}

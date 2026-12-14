@@ -1,0 +1,24 @@
+Measure,Value
+Target days,1506
+Target days at high water slack,1506
+Target days by fallback,0
+Days left empty,200
+Empty: no conductivity,161
+Empty: no temperature,39
+Empty: TDS zero,0
+"Empty: EC equals TDS, sensor fault",0
+Empty: Banjul Feb to Apr 2016 drift excluded,0
+High water slack readings above 32 °C (count only),16
+Target days in 2014,0
+Target days in 2015,315
+Target days in 2016,366
+Target days in 2017,365
+Target days in 2018,321
+Target days in 2019,139
+Target days in 2020,0
+Target days: development period,1197
+Target days: test set 1,309
+Development days flagged by floor or spike (included),0
+Development target: minimum,0.0145
+Development target: median,0.0283
+Development target: maximum,2.8736

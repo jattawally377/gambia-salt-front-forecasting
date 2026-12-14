@@ -1,0 +1,10 @@
+Station,Target days,Target days at high water slack,Target days by fallback,Days left empty,Empty: no conductivity,Empty: no temperature,Empty: TDS zero,"Empty: EC equals TDS, sensor fault",Empty: Banjul Feb to Apr 2016 drift excluded,High water slack readings above 32 °C (count only),Target days in 2014,Target days in 2015,Target days in 2016,Target days in 2017,Target days in 2018,Target days in 2019,Target days in 2020,Target days: development period,Target days: test set 1,Development days flagged by floor or spike (included),Development target: minimum,Development target: median,Development target: maximum
+Banjul Harbour,88,88,0,88,1,1,0,0,86,0,0,0,80,0,0,0,8,80,8,0,7.7498,16.0666,34.8717
+Tendaba,319,319,0,47,0,0,47,0,0,0,0,154,165,0,0,0,0,319,0,2,0.0053,0.7876,28.5124
+Ballingho,1535,1517,18,106,106,0,0,0,0,1,0,298,365,365,322,185,0,1179,356,0,0.0805,6.4451,30.0219
+Pakaliba,1373,1373,0,2,0,2,0,0,0,42,195,365,366,365,82,0,0,1373,0,5,0.0065,1.1958,18.5458
+Kaur,1530,1530,0,105,105,0,0,0,0,2,0,315,366,340,322,187,0,1172,358,0,0.0194,0.2333,14.3162
+Kuntaur,1506,1506,0,200,161,39,0,0,0,16,0,315,366,365,321,139,0,1197,309,0,0.0145,0.0283,2.8736
+Bansang,1061,1060,1,321,321,0,0,0,0,0,196,365,280,220,0,0,0,1061,0,0,0.0195,0.0455,0.2202
+Basse,233,233,0,94,93,1,0,0,0,0,0,128,105,0,0,0,0,233,0,0,0.0159,0.0261,0.0291
+Total,7645,7626,19,963,787,43,47,0,86,61,391,1940,2093,1655,1047,511,8,6614,1031,7,0.0053,0.3053,34.8717

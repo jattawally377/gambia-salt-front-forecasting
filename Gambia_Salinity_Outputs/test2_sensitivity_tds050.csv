@@ -1,0 +1,65 @@
+rows,target,model,lead,n,RMSE,MAE,bias (mean error)
+as scored (TDS / 0.64),"PSS-78, main",Climatology (development),1,158,2.799201090103888,1.2057419278481012,0.0032812063291139436
+as scored (TDS / 0.64),"PSS-78, main",Climatology (development),7,158,2.8003883900881394,1.2073541683544304,0.002793016455696204
+as scored (TDS / 0.64),"PSS-78, main",Climatology (development),14,158,2.796700736907155,1.2083437253164557,0.003480041772151918
+as scored (TDS / 0.64),"PSS-78, main",Climatology (development),30,158,2.757495147397396,1.2036008772151898,0.009367573417721504
+as scored (TDS / 0.64),"PSS-78, main","GRU, no salinity inputs",1,158,2.8841305045046735,1.2354585398734177,0.10049467025316454
+as scored (TDS / 0.64),"PSS-78, main","GRU, no salinity inputs",7,158,2.914763176951906,1.2645750537974685,0.08488704999999998
+as scored (TDS / 0.64),"PSS-78, main","GRU, no salinity inputs",14,158,3.0040450629972613,1.3003446303797466,0.16890695949367085
+as scored (TDS / 0.64),"PSS-78, main","GRU, no salinity inputs",30,158,2.9659747236148073,1.2885813392405063,0.09014835189873421
+as scored (TDS / 0.64),"PSS-78, main",Persistence (previous visit),1,158,3.944379475978829,1.3750673177215191,-0.03776141139240513
+as scored (TDS / 0.64),"PSS-78, main",Persistence (previous visit),7,158,3.9784240591688627,1.4129318746835444,-0.10634748734177224
+as scored (TDS / 0.64),"PSS-78, main",Persistence (previous visit),14,158,4.122515520320031,1.5625923430379747,0.019249677215189918
+as scored (TDS / 0.64),"PSS-78, main",Persistence (previous visit),30,158,4.888062428501099,2.0136033556962025,-0.028722765822784845
+as scored (TDS / 0.64),"PSS-78, main","XGBoost, no salinity inputs",1,158,2.2885174565259163,1.2549565278481012,0.22440742151898735
+as scored (TDS / 0.64),"PSS-78, main","XGBoost, no salinity inputs",7,158,2.504941688447318,1.3483904202531645,0.15187009873417717
+as scored (TDS / 0.64),"PSS-78, main","XGBoost, no salinity inputs",14,158,2.6301955934153036,1.398470975949367,0.12938812531645572
+as scored (TDS / 0.64),"PSS-78, main","XGBoost, no salinity inputs",30,158,2.616465215598888,1.364186077721519,0.0709206944303797
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Climatology (development),1,158,3.4106562077899887,1.4154523462025315,-0.3043834259493671
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Climatology (development),7,158,3.41005680772146,1.4170780803797467,-0.30487161582278477
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Climatology (development),14,158,3.403451002931502,1.418067637341772,-0.3041845905063292
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Climatology (development),30,158,3.35785501468843,1.4133247892405063,-0.2982970588607596
+as scored (TDS / 0.64),"PSS-78, alternative temperature","GRU, no salinity inputs",1,158,3.4494914343311063,1.434117730379747,-0.20716996202531648
+as scored (TDS / 0.64),"PSS-78, alternative temperature","GRU, no salinity inputs",7,158,3.488684918298689,1.464627936708861,-0.22277758227848107
+as scored (TDS / 0.64),"PSS-78, alternative temperature","GRU, no salinity inputs",14,158,3.543850411156357,1.4961677322784808,-0.1387576727848101
+as scored (TDS / 0.64),"PSS-78, alternative temperature","GRU, no salinity inputs",30,158,3.5438715997664008,1.4971223778481013,-0.21751628037974688
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Persistence (previous visit),1,158,4.292274449552846,1.5332757360759495,-0.3454260436708861
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Persistence (previous visit),7,158,4.362823510695116,1.571140293037975,-0.4140121196202532
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Persistence (previous visit),14,158,4.50206003972236,1.7190950272151901,-0.2884149550632912
+as scored (TDS / 0.64),"PSS-78, alternative temperature",Persistence (previous visit),30,158,5.2782070006313475,2.17149785,-0.33638739810126567
+as scored (TDS / 0.64),"PSS-78, alternative temperature","XGBoost, no salinity inputs",1,158,2.847941601655451,1.4503401348101264,-0.08325721075949366
+as scored (TDS / 0.64),"PSS-78, alternative temperature","XGBoost, no salinity inputs",7,158,3.0928491290566527,1.5650968879746836,-0.1557945335443038
+as scored (TDS / 0.64),"PSS-78, alternative temperature","XGBoost, no salinity inputs",14,158,3.22033725132955,1.6144782411392409,-0.17827650696202532
+as scored (TDS / 0.64),"PSS-78, alternative temperature","XGBoost, no salinity inputs",30,158,3.2424674341014987,1.6100201277215191,-0.23674393784810124
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Climatology (development),1,158,2.7992056571177892,1.205805437937134,0.0032221251972947224
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Climatology (development),7,158,2.800392977052549,1.207417678443463,0.002733935323876972
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Climatology (development),14,158,2.7967052916501633,1.2084072354054884,0.0034209606403326634
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Climatology (development),30,158,2.7574994108579025,1.2036643873042225,0.009308492285902272
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","GRU, no salinity inputs",1,158,2.8841343750925175,1.2355178491920176,0.10043558912134529
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","GRU, no salinity inputs",7,158,2.9147679697006015,1.2646347663400959,0.08482796886818077
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","GRU, no salinity inputs",14,158,3.004054151869002,1.3003395261606732,0.1688478783618516
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","GRU, no salinity inputs",30,158,2.965982568662955,1.2886444690587946,0.09008927076691488
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Persistence (previous visit),1,158,3.944382428922167,1.3750721843865688,-0.0377603926869459
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Persistence (previous visit),7,158,3.9784254322059565,1.4129367413485943,-0.10634646863631299
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Persistence (previous visit),14,158,4.1225180161742845,1.5625972631551543,0.01925069592064909
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main",Persistence (previous visit),30,158,4.888070946204316,2.0136079064055874,-0.028721747117325617
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","XGBoost, no salinity inputs",1,158,2.2885188161435708,1.2550137007374977,0.22434834038716805
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","XGBoost, no salinity inputs",7,158,2.5049447155926186,1.348334435078694,0.151811017602358
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","XGBoost, no salinity inputs",14,158,2.630204651254771,1.3984149892614892,0.12932904418463642
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, main","XGBoost, no salinity inputs",30,158,2.616474026252318,1.3642456278564175,0.07086161329856042
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Climatology (development),1,158,3.4106650934877396,1.4154223719772727,-0.3044164045670522
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Climatology (development),7,158,3.410065373613752,1.4170481061544877,-0.30490459444046997
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Climatology (development),14,158,3.403459065813519,1.4180376631165132,-0.30421756912401426
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Climatology (development),30,158,3.357861978571395,1.4132948150152473,-0.2983300374784447
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","GRU, no salinity inputs",1,158,3.449503116982208,1.4341473788590298,-0.20720294064300165
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","GRU, no salinity inputs",7,158,3.4886952648283813,1.4646579358413745,-0.22281056089616616
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","GRU, no salinity inputs",14,158,3.5438590004923864,1.4961332401407195,-0.13879065140249527
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","GRU, no salinity inputs",30,158,3.543880864997648,1.4970878748598992,-0.21754925899743197
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Persistence (previous visit),1,158,4.2922979908016385,1.5332013166856404,-0.34539892245129283
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Persistence (previous visit),7,158,4.362850161740504,1.5710658736476657,-0.41398499840065983
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Persistence (previous visit),14,158,4.502086293972822,1.7190205719695442,-0.28838783384369787
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature",Persistence (previous visit),30,158,5.278224629720788,2.17142396346082,-0.33636027688167247
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","XGBoost, no salinity inputs",1,158,2.847952916589621,1.450378484449839,-0.08329018937717882
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","XGBoost, no salinity inputs",7,158,3.0928587348468204,1.5650710811560455,-0.15582751216198895
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","XGBoost, no salinity inputs",14,158,3.220345070282481,1.614451919918594,-0.17830948557971057
+"sensitivity, found after the test (TDS / 0.50)","PSS-78, alternative temperature","XGBoost, no salinity inputs",30,158,3.242481596742669,1.610057669492953,-0.23677691646578652

@@ -1,0 +1,8 @@
+model,hardware,frozen label,frozen rows,matched rows,largest absolute difference (psu),reproduced within 0.001 psu
+MLR,CPU,MLR common,5740,5740,0.0004976735788240205,True
+random forest,CPU,"RandomForest common, no start",5740,5740,0.0004990604184342828,True
+XGBoost,CPU,"XGBoost common, no start",5740,5740,0.0004982757568363638,True
+DLinear,CPU,DLinear main,5740,5740,0.0005000228881844038,True
+GRU,CPU,GRU main,5740,5740,2.8270289459228515,False
+LSTM,CPU,LSTM main,5740,5740,3.762164184570313,False
+TCN,CPU,TCN main,5740,5740,1.6940134399414064,False

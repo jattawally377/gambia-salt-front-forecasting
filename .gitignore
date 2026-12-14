@@ -1,0 +1,29 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.sqlite3
+*.parquet
+*.pkl
+*.joblib
+*.h5
+*.pt
+# DWR sensor and field records are never committed
+data/
+*.xlsx
+sensor_*.csv*
+station_day_target.csv
+model_predictions*
+# public driver files are held back until their licences are confirmed
+driver_table_daily.csv
+drivers_extracted.csv.gz
+drivers_update_2026.csv
+gouloumbou_basin.geojson

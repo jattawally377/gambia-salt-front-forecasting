@@ -1,0 +1,145 @@
+period,threshold psu,model,lead,hits,false alarms,misses,precision,recall,F1
+Validation,0.5,Damped persistence,1,1412,65,28,0.956,0.981,0.968
+Validation,0.5,Damped persistence,7,1377,180,57,0.884,0.96,0.921
+Validation,0.5,Damped persistence,14,1384,229,43,0.858,0.97,0.911
+Validation,0.5,Damped persistence,30,1336,258,85,0.838,0.94,0.886
+Validation,0.5,Multiple linear regression,1,1415,114,25,0.925,0.983,0.953
+Validation,0.5,Multiple linear regression,7,1389,592,45,0.701,0.969,0.813
+Validation,0.5,Multiple linear regression,14,1374,610,53,0.693,0.963,0.806
+Validation,0.5,Multiple linear regression,30,1204,401,217,0.75,0.847,0.796
+Validation,0.5,Random forest,1,1424,74,16,0.951,0.989,0.969
+Validation,0.5,Random forest,7,1415,191,19,0.881,0.987,0.931
+Validation,0.5,Random forest,14,1390,196,37,0.876,0.974,0.923
+Validation,0.5,Random forest,30,1349,286,72,0.825,0.949,0.883
+Validation,0.5,XGBoost,1,1412,31,28,0.979,0.981,0.98
+Validation,0.5,XGBoost,7,1370,187,64,0.88,0.955,0.916
+Validation,0.5,XGBoost,14,1366,408,61,0.77,0.957,0.853
+Validation,0.5,XGBoost,30,1385,555,36,0.714,0.975,0.824
+Validation,0.5,DLinear,1,1414,99,26,0.935,0.982,0.958
+Validation,0.5,DLinear,7,1394,305,40,0.82,0.972,0.89
+Validation,0.5,DLinear,14,1350,359,77,0.79,0.946,0.861
+Validation,0.5,DLinear,30,1301,366,120,0.78,0.916,0.843
+Validation,0.5,GRU,1,1410,65,30,0.956,0.979,0.967
+Validation,0.5,GRU,7,1360,160,74,0.895,0.948,0.921
+Validation,0.5,GRU,14,1362,218,65,0.862,0.954,0.906
+Validation,0.5,GRU,30,1317,201,104,0.868,0.927,0.896
+Validation,0.5,LSTM,1,1416,64,24,0.957,0.983,0.97
+Validation,0.5,LSTM,7,1372,167,62,0.891,0.957,0.923
+Validation,0.5,LSTM,14,1369,220,58,0.862,0.959,0.908
+Validation,0.5,LSTM,30,1319,214,102,0.86,0.928,0.893
+Validation,0.5,TCN,1,1401,59,39,0.96,0.973,0.966
+Validation,0.5,TCN,7,1355,176,79,0.885,0.945,0.914
+Validation,0.5,TCN,14,1368,211,59,0.866,0.959,0.91
+Validation,0.5,TCN,30,1312,206,109,0.864,0.923,0.893
+Validation,0.5,Transformer,1,1398,60,42,0.959,0.971,0.965
+Validation,0.5,Transformer,7,1357,167,77,0.89,0.946,0.918
+Validation,0.5,Transformer,14,1363,204,64,0.87,0.955,0.91
+Validation,0.5,Transformer,30,1308,216,113,0.858,0.92,0.888
+Validation,5.0,Damped persistence,1,593,11,7,0.982,0.988,0.985
+Validation,5.0,Damped persistence,7,570,75,24,0.884,0.96,0.92
+Validation,5.0,Damped persistence,14,551,129,36,0.81,0.939,0.87
+Validation,5.0,Damped persistence,30,509,182,84,0.737,0.858,0.793
+Validation,5.0,Multiple linear regression,1,591,13,9,0.978,0.985,0.982
+Validation,5.0,Multiple linear regression,7,569,78,25,0.879,0.958,0.917
+Validation,5.0,Multiple linear regression,14,541,140,46,0.794,0.922,0.853
+Validation,5.0,Multiple linear regression,30,504,187,89,0.729,0.85,0.785
+Validation,5.0,Random forest,1,592,13,8,0.979,0.987,0.983
+Validation,5.0,Random forest,7,556,34,38,0.942,0.936,0.939
+Validation,5.0,Random forest,14,540,101,47,0.842,0.92,0.879
+Validation,5.0,Random forest,30,537,203,56,0.726,0.906,0.806
+Validation,5.0,XGBoost,1,594,14,6,0.977,0.99,0.983
+Validation,5.0,XGBoost,7,579,52,15,0.918,0.975,0.945
+Validation,5.0,XGBoost,14,565,91,22,0.861,0.963,0.909
+Validation,5.0,XGBoost,30,532,142,61,0.789,0.897,0.84
+Validation,5.0,DLinear,1,589,11,11,0.982,0.982,0.982
+Validation,5.0,DLinear,7,570,68,24,0.893,0.96,0.925
+Validation,5.0,DLinear,14,528,113,59,0.824,0.899,0.86
+Validation,5.0,DLinear,30,505,158,88,0.762,0.852,0.804
+Validation,5.0,GRU,1,593,11,7,0.982,0.988,0.985
+Validation,5.0,GRU,7,570,73,24,0.886,0.96,0.922
+Validation,5.0,GRU,14,543,129,44,0.808,0.925,0.863
+Validation,5.0,GRU,30,504,167,89,0.751,0.85,0.797
+Validation,5.0,LSTM,1,592,11,8,0.982,0.987,0.984
+Validation,5.0,LSTM,7,570,76,24,0.882,0.96,0.919
+Validation,5.0,LSTM,14,551,127,36,0.813,0.939,0.871
+Validation,5.0,LSTM,30,509,171,84,0.749,0.858,0.8
+Validation,5.0,TCN,1,593,11,7,0.982,0.988,0.985
+Validation,5.0,TCN,7,574,73,20,0.887,0.966,0.925
+Validation,5.0,TCN,14,544,127,43,0.811,0.927,0.865
+Validation,5.0,TCN,30,502,161,91,0.757,0.847,0.799
+Validation,5.0,Transformer,1,591,10,9,0.983,0.985,0.984
+Validation,5.0,Transformer,7,568,72,26,0.888,0.956,0.921
+Validation,5.0,Transformer,14,535,122,52,0.814,0.911,0.86
+Validation,5.0,Transformer,30,502,142,91,0.78,0.847,0.812
+Test set 1,0.5,Damped persistence,1,555,21,22,0.964,0.962,0.963
+Test set 1,0.5,Damped persistence,7,547,60,18,0.901,0.968,0.933
+Test set 1,0.5,Damped persistence,14,542,85,7,0.864,0.987,0.922
+Test set 1,0.5,Damped persistence,30,493,85,10,0.853,0.98,0.912
+Test set 1,0.5,Multiple linear regression,1,553,25,24,0.957,0.958,0.958
+Test set 1,0.5,Multiple linear regression,7,544,57,21,0.905,0.963,0.933
+Test set 1,0.5,Multiple linear regression,14,521,76,28,0.873,0.949,0.909
+Test set 1,0.5,Multiple linear regression,30,470,90,33,0.839,0.934,0.884
+Test set 1,0.5,Random forest,1,573,38,4,0.938,0.993,0.965
+Test set 1,0.5,Random forest,7,545,69,20,0.888,0.965,0.925
+Test set 1,0.5,Random forest,14,524,68,25,0.885,0.954,0.918
+Test set 1,0.5,Random forest,30,496,77,7,0.866,0.986,0.922
+Test set 1,0.5,XGBoost,1,561,26,16,0.956,0.972,0.964
+Test set 1,0.5,XGBoost,7,534,76,31,0.875,0.945,0.909
+Test set 1,0.5,XGBoost,14,518,85,31,0.859,0.944,0.899
+Test set 1,0.5,XGBoost,30,466,114,37,0.803,0.926,0.861
+Test set 1,0.5,DLinear,1,551,27,26,0.953,0.955,0.954
+Test set 1,0.5,DLinear,7,548,73,17,0.882,0.97,0.924
+Test set 1,0.5,DLinear,14,530,88,19,0.858,0.965,0.908
+Test set 1,0.5,DLinear,30,492,117,11,0.808,0.978,0.885
+Test set 1,0.5,GRU,1,558,23,19,0.96,0.967,0.964
+Test set 1,0.5,GRU,7,546,62,19,0.898,0.966,0.931
+Test set 1,0.5,GRU,14,536,82,13,0.867,0.976,0.919
+Test set 1,0.5,GRU,30,490,87,13,0.849,0.974,0.907
+Test set 1,0.5,LSTM,1,556,20,21,0.965,0.964,0.964
+Test set 1,0.5,LSTM,7,542,59,23,0.902,0.959,0.93
+Test set 1,0.5,LSTM,14,538,89,11,0.858,0.98,0.915
+Test set 1,0.5,LSTM,30,490,90,13,0.845,0.974,0.905
+Test set 1,0.5,TCN,1,562,28,15,0.953,0.974,0.963
+Test set 1,0.5,TCN,7,544,64,21,0.895,0.963,0.928
+Test set 1,0.5,TCN,14,539,85,10,0.864,0.982,0.919
+Test set 1,0.5,TCN,30,492,103,11,0.827,0.978,0.896
+Test set 1,0.5,Transformer,1,564,60,13,0.904,0.977,0.939
+Test set 1,0.5,Transformer,7,553,104,12,0.842,0.979,0.905
+Test set 1,0.5,Transformer,14,541,100,8,0.844,0.985,0.909
+Test set 1,0.5,Transformer,30,495,95,8,0.839,0.984,0.906
+Test set 1,5.0,Damped persistence,1,321,1,1,0.997,0.997,0.997
+Test set 1,5.0,Damped persistence,7,310,12,0,0.963,1.0,0.981
+Test set 1,5.0,Damped persistence,14,293,43,3,0.872,0.99,0.927
+Test set 1,5.0,Damped persistence,30,257,80,16,0.763,0.941,0.843
+Test set 1,5.0,Multiple linear regression,1,321,1,1,0.997,0.997,0.997
+Test set 1,5.0,Multiple linear regression,7,310,11,0,0.966,1.0,0.983
+Test set 1,5.0,Multiple linear regression,14,292,48,4,0.859,0.986,0.918
+Test set 1,5.0,Multiple linear regression,30,255,82,18,0.757,0.934,0.836
+Test set 1,5.0,Random forest,1,321,1,1,0.997,0.997,0.997
+Test set 1,5.0,Random forest,7,307,8,3,0.975,0.99,0.982
+Test set 1,5.0,Random forest,14,279,0,17,1.0,0.943,0.97
+Test set 1,5.0,Random forest,30,244,17,29,0.935,0.894,0.914
+Test set 1,5.0,XGBoost,1,322,5,0,0.985,1.0,0.992
+Test set 1,5.0,XGBoost,7,309,13,1,0.96,0.997,0.978
+Test set 1,5.0,XGBoost,14,285,13,11,0.956,0.963,0.96
+Test set 1,5.0,XGBoost,30,258,3,15,0.989,0.945,0.966
+Test set 1,5.0,DLinear,1,322,1,0,0.997,1.0,0.998
+Test set 1,5.0,DLinear,7,310,9,0,0.972,1.0,0.986
+Test set 1,5.0,DLinear,14,293,51,3,0.852,0.99,0.916
+Test set 1,5.0,DLinear,30,265,83,8,0.761,0.971,0.853
+Test set 1,5.0,GRU,1,321,1,1,0.997,0.997,0.997
+Test set 1,5.0,GRU,7,310,11,0,0.966,1.0,0.983
+Test set 1,5.0,GRU,14,293,44,3,0.869,0.99,0.926
+Test set 1,5.0,GRU,30,257,81,16,0.76,0.941,0.841
+Test set 1,5.0,LSTM,1,321,1,1,0.997,0.997,0.997
+Test set 1,5.0,LSTM,7,309,10,1,0.969,0.997,0.983
+Test set 1,5.0,LSTM,14,292,44,4,0.869,0.986,0.924
+Test set 1,5.0,LSTM,30,261,84,12,0.757,0.956,0.845
+Test set 1,5.0,TCN,1,321,1,1,0.997,0.997,0.997
+Test set 1,5.0,TCN,7,308,9,2,0.972,0.994,0.982
+Test set 1,5.0,TCN,14,292,48,4,0.859,0.986,0.918
+Test set 1,5.0,TCN,30,261,83,12,0.759,0.956,0.846
+Test set 1,5.0,Transformer,1,321,1,1,0.997,0.997,0.997
+Test set 1,5.0,Transformer,7,310,12,0,0.963,1.0,0.981
+Test set 1,5.0,Transformer,14,293,44,3,0.869,0.99,0.926
+Test set 1,5.0,Transformer,30,256,80,17,0.762,0.938,0.841

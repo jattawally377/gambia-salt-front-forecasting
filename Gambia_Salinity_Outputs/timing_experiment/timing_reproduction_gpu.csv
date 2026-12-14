@@ -1,0 +1,12 @@
+model,hardware,frozen label,frozen rows,matched rows,largest absolute difference (psu),reproduced within 0.001 psu
+XGBoost,T4 GPU,"XGBoost common, no start",5740,5740,2.0741739852905274,False
+DLinear,T4 GPU,DLinear main,5740,5740,0.0004990692138679975,True
+GRU,T4 GPU,GRU main,5740,5740,0.0004987106323248724,True
+LSTM,T4 GPU,LSTM main,5740,5740,0.0004998245239260513,True
+TCN,T4 GPU,TCN main,5740,5740,0.000499603271483906,True
+Transformer,T4 GPU,Transformer main,5740,5740,0.0004990997314457957,True
+DLinear physics,T4 GPU,DLinear physics A,5740,5740,0.0004995651245121024,True
+GRU physics,T4 GPU,GRU physics A,5740,5740,0.0004998168945320458,True
+LSTM physics,T4 GPU,LSTM physics A,5740,5740,0.0004996948242173005,True
+TCN physics,T4 GPU,TCN physics A,5740,5740,0.0004995346069343043,True
+Transformer physics,T4 GPU,Transformer physics A,5740,5740,0.0004988937377934377,True

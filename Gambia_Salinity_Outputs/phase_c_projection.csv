@@ -1,0 +1,7 @@
+phase,"fits (fold runs, lambda counted twice)","hours, no pruning"
+D (DLinear),210.0,0.2053848381122801
+E (GRU),238.0,0.3137136177777778
+E (LSTM),238.0,0.31614212529443586
+E (TCN),238.0,0.7316819049460616
+E (Transformer),238.0,0.5236955517505621
+E (all four),952.0,1.8852331997688374

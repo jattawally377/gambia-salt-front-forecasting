@@ -1,0 +1,50 @@
+{
+ "glofas_cell_lat_lon": [
+  13.475,
+  -13.725
+ ],
+ "glofas_date_rule": "stamp minus one day",
+ "rain_area": "HydroBASINS level 12 catchment upstream of Gouloumbou, 314 sub basins, 42209.2 km2, 1400 CHIRPS cells, cosine latitude weights",
+ "era5_land_area_W_S_E_N": [
+  -16.75,
+  13.15,
+  -14.2,
+  13.85
+ ],
+ "tide_location_lat_lon": [
+  13.45,
+  -16.58
+ ],
+ "tide_note": "EOT20 extrapolated from ocean cells within 50 km",
+ "discharge_lags_days": [
+  1,
+  7,
+  14,
+  30
+ ],
+ "discharge_mean_windows_days": [
+  7,
+  14,
+  30,
+  60,
+  90,
+  120,
+  180
+ ],
+ "rain_lags_days": [
+  7,
+  14,
+  21,
+  30,
+  45,
+  60
+ ],
+ "rain_total_windows_days": [
+  90,
+  120,
+  165
+ ],
+ "recession_rate": "(ln Q(t) - ln Q(t-7)) / 7, per day",
+ "discharge_floor_m3s": 1.0,
+ "wind": "speed from daily mean u and v"
+}

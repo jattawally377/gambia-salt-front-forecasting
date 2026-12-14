@@ -1,0 +1,41 @@
+Station,Column,Readings,Present,Missing,Present plus missing,Equal
+Banjul Harbour,Conductivity (mS/cm),16583,16538,45,16583,True
+Banjul Harbour,Temperature (°C),16583,16536,47,16583,True
+Banjul Harbour,Water level (m),16583,16583,0,16583,True
+Banjul Harbour,TDS (g/l),16583,16577,6,16583,True
+Banjul Harbour,DWR salinity (ppt),16583,9753,6830,16583,True
+Tendaba,Conductivity (mS/cm),34944,0,34944,34944,True
+Tendaba,Temperature (°C),34944,34943,1,34944,True
+Tendaba,Water level (m),34944,34943,1,34944,True
+Tendaba,TDS (g/l),34944,34944,0,34944,True
+Tendaba,DWR salinity (ppt),34944,12472,22472,34944,True
+Ballingho,Conductivity (mS/cm),157179,147072,10107,157179,True
+Ballingho,Temperature (°C),157179,152990,4189,157179,True
+Ballingho,Water level (m),157179,155533,1646,157179,True
+Ballingho,TDS (g/l),157179,150279,6900,157179,True
+Ballingho,DWR salinity (ppt),157179,101232,55947,157179,True
+Pakaliba,Conductivity (mS/cm),131892,131889,3,131892,True
+Pakaliba,Temperature (°C),131892,131770,122,131892,True
+Pakaliba,Water level (m),131892,131889,3,131892,True
+Pakaliba,TDS (g/l),131892,131892,0,131892,True
+Pakaliba,DWR salinity (ppt),131892,34547,97345,131892,True
+Kaur,Conductivity (mS/cm),156510,146421,10089,156510,True
+Kaur,Temperature (°C),156510,152325,4185,156510,True
+Kaur,Water level (m),156510,156277,233,156510,True
+Kaur,TDS (g/l),156510,152325,4185,156510,True
+Kaur,DWR salinity (ppt),156510,37634,118876,156510,True
+Kuntaur,Conductivity (mS/cm),163512,148365,15147,163512,True
+Kuntaur,Temperature (°C),163512,155451,8061,163512,True
+Kuntaur,Water level (m),163512,163464,48,163512,True
+Kuntaur,TDS (g/l),163512,116710,46802,163512,True
+Kuntaur,DWR salinity (ppt),163512,894,162618,163512,True
+Bansang,Conductivity (mS/cm),109259,101594,7665,109259,True
+Bansang,Temperature (°C),109259,109258,1,109259,True
+Bansang,Water level (m),109259,109208,51,109259,True
+Bansang,TDS (g/l),109259,101595,7664,109259,True
+Bansang,DWR salinity (ppt),109259,0,109259,109259,True
+Basse,Conductivity (mS/cm),31266,22434,8832,31266,True
+Basse,Temperature (°C),31266,31196,70,31266,True
+Basse,Water level (m),31266,31244,22,31266,True
+Basse,TDS (g/l),31266,22434,8832,31266,True
+Basse,DWR salinity (ppt),31266,0,31266,31266,True

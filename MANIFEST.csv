@@ -1,0 +1,288 @@
+path,size_bytes,sha256,purpose,source,derived_from_DWR_data,row_level_observed_salinity
+Gambia_Salinity_Dissertation.ipynb,19738902,39479c4e25706163668c3672179aef68560bb7820f5a0693ed85d629a1d89d68,"The analysis notebook, with the outputs of the full run",notebook,yes (outputs show aggregate results and figures),no
+Gambia_Salinity_Outputs/attribution_net_perm_by_lead.csv,778,7690b5f44f05b997526576b1b2ce5a2c8bac5dd95edac4c350476e680b2b695b,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/attribution_net_perm_by_station.csv,4922,3caa52eaa6e66e363756e4e138236db894209a679fc699260a9d1926a6fc77ff,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/attribution_rank_agreement.csv,80,c8c64807f349eb5d1799bf97fbdb9096959cd733ee5ab853785322576c6dd7b7,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/attribution_xgb_perm_by_lead.csv,746,355652b2c3bd04e726340a5655ac20ab5e2df65286b0553400b5524523761ac1,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/attribution_xgb_perm_by_station.csv,4776,46c82c99576478ba9287111737bc408c6ea039a53146f24598061be6682cc818,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/attribution_xgb_shap_by_lead.csv,444,ecc2e757095f9978d1649a0a7b9221b3238ebfd720413c44fd17bbca23ab3cea,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/attribution_xgb_shap_by_station.csv,2974,438dd5a88b2e76f235766bd3f16fea10d3325b6f94e551557d3516025d4289ab,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/baseline_scores.csv,3528,4f8ca7dd74a1acb5ab29a7a084a21c1ea84f1c83ad73d3bc01bab0d2a1ecd53c,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/best_dlinear.json,97,259b249cbb9ddf44e32b144490647ad2b495708bec302e6d7fd0c17a47021541,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_dlinear_deep.json,100,f8a277a0e22843165f2bb4669745feaa43edfc8c8b2e83d301423cc5acba6fd8,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_dlinear_e2.json,189,8a85c15088f7b10f945373a5794aa8417ab822c406bd9de28ca539f986cbf8ad,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_dlinear_e2_option_a.json,199,14fc152f86e80e5fce1d58a3882c5b80ae26a31382499944c2b3f0e9b6f61aca,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_gru.json,287,32ceb3118f2bcc0f6fc5e5c311104a2e721c97d266af4cb999e86b2a55001f80,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_gru_e2.json,299,19d344820715b93c0e0d1fe3226d2c1d783332f015ecbc1bd2dcd2acd84ba9cf,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_gru_e2_option_a.json,224,dfd3e9e9481119c7bbc61c986149bddd50c92601745994603383d2a7370be838,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_lstm_e2.json,338,d659b1f3baa643026951bf26dc8c40728bd1190d821b52ed0de2df1c7254057e,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_lstm_e2_option_a.json,223,4e924a200f058652e40cad4a0a430d1ce62658cd386d6238afef24f05ad6f9bc,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_rf.json,96,e2e6ac7bfb8f1cd205874ba943c5fa8c9f0c5d5bb59dad936d850363eed09bf3,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_rf_common.json,96,0f2be8eda84dd55093fdb7e8f3bac025da4a55b134857d8bb94ff844bf7030ae,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_rf_common_nostart.json,97,e770deb6b2f39a56452b67a4787489ec7f8ca1b93407f6c206546df8e5c0c96f,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_tcn_e2_option_a.json,448,42efc6626808006ea2766636a22ada20249bc5afb65f8de6212726687bce6f39,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_transformer_e2_option_a.json,485,dbbe7862e962a3d8e53f542e09e7c5c3b0d8b956c6e73ff6d3e26b10e7e14147,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb.json,225,f8b4cc43e36e2c925b0cc2b4389d01f03e3dab0333696bff7aefb8a8d95e1ff1,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb_common.json,221,15ccb7be220f537a4dc7afad973f870d0a07dfab8638c3b5d34d075763b1ae91,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb_common_nostart.json,222,36d663f4a991ae92840a3b71507c5eea4abce6507d10c8896f7b2778b8b68af3,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb_v1.json,222,9d1cf071e20baaa88daa89e94a7fea93809967a7e0885ac7ed4c8f73d6e4a72c,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb_v2.json,223,1fa52dc2615fac89ee6d4d350abb8deb6a92a7ff755914fa359102d9b16ffdf2,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb_v3.json,223,3b709e2135d5249933277ead4aa61e7b715579028be354f9e8700ec94861763c,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb_v4.json,225,f8b4cc43e36e2c925b0cc2b4389d01f03e3dab0333696bff7aefb8a8d95e1ff1,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/best_xgb_v5.json,223,4b3fcc165c1be7e76d9a08f677b32c2964a5bbd38d8e1031eb22191a5fd1d7e9,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/computational_cost_final.csv,1733,87354b4cb0cd2790bd819fbd170d7c8a3de80e5de87d03472a5710291fcbf9c3,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_check_present_plus_missing.csv,2234,b37c28524a872f07f121de26f2498d9a09caef471546fd6606700dc5eb6f9d25,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_combined.csv,2632,72b702e9e6580a925b40c3a3343b802ecafc562070ec53d825d556d88a5fb469,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_ballingho.csv,1188,6498200049418b4f04cd0101a08d9999c03701dbe662165c6def74c4bff0396a,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_banjul_harbour.csv,1157,17035f28de4c668589c40cfd48a72c9b34ebbe09a090515333c3a96dfdbf978c,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_bansang.csv,1181,651f43bc2773bef22fd6a2f9407adb7c81cafdca76cd9db5d9fb6747bbe94ba6,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_basse.csv,1172,6087092a3dacd0b924d54f583292f4d0f158264ef3c0d88ba2ffbdce6b558ed0,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_kaur.csv,1175,2da2c4196006cb424d10aaf884d0b0e3e0717c0428f2a48f1959ddd97db86330,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_kuntaur.csv,1171,00cd2d00d6c594f65d58ee896eb87ff6a62b9419bf45331bc274d06acd506743,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_pakaliba.csv,1174,2411090cb4b254f7fd7050002ce090c1ae886901a982c2c9faf1dffcef7d8d4a,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part1_table_tendaba.csv,1169,7b923cee58d073ef82f71e67291a9555499dbd3b98881a641488545985e59733,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_combined.csv,1436,449aa04a4ad38420371f3fededdc1cb6ba4fa979281f7f86ddb8f60b9c984744,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_ballingho.csv,714,0bb92eae1ccfcc96e079fe83e3c10be52bfbcbd992aebb876aee6e2fecea7dd5,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_banjul_harbour.csv,695,ec57c99b44f297b752e64d60e4b6d155037a3a36f2551eee00580e4ba1dae3a7,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_bansang.csv,708,c4969e41df2e829262c4bf20b1cbd00a6fac207acd51065e755cf020ffdfdf26,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_basse.csv,699,954334daefb4b461c31ce3a6bdd7d056eeccde4b5f65631d790921641344549a,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_kaur.csv,713,e0d6495ede23bfe3df49fd4a407adbd20e97ea6955e0f2c7506375e7ba5d6037,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_kuntaur.csv,714,64b9edc777b6ede88b4ca7d7e0ec1a1473f9b127d8721fabf7dbf2cbabc96f14,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_pakaliba.csv,707,4222c8793d5dee007218d35fb9acd134a6dac612ed8e75835d79aa76b4d8933d,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/data_overview/part2_table_tendaba.csv,700,79cfebe2f9ee357d50a362493476ce265da4712c703632627cfe913f8c13ddb4,Station summary of the sensor records (counts and ranges),aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/diebold_mariano_validation.csv,22426,78cce9bedb84b9f039443506e5946a82fde6325585cceb095c64e7aacfb92ca1,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_figures/contact_sheet.png,632491,6547800232c5a3e1c7d76a7e2aa97db7e2e71b8db5b57d27c6de41b4b1da5676,Contact sheet of all dissertation figures,figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_3_1_readings_by_station.png,82675,8389d6be4df9821fc3c1cf04f07f25d9759130712a547527eb49cb70f40d6ca0,"Dissertation Figure 3.1 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_3_2_front_extents.png,154409,9be8efa7f576a8f259aaba981c83040051ec051081bfe696bcd4d46199427bf2,"Dissertation Figure 3.2 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_3_3_discharge_trailing_means.png,242185,e7ab8488031b88ddddd229ec4f9ce0f97f53f6a86ab7ef1cf6636bbe1991db45,"Dissertation Figure 3.3 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_3_4_rows_by_class.png,95261,ac851c7cafaea1770c382ebc3798d34926e675358978cdab0c7ae4782a382907,"Dissertation Figure 3.4 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_3_5_walk_forward_folds.png,71522,ac61a5315728a691f094fd4be54b0a60953400c6919e6665d1902f3b10558870,"Dissertation Figure 3.5 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_3_6_reference_forecasts.png,97048,34c03e5667e7331d609e7bf32f7291c175a9b2ccb4e2ad0d2c4e0113f8fd169a,"Dissertation Figure 3.6 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_3_7_threshold_shares.png,143412,9905d8ba31e45fd85b65492eeebffdbab1ac742cfd848506be874a72e69fae64,"Dissertation Figure 3.7 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_10_training_validation.png,104097,42987d13ccbacc6c301a79d3898bcb74b891573a043cd3d3d256b0dc3c3322c6,"Dissertation Figure 4.10 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_11_driver_shares_by_lead.png,91889,24fc88d0843049e9eb75fd2f57243e38368bc2eff2f5078f5ed183569ed56a6e,"Dissertation Figure 4.11 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_12_driver_shares_by_station.png,200659,87fb89f1b4044248a21f67d1c1e5ff2a15163d48ccc89a746389f141501ed924,"Dissertation Figure 4.12 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_13_shap_beeswarm.png,226452,5f2200a392b5af6f0668fcf1b808ae9ed8de5544bf47278b6658ebc31fbbd1d2,"Dissertation Figure 4.13 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_14_shap_dependence_q_mean30.png,215770,2e0b274946ae1d7cec57163dafe88432dcc80938476ce4bbaefd98cc2619781d,"Dissertation Figure 4.14 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_1_seasonal_salinity.png,232281,9db8d50e45035433382a5975cb4782fa268e7efe7942bccefc3b4aa43dd75360,"Dissertation Figure 4.1 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_2_monthly_max_front.png,167250,4dafb3261d54d65ad007fd2970ef86a746d612c64d2661e02b4c248f5e01154b,"Dissertation Figure 4.2 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_3_dry_season_flow.png,232573,9f94b20530405948154ec131f71388ca65559826cad6b4bcf3577fdd5b78ea54,"Dissertation Figure 4.3 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_4_skill_by_lead.png,294726,169858067d63c1e759908dc6df33112c589d975970caf8f3a50551e0cd616b07,"Dissertation Figure 4.4 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_5_kaur_test1.png,212830,e95e7e5cf6b5d274a1387fcf6c99d74201a52eea9d324ce5981c0f07b510e8b4,"Dissertation Figure 4.5 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_6_test2_by_lead.png,241664,3c9ee2e54101783f4418f15578f2aa4f61ff83ba9cf72d73897e9bc9ac1a1817,"Dissertation Figure 4.6 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_7_warning_f1.png,341175,bd337696b0ea2dd63fcd0549a37ed591c47f5337ee22637eb53c34a55a0a3d1d,"Dissertation Figure 4.7 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_8_cost_cpu_t4.png,125525,2564ad86471f0d8bec2d3e5b7b3494b39f5c10d9eb54d20f96ca993c54565f14,"Dissertation Figure 4.8 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/fig_4_9_skill_against_cost.png,93709,ace03290e0899bd70976e8ef3f7c49bbe4a50a1f61000940c934a2a593009c6e,"Dissertation Figure 4.9 (PNG, 300 dpi)",figure,yes (figure),no
+Gambia_Salinity_Outputs/dissertation_figures/figures_index.md,15873,7172e88ca120a2fb108104e17e64d5e23e27a5cd73e0e4d48104f05588c04acb,"Index of the dissertation figures: question, data source, checks",figure,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_figures/spot_checks.csv,10091,6a0b9167a7a107af14070dca8f9f3d969ca9c79e4a92e49bfef6e162d75d718f,Values plotted in the figures checked against the saved tables; label overlap check,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_figures/xgb_refit_reproduction_check.csv,1701,cbcf032eaaf4d838bd121418d16b08827a88dfde499df13a6e8c6e0a1ba6c7a4,"Refit of the frozen XGBoost against its frozen forecasts (largest difference per fold, lead and seed)",aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_4_2_skill_test1.csv,377,ca0658455d6ffacdd4bc2d2afd2f662e5558a2b116b5ed7f35ec7189742333cc,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_4_2_skill_validation.csv,383,44e68a59c4b9e4980feb1892e1283042f6579af08e681ed24a2a0c6f67dc06d1,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_appendix_skill_rmse_mse_test1.csv,638,598b2044a8b379d0729809944658112ab4e121653bf41440a6a959115f90701b,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_appendix_skill_rmse_mse_validation.csv,650,7bab33085befea2bf586393903dedeb75c2aa3e3bfcf2d9804a1ff1071210ba6,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_complexity_ladder.csv,531,c1230bdc944eae3603d07b63a8fca507a44fd03ccdce56d41040acc39e4ad11e,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_field_counts.csv,533,824f755d2886fb913e8fdc41fac06cd75a8612e714b806453b42888579ccfc7d,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_mae_nse_pbias.csv,2343,44ac8f6099aee10de0a1ad7d9b193953038695954e9c3fecfa0dbf0f8d36e137,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_model_settings.csv,4819,017b339850db0055ed41670ce5d34f6427989db56ce22061f58971deccf1b86f,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_optuna_studies.csv,3806,949fabed073f8b4568adaa3c174194d346537612ac9281de5b26bf58c2503954,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_season_skill.csv,777,db40d2d63c7d607b545e843bc948e8492a89d0f32004dedb11436a6ef02b2c91,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_shap_shares_by_station.csv,270,13415559638b05915fdedbf4383cbefea39954aef463ddbf0a4d5bdd691a5782,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_threshold_shares.csv,735,f52a8192e8eca1dcf24411cd0ca25a0ce88cebe6af6d454afaf3e401cb4d54b9,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_warnings_by_station.csv,5795,682e3f99ce9328a6b1988ca11b31ac33d468e90e865310840a38cc22adeedd2d,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_warnings_f1_test1.csv,707,d708c9af23eba2d6bbe64e698d184aa8ad45c8b4421135e5f07558e3a6c88f22,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_warnings_f1_validation.csv,707,c3e424de43b2b1eaeb751d6349330f288ed1a90c393ff2811f4697c2c6fea6d1,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dissertation_table_warnings_precision_recall.csv,8218,065f58c37c83ac548b6a81dbe00a8f7be8bf2bf3336fbf19afcbf03908beb81f,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/dlinear_deep.db,266240,d712fb0b2488c705b1e6b9728bc61cfd79f9b4bb8800ac683354c5e3b777a251,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/dlinear_deep_w1.db,282624,85b7acf9095e7b59f5c1d83151254774deb62133acf70273e86c68b926681fbc,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/dlinear_deep_w2.db,282624,bae9df9a068a8918e85f9bddf3aaeb25729514f5553206610d469f3afed1d60b,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/dlinear_e2.db,270336,38f759409eb67026597e37d5246b6b05095356e4c4dd1792b3e7f650e9b70e7a,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/dlinear_e2_w1.db,262144,3a4843ed56e7421e033282d1e6a41a6be77c673392eaf9d751938d4b790ffd14,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/dm_lags_and_effective_days.csv,866,6ce5aa92e48927f99ed50224a912fc9a57d78234ed5d4ad8f517a6cbe90454c9,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/driver_choices.json,796,483d53c7a89c210a053fd610d668d92fcd828b04f5f0a90e032b4d01a10e70a8,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/driver_table_daily.csv,1367260,9ad4a3bc1d82d1c8d25631d6e9fb4818fa3f9d877c92e180e2a2c16babae4cef,Daily driver table or long term low flow indicators from public data,public data,no,no
+Gambia_Salinity_Outputs/drivers_extracted.csv.gz,1039069,29d4d513726e69a3a29ac3daca6b3c380aba67102a6a4dae8e5ae296f8c613ad,"Public driver data, copy read by the notebook from the outputs folder",public data,no,no
+Gambia_Salinity_Outputs/drivers_update_2026.csv,5621,377b42724efafc5ae36163cc3839c3ca63bc56cc3043ff92fdef4ccd59f6e05b,"Public driver data, copy read by the notebook from the outputs folder",public data,no,no
+Gambia_Salinity_Outputs/e4_validation_scores.csv,1721,32f0679f5863fe11cb1fd64d1f832bff22c5f87a414fc99015a95eaca709eb7f,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/ec_equals_tds_check.csv,189,76b7297b61a21fcd093e0a5e3131a326336c349e570d2bd973a0a3baa625cb5e,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/extract_drivers_local.py,4011,028848d25349764f90ddc0b1efc24899d53213abd21223fc5260faae832d506a,Script,setting,no,no
+Gambia_Salinity_Outputs/extract_update.py,2592,ed2601605e9f13cfe5291d65f3d76fa14e211a06e16a98273d0615836c2d3232,Script,setting,no,no
+Gambia_Salinity_Outputs/fig_front_position.png,133907,45662d4db81bef4208bc6728704a26604b676cd76eff487f275f2cd2495ad147,Exploratory figure,figure,yes (figure),no
+Gambia_Salinity_Outputs/fig_seasonal_cycle_by_station.png,152435,faad265870d3bb6d57d3a01b5f771c50e85c4a0795cf2ff152ca77698814a546,Exploratory figure,figure,yes (figure),no
+Gambia_Salinity_Outputs/fig_skill_vs_parameters.png,76306,00d09bc04f516257f894ccca76b8210e0e48f64f94d0ebc4082a79a753ed8ee9,Exploratory figure,figure,yes (figure),no
+Gambia_Salinity_Outputs/final_validation_results.csv,20215,1161bd14c73a5614f5de88e8ecedf6b520af69624d766b2196a45783bbd637f6,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/freeze_manifest.csv,8860,aabbc01d2c567e60a3d351f9e4093ce73cd1e817f4356fca7a127e7e10d47677,Frozen settings of the 13 final models with the SHA-256 of their files,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/freeze_manifest.sha256,86,b5e25168041bf43bdd29c9571e8d895bdcdd66dd0c206bdef6cf78c9fd04eca0,Frozen settings of the 13 final models with the SHA-256 of their files,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/front_0p5psu_dev_coverage.csv,196,6e7fcb6e77c8f0218acec0d13aaea1a6e33a26d09c98233f6df3ebddbebf9865,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/front_0p5psu_test1_coverage_counts.csv,188,721b3d1f31b06f3024e6d42337f019bc87115335b18c0a87ba306b16bea09bc9,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/front_5p0psu_dev_coverage.csv,195,346b96ea54656447939445fbaee147eb53e2a3901a6ef333c727014f0693883f,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/front_5p0psu_test1_coverage_counts.csv,182,a62ca3f87a591599c931f39583ae4382c05c6525292b902425f60c4d89e6497a,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/front_errors_validation_summary.csv,10440,e1f5b2b7652915148baf3106312741cbe3f8ea85dd256b9b008abc09072f86e6,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/gouloumbou_basin.geojson,894097,c9d42a9afa1998efea264576a3ef6059776d10c9e948a4830daeb707ee72166e,"Public driver data, copy read by the notebook from the outputs folder",public data,no,no
+Gambia_Salinity_Outputs/gru_e2_l0.db,303104,46e997e23159909ec21f8941a2328fa26b23c703a590216e1055f67a5189c027,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/gru_e2_l0_w1.db,294912,857a91549527ededb7b839654e1933610d247a46dfc1db68bf3ea7f09f175f83,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/gru_l0.db,303104,d600b5b875111e1450d00ccd139dbecca67d2546a7a5745d313f915ab0ea5db7,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/gru_l0_w1.db,303104,b9cf336b2e28ce762c2e0fc7648e112cfdc2c7c71cefdace6f61dfaab8d27e30,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/kept_version_by_model.csv,682,352d971c3cc11f9ffcc5830ae4bbe8d71031ade958f729045307c82b1636754d,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/lstm_e2_l0.db,311296,33f8d15ab19559cabb5224411c31f4465df0328c069ce9c429d48e97bcc7b43f,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/lstm_e2_l0_w1.db,303104,664d6ff82bb9072db19b1c9c7f888dda1e6787c84c713842d482ba4404dd25db,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/model_cost_dlinear_deep.csv,771,c7bbdf36f4d53c1677146f58f300a03a51d819341948c87d2c84dfcd78927e13,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_dlinear_e2.csv,764,612bb773fb4a6876035dedfd382b78c54e0aebbcce9f6e35d40836e07434a415,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_dlinear_e2_option_a.csv,1997,c2d89205457ad5bebdf991cf30179603a3d748fe1fd4892fd8b80c1696131ff6,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_gru.csv,1359,be7992d6516ecd70b35b742060f9d48fa8030ec21a3bf4f11161d84fd5a17856,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_gru_e2.csv,1372,1be51305744e28af8ba808df4f23eb8f0ec3e52be6aaad274fb9ed099016b114,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_linear.csv,4733,7e5cad895e5e84bab4918f1f657a5e8a9622b669f1426a7e8a18d6c2d3139422,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_lstm_e2.csv,1406,f5c9995ff127bdcb79d62591a7965b80f5ce3cdad4d6ae36189421240869c3a5,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_mlr_common.csv,890,364d93ddd24fd9b0bb869f26ccd2ae908242f0e2372a27acd7c08fb8c9005fbe,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_mlr_common_nostart.csv,992,a1efbae3b6e6aa5ca295785c0b84a9e6740c2c744e49d3aad8e0ff78df549255,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_physics_option_a.csv,3774,14abc95df3484dc12f9fefb8b8c32fcf5c259bead8290638cb41698b3eac7ce8,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_rf.csv,2669,1acbbe205c6d2fac6057bbe95a5dc264697bd5c7923e5e35bc070ad83ff68ba9,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_rf_common.csv,4532,6022adde9dac1bfacfdc7f6c1c1e88e6695baccc593179fbe44b98029bded9c8,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_rf_common_nostart.csv,5045,ce8f3a109f06787ab3f4cd673214d8af4812eabe06a92c3c70856da9b191a7d3,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_summary.csv,148,292198bdf75d7ddc78df2adc11313a2f257fa39407772f8a2995a412c2c6b7e2,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_tcn_e2_option_a.csv,1906,a096a8df7e15eb8418cfc94cacebfae36538ff2323ce752f89a9a161bf94d7c8,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_test1.csv,7009,a860053599121222a75aabd94f54c020f292909c7f66ab650499f6c492cb63fa,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_transformer_e2_option_a.csv,2071,8229110a107f8e59d73977f0c86ae327db8135646861d2aff32bb33753d99181,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_window_check.csv,1976,2e367ca7c4c946eeec028891dcc7f86be4997932637006c67171dbba7b990151,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_xgb.csv,2503,527879ff7fe36bfae769503b4636be5835972d23bf3588f955b2521711ec96c0,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_xgb_common.csv,4322,15ff60d846fdf3ecd1725e5d16ebb7ac0c4f9d979e4bda6302e042bdcb8f1619,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_xgb_common_nostart.csv,4840,a6d031f8b84ec501bc55f001da086428362f61ae4a148fe0aca0c2e3eae3870e,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_xgb_v2.csv,2512,ba133aae50ef48ebaa62b022d27b83ec84bdb1586b68ddb717222bfb4c0a9d4b,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_xgb_v3.csv,2492,44029d8fc79d7c48f7b168d97b0696a5577c9b9ec5bc4068f827cb6403234424,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_cost_xgb_v4.csv,2518,3937fb6848270156733ca6b40e1c785d105f17bd5f05214efef699e52e545071,Training and inference cost per fit,aggregate result,no,no
+Gambia_Salinity_Outputs/model_scores_pooled.csv,2527,346fdcfd9ede570d878e745e376e11992adfe92dccf49dd767ced47ddfbae0b2,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_dlinear_deep_trials.csv,37218,c1b2cd2b4eb94e60b1fd99edab24d81affc0fc1a377b1c6f75e268125095e9a5,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_dlinear_deep_w1_trials.csv,38657,94150e79e0d54c003c733255038d3241f5773e1e09db27e67405928c04db7f01,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_dlinear_deep_w2_trials.csv,39022,d2a2d692340b3586567e932cef64a9e2e9c5300e85da6039dcb177bee89e4520,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_dlinear_e2_trials.csv,37476,6c431b01b734b03da2e4ffae1013314560c48ca079a67a564d2793ddb3ad02d6,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_dlinear_e2_w1_trials.csv,36352,c13e50425c5764768014a17559836b5ad5e0b11b01b3c5be4d828a701983eb8a,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_dlinear_trials.csv,25951,646b5d8473136fab7edd40c53874a5a9ff2df9a62b5dcfef4ad01ba117f1e4ea,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_gru_e2_l0_trials.csv,43734,81e2fd1328d94f2eb9a56946a56a176cf021f0cafcae49cdf4916b88ecb9eded,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_gru_e2_l0_w1_trials.csv,42645,289a75d00dadb834770763fde92524f52781aaa6fb345fcf58e24a88bf550956,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_gru_l0_trials.csv,44113,25ea68330f187b23c56531b2d7fe6ced622486e9b1e8a370fc9d6bca111e39dc,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_gru_l0_w1_trials.csv,44052,3eed5b51872df6194ba6e53991e1ff4616a5ac1a69bc0484b044b40ef57c1459,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_lstm_e2_l0_trials.csv,44325,b880058621155d1ce303ea92cee227a13e813ebf0c8eb0c3e4699480674d39df,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_lstm_e2_l0_w1_trials.csv,43347,0224a0bc90e69d2d0df2b747aea3496c48146a1eb214ae78a51ce50e026ab054,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_rf_common_nostart_trials.csv,23368,6296e03c621ff24011b4aae385f612d8e4520597e1602ea2a7aa672e1d5a6da0,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_rf_common_trials.csv,23459,c681464f36e6cf2585c755a69a90108ee6fa85026aa0305ede7ba39f8623fa61,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_rf_trials.csv,23301,4b3049ce465e968124cbd6500d49976e6ed4ff944afcc06ea9ec611c8443af84,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_tcn_e2_l0_trials.csv,42861,621ea96b4dfc71d8481e018001cdc549ee9103fa8479382b9a2ff5063bc8751b,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_tcn_e2_l0_w1_trials.csv,44340,6ea9637fd9a72e2fb8bddf84b081e9706b2e2862f82856fda9f58a3b32e54f11,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_transformer_e2_l0_trials.csv,45545,f954960faf1fc826053702a716ff4e8ac332c9a02ad03860002a0d8a47dcd8af,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_common_nostart_trials.csv,42926,55865bd962687ef10a099195141d09b0a9f300fbb43f492f3d834991bb59ffac,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_common_trials.csv,42636,85b41f4a998d9f61b3f2f1c27a3df69f8e2ce944968b566056cf9e33d4941e0f,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_trials.csv,42929,cd36c99f7b1c3ac47ebc43596d0d39d839604d825558190e8179bfc108ba5cab,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_trials_v1.csv,42566,a356d70bcb55e86740a6ada3aab31f65c7285b6154486f92a62ce58ab2d9a9d7,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_trials_v2.csv,42808,b591deaffe7921e5f692178c5e829626cd02b3da2cd9f1dafa73ceb78e618fbd,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_trials_v3.csv,42826,faf8f640f3cb263505fe5487ff4173fc2b4ac0b7d3d5fac82233eed95ad81155,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_trials_v4.csv,42930,8a3a4dcafa11f3d2e57789bc639d81d046c226b3fe6cc4f6dc06141115e85a2d,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/optuna_xgb_trials_v5.csv,42929,cd36c99f7b1c3ac47ebc43596d0d39d839604d825558190e8179bfc108ba5cab,Optuna trials exported from the study,setting,yes (aggregate),no
+Gambia_Salinity_Outputs/pdfkit.py,2832,6268ce0be805a913fa25bcacafdea8f854e57f5490a3ec26caf6da7369c916d7,Script of the PDF reports,setting,no,no
+Gambia_Salinity_Outputs/phase_c_epoch_timing.csv,402,c32b53deb59e6d785c00583736c926737746c42452b1e205b5ec29bba4c5e969,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_c_projection.csv,284,453cfe47f89895c639b48096878250655c1860e0ee59e5b52d611d7e6de8d9d7,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_dlinear_e2_option_a_sweep.json,3818,8f19e97e5de6fac890e5098225bc9f9db21ebd84c29d8f02245946a8b5a68e42,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_gru_e2_lambda_sweep.json,475,1fd579f06d4e85fa42daffb588eaaf82c4104c527fbcfffb3edc2c560aea43a5,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_gru_e2_option_a_sweep.json,3839,89b488709b263686ca0f339567b453a3feb1e9d1c84fc62802c857abe9a00630,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_gru_lambda_sweep.json,289,df4910897d165eecaf814453e6e748ee6b0786ddcfbb76d46e3667a7760d112c,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_lstm_e2_lambda_sweep.json,471,c30e48dff7bf82af32852c97c210c15b4dbffbfe32901acde4713fef9df6ca8a,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_lstm_e2_option_a_sweep.json,3798,b110389174e2448fcafef7b415f5628ec7e86cd6542f3c9188d0c199ce6552c1,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_tcn_e2_option_a_sweep.json,3882,e63f97acf3d61047e729ba90c66667d487ae846acde5828440e3e6586f9c6988,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/phase_e_transformer_e2_option_a_sweep.json,3921,a60ca6c126d64657b3269fd994ef1c1b74d478b64365103c1ac9149d7421f92d,"Tuned setting, lambda sweep or driver choice",setting,yes (aggregate),no
+Gambia_Salinity_Outputs/q5_low_flow_indicators.csv,4173,5aa01712289a491c2ce07bd3f2d41bf8829b99e8453e35e595eb298003c962ed,Daily driver table or long term low flow indicators from public data,public data,no,no
+Gambia_Salinity_Outputs/q5_low_flow_trend_tests.csv,620,0ef7651253c36c91ae544ba63e9393c4b00f0429bd201f54c65a3f2907163e91,Daily driver table or long term low flow indicators from public data,public data,no,no
+Gambia_Salinity_Outputs/real_difference_rule.csv,19566,5b5f3347c5ee2488ca94eff821eaff8cc81b4da768faa7bde1a106f768a1fb5d,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/report_adjustments.py,15978,d8e5d3be10e2cc188ccead045ccb01f4723630f9b76e6bde3d3f59644e71cb74,Script of the PDF reports,setting,no,no
+Gambia_Salinity_Outputs/report_appendix_mae_nse_pbias.csv,11021,4d8f4e13aea9123d8acf69e3658a867acc3f10b9e68cd0603cca1e196666a458,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/report_dwr.py,8337,7174dc6c2e256a4fc7aa8300ef3d09ba97549f0157edc7649a1c027dccdded5a,Script of the PDF reports,setting,no,no
+Gambia_Salinity_Outputs/report_dwr_final.py,8238,d5141085b761dcd89d19e06276e63a0b3bbcb16f0549c91972be707c85eb2d92,Script of the PDF reports,setting,no,no
+Gambia_Salinity_Outputs/report_front_errors_common_days.csv,1617,bac7385f459d8ad91d466aa218114195ba575334c9f9af541f87fac77e8c4116,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/report_front_extents.csv,1171,6b3fb854cb51c6edcbd14cf8895b36baf4b47e55ea46449bd175a4645797fc2e,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/report_station_season_scores.csv,17401,425b9b98fac48b5cd71218755ec29dd121e47a35b2b1133d6fb23cc7a70c1cb5,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/report_values.json,9284,913dd7a3702f9fceecf2299bd92a35cf3eedd99c3bd38dbe1ad0ad901f37bdba,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/report_warnings.csv,148496,1d539d8df5bf8d0ebf4e08ccee0d945858890ce11ff4d6b3f4df247089ca51e4,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/report_xgb_shap_by_station.csv,2986,e664e632a2549ea68bfa3279176f66f5ff58cc488bcd23696e4630434301381a,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/rf.db,229376,ef80623b13b0f9a2da2172ae81f167a97c0678864b583969a0a628dd2e635d33,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/rf_common.db,233472,6d47c54dbfcaff08e3c358599de20f1152e0a23bf52c5820610918a2044d4c1b,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/rf_common_nostart.db,229376,51b71a0fefbe57d381ccb99acb4a119f11140b2d28d8600e2e85e1c27544e33e,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_season_gru.csv,2790,d8c18dc0e56bf9afde066ed01c9a98bee76003195b1c31c530fc4cc48f4629ba,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_season_gru_e2.csv,2808,30a8220140eab40a2e22578809d982254be4b8b08b9dbf0b03a7ded011a9b0f5,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_season_lstm_e2.csv,2838,91365996bfb795987271debad8adce762e4fbcfeee908f8591cc44277769e321,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_station_gru.csv,7717,9db6bc3bbf5c095cc4fcab04347c2b23feb6a11b2d13935c5a46a87929aec873,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_station_gru_e2.csv,7807,24ded8711d70e6ae43f317e01b37fcbcf3b9b3f4df7be94d86324c3329afc3a8,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_station_lstm_e2.csv,7854,bc08a4f2657d4d3bd3670358977b73de52a7e4cdba1b2ca53f2318440e710d56,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_year_type_gru.csv,2801,b6983e85ace7eb6370087a3d9a4199fd6da7d08bd0d729ec8b2d494e03609be7,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_year_type_gru_e2.csv,2820,ecff407ac68cdc973324c0b39f495da239a7bebd5d53cd0858c6829bea0f626c,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_by_year_type_lstm_e2.csv,2824,4a6b9a68dd3b9de1d8a980b18e25fe4d24215b457c6098c0725a350aa6056eba,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_dlinear_option_a.csv,2129,5daf7aef654732bc198fbeefef6d307778bebc916bde0805477be3ba18fb3bfb,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_networks_option_a.csv,5295,1adf9e12fdefb9050c6ebd912e9cf5ffedf40b98f2a0fe0ad79bf48f92207a2e,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/scores_physics_option_a.csv,4066,f3e4424cc4c4d4c46f9723e1352b5bc7964b4203725ed41e4e1c58babe0c8653,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/sensitivity_banjul_drift_scores.csv,7373,ce88d86018094f35748413d6108f75e83c59553de67891c7e9c571d2fc3f4b4e,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/sensitivity_temp_32_35_scores.csv,25910,f8ab30a4c826038fd03769b0a93a9695f67366c53fe739287fe99ec538c97a2f,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/skill_by_station.csv,1086,8a4e3a6bb4fe3ec2d01202f6938eaf16e40477b3116947e570f9e313d1d294ec,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/skill_formulas_and_flat_day_sensitivity.csv,2278,19f32a80101f8a9a1a38a670a0f44a443b712467bedcc78133b12547433b492a,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/summary.md,5241,77d1cc4118474f9f817bec980371a0aca8be9005643cd8ef5621f9d7f17fde13,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/tcn_e2_l0.db,299008,e33a9d0b72348e7a67377761e16d00a45a13c19213702ff66d66e2cd2800d04d,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/tcn_e2_l0_w1.db,315392,497d1d008ee60527dffcf83965bebd74770bed06c3f51bfd0269a778ca949575,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_diebold_mariano.csv,51269,8e5999b80b4b68e0adefec2518ebf06a46d9d8c2f26c26efafaeb24c7b4562ff,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_front_errors_summary.csv,10062,ae2680fb9ad667f86d520e81f2690f1b41fad723cd93275d2195b5ab0b3f27dd,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_rmse_seed_spread.csv,10183,b8c22f7687a85adf233eec3a98cb7d22d872fca2eddacd192c0464269ae7f91b,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_scores_by_lead.csv,27970,08fc25b13c14e37ffc690a6b1b6a70be2fe1abb5de1589601386657c7ecf33ac,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_scores_by_season.csv,40778,9d4db6ec225eaf8d0caa367b124934bcfcc0ec3d3aa7e4759bc37f66afc4cd95,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_scores_by_station.csv,57610,4bf960e89c6582659578f67df574d4341bfe38a6a37b815ebe28136f682dec0a,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_scores_by_year.csv,28015,3172a69544d6b4d7d31ca219d9b1d05a05b018bea1eacbb93b9a12f8e278cf63,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test1_warnings.csv,92697,dce525f8a9854e79ebd910cdd87038997fc630e1b9b9193d0c1dc1c38fb1d878,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test2_conductivity_units.csv,76,10d618685b820659a318cf5a71024e941d7dbb375c1925fa4a6d7f7f4b1902d3,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test2_scores.csv,67031,c205d85249f44f6e04b902064cfe4cc1161b0c09e5d51d346705b4d6f63fea0d,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test2_sensitivity_found_after_test.csv,3756,4171b6f5954d5c1c7bb2d8fe68e40282a79cf4880b6b44f47e2e0b5c0d0ccf0d,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test2_sensitivity_tds050.csv,9802,9199793b4288818a74cf126ff7b2afa958e7d8f03c3a485915d83b0889a3be1a,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/test2_tds_conductivity_ratio.csv,227,a2509a4f6caac46d39863a61a7ddd488eef06ce07ad1730d16d3a6cbb7983af3,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/tie_rule_comparison.csv,585,891ac6b2d07f89614816e74da88f65652d2bf5234698a21e52ba70c50faf2edb,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/timestamp_audit.csv,907,c4cf86844f756c19e80d31002adfccb8c6ac5bf85f9173c567f0dd026112e652,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/timing_experiment/loader_status_cuda.txt,62,c5625642598a452104ea0a54a1c0abd38d432c5ac5f7e6d24f87bd110504a06e,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_common_hardware.png,103550,9b87ec19ebc86645e929e070fc9e361a933d2d1772f13c422e6fe941aa7572cf,"Timing on common hardware, graph",figure,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_common_hardware_section_4_3.csv,1883,ec7528cf8eb468f7f41d2e289c78b53da34e4b179f5fc354cbe60e34dcce9364,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_common_hardware_section_4_3_notes.txt,1349,4366ec2eb9567601ab2a3df4ace5554f9006cd470b0f2e80fe32ba858eb46799,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_frozen_files_check.csv,8175,cf21f1de9c57d6c5c832cc9343dc8e2a3ccf3ed7684d8eaf8a8b16035fa40c5c,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_hardware_cpu.json,253,572d62e27ea96fc24e27bf2c61d517c0c79a5d90239a8e423795b7d8c8042351,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_hardware_gpu.json,262,e9841616cad6911a49c5ece7931d8aa2b72783c90ce2eb55d86ec32380abce00,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_reproduction_by_hardware.png,70716,1049441372b1a2080148eafd69b028bab8b94623e123cbca8f71ff27bf783c89,"Timing on common hardware, graph",figure,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_reproduction_cpu.csv,553,72690924766a576cfedf7ef9983787eb9c2540f603629ff8fde5af9ff2bce218,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_reproduction_gpu.csv,878,00c123f34f14a0ea9f67188b9c9afe21e3b66295d39af1eae3a2fde79ae632a4,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_runs_cpu.csv,2649,d349171cc2f2c10331fe615b90aaee7961a2ebec907e326392af182b3e149441,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_runs_gpu.csv,2466,8973fc4bca4a1bc14e12f45f771e142541dcc69926dde2bf1a77be8a70d97350,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_stop_rule_cpu.json,67,60e7a5571ff41224477f7d62646f366db6e47dcd1b0a8a2e915d9f027153bf4c,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_transformer_cpu_stop_rule.json,260,10ddc53da7e3e4be1d35f7af1da685da7d57f9c328a41cbdd93683d1a686f340,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/timing_experiment/timing_tuning_trials_cpu.csv,2569,0ce9e6d6456accc049d52ea53a5ddafa536b87da87601d8fee8ce1e1b7d84138,"Timing on common hardware (CPU and T4 GPU): times, hardware and frozen file checks",aggregate result,no,no
+Gambia_Salinity_Outputs/training_diagnostic.csv,48342,9cd9f4c42cc71281d33ffdbd07d8a0b3e72cb4ed6f92f5156cfaeddfe9ae8118,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/training_diagnostic_gap.csv,11818,ef6454962c32a4ea9c75cb7902c792ba703b59baa53ff194a53bec8a45a3b329,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/training_diagnostic_hash_check.csv,5925,72a407dfc3daba30d824bea267e8b0c28e96e0e3a1556031dc99777da61a7268,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/training_diagnostic_rf_oob.csv,1471,8fd0037ec0f72965d011552fe0066ee39fde59d664dc3c88dc073865cb182629,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/training_diagnostic_table.csv,8182,6ea20cd8316403004760d2055af48ed3435763e01e31b70e72767cf7212567d7,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/transformer_e2_l0.db,323584,82029c5bab4a41acbadd6ad435d9f4946b0bf4f6b090c563530fc77f4bfce445,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/transformer_e2_l0_w1.db,139264,9de84ea3cc88baaef7675f22db797aa2ebb49b2d91bf27e66e8228e4ba3a12e4,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/trend_tests_dev_provisional.csv,646,f47495d153ecdd41e4b603e2c7fbd304652300ca1784285041f2e7e76d3a23fc,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/tuning_budget_sensitivity.csv,1239,b7ebac2df73915a0df347e24d249f4f0f56c1b0f904bd0dc0831243dd1a51b93,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/violation_rate_dlinear_e2_option_a.csv,257,99e29b6fae139a355bc79c0528750af99e7e503fa0a6e72804271e767518bba3,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/violation_rate_gru.csv,238,05f669012eba1b53e0e7ac7b336748596db8ccb4147229c030b537911e82c7a6,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/violation_rate_gru_e2.csv,242,c12c2bbaca2d5c98bc0190d2e9b9c97e5f91914e497056c09c8b03bf48673388,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/violation_rate_lstm_e2.csv,239,35e4e495246f281ad8949da58bcf33c5ea8fe3ebf60e4d40072e88d5332ea035,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/violation_rate_physics_option_a.csv,477,342b272ca0e17986845bf97b33c6600ffd2b18160bedbdf620ef25b5ddf8c6bc,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/violation_rate_tcn_e2_option_a.csv,250,82b0424993138a93e9d9c8f52d5fc99751d648ae925577992f58dc321f38b813,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/violation_rate_transformer_e2_option_a.csv,263,2887b876b18687b9b2df0819e657f7946d3ca0d229a225ef303b33f495ab56f1,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/warnings_validation.csv,64623,b1156039f716375677707b569f102c2d284adcd1d23d163617787c6e4add5fa2,Saved result table read by the notebook,aggregate result,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb.db,290816,37845b0fc3a0d1ed677909ee733051b4e0ccc13cf353b9a6695b9e1aa07d5313,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb_common.db,286720,65c7dd7423ee81070e597754bd13c5ab9b33a274bf33be90a2aa23dd1a43535d,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb_common_nostart.db,290816,b2d92a82faf50090f469c6e986631e44fdd7b7335e7af7bcff8ec2891bd23897,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb_v1_replaced.db,286720,a8c55520215e65360cc1acb96398d227ac1266a40b94d7040e3cefcda636d965,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb_v2_replaced.db,286720,3bf80ecf94fadf18cac633254839e7004c4458d85ab4c607737aaab9eae91a32,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb_v3_replaced.db,286720,1117f0ddb115ef73384c08cb4e8795fa86df5d8934010b04c8f1ddb2aabcba1b,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb_v4_replaced.db,290816,345167112c964b98b6947c308785ea2e580e5137289604c7097d3f0199d9e5aa,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+Gambia_Salinity_Outputs/xgb_v5_replaced.db,290816,37845b0fc3a0d1ed677909ee733051b4e0ccc13cf353b9a6695b9e1aa07d5313,Optuna study (trial settings and validation objective),setting,yes (aggregate),no
+MANIFEST.csv,,,This list,documentation,no,no
+README.md,24956,81fe79d07734aacf03aa7ed5551b2bfb49f1d5dce41c79fe0bd6335fd4ae5885,"How to run the artefact, what runs without the DWR records, authorship",documentation,no,no
+public_drivers/SOURCES.md,3286,ffcaeabc066cfc33f2b13d3378b7f540ef7b22813e0d93261db43d4f4acd986e,Attribution and licences of the public driver data,documentation,no,no
+public_drivers/drivers_extracted.csv.gz,1039069,29d4d513726e69a3a29ac3daca6b3c380aba67102a6a4dae8e5ae296f8c613ad,"Public driver data (GloFAS-ERA5, CHIRPS, ERA5-Land, EOT20), read to rebuild the driver table",public data,no,no
+public_drivers/drivers_update_2026.csv,5621,377b42724efafc5ae36163cc3839c3ca63bc56cc3043ff92fdef4ccd59f6e05b,"Public driver data (GloFAS-ERA5, CHIRPS, ERA5-Land, EOT20), read to rebuild the driver table",public data,no,no
+public_drivers/extract_drivers_local.py,4011,028848d25349764f90ddc0b1efc24899d53213abd21223fc5260faae832d506a,Extraction script for the public driver data,public data,no,no
+public_drivers/extract_update.py,2592,ed2601605e9f13cfe5291d65f3d76fa14e211a06e16a98273d0615836c2d3232,Extraction script for the public driver data,public data,no,no
+public_drivers/gouloumbou_basin.geojson,894097,c9d42a9afa1998efea264576a3ef6059776d10c9e948a4830daeb707ee72166e,"Public driver data (GloFAS-ERA5, CHIRPS, ERA5-Land, EOT20), read to rebuild the driver table",public data,no,no
+requirements.txt,730,6a5fe5f3ae27555d9266a6479cbc839381be811fa3b685decf2091eee35031fb,Exact package versions,setting,no,no

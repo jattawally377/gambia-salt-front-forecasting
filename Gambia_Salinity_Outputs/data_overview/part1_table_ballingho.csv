@@ -1,0 +1,36 @@
+Measure,Value
+15 minute readings,157179
+First timestamp,2015-02-03 12:30
+Last timestamp,2019-11-21 12:00
+Conductivity (mS/cm): present,147072
+Conductivity (mS/cm): missing,10107
+Conductivity (mS/cm): minimum,0
+Conductivity (mS/cm): median,11.9
+Conductivity (mS/cm): maximum,52.16
+Temperature (°C): present,152990
+Temperature (°C): missing,4189
+Temperature (°C): minimum,13.47
+Temperature (°C): median,28.92
+Temperature (°C): maximum,46.39
+Water level (m): present,155533
+Water level (m): missing,1646
+Water level (m): minimum,-0.17
+Water level (m): median,1.01
+Water level (m): maximum,1.84
+TDS (g/l): present,150279
+TDS (g/l): missing,6900
+TDS (g/l): minimum,0
+TDS (g/l): median,7.1
+TDS (g/l): maximum,33.39
+DWR salinity (ppt): present,101232
+DWR salinity (ppt): missing,55947
+DWR salinity (ppt): minimum,0.08
+DWR salinity (ppt): median,10.26
+DWR salinity (ppt): maximum,30.67
+Readings with both conductivity and temperature,147072
+Readings with both TDS and temperature (added row),150279
+Readings with zero conductivity or TDS,2784
+Readings with temperature above 32 °C,1360
+Readings with temperature above 35 °C,426
+Rows where EC equals TDS,8499
+Days with a flat water level,1

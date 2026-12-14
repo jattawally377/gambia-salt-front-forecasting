@@ -1,0 +1,33 @@
+model,lead,rows,RMSE model,RMSE damped persistence,RMSE based skill,MSE based skill,rows_used
+DLinear,1,3267,0.4489,0.3684,-0.2185,-0.485,all common rows
+DLinear,7,3243,1.3546,1.3037,-0.0391,-0.08,all common rows
+DLinear,14,3215,1.9887,1.8723,-0.0622,-0.1285,all common rows
+DLinear,30,3161,2.9808,2.5584,-0.1651,-0.3576,all common rows
+MLR,1,3267,0.4349,0.3684,-0.1806,-0.3942,all common rows
+MLR,7,3243,1.4081,1.3037,-0.0801,-0.1667,all common rows
+MLR,14,3215,2.1175,1.8723,-0.131,-0.2791,all common rows
+MLR,30,3161,3.0117,2.5584,-0.1772,-0.3857,all common rows
+RandomForest,1,3267,0.3987,0.3684,-0.0822,-0.1713,all common rows
+RandomForest,7,3243,1.3075,1.3037,-0.003,-0.0061,all common rows
+RandomForest,14,3215,1.8138,1.8723,0.0312,0.0615,all common rows
+RandomForest,30,3161,2.4076,2.5584,0.0589,0.1143,all common rows
+XGBoost,1,3267,0.4007,0.3684,-0.0877,-0.1839,all common rows
+XGBoost,7,3243,1.1776,1.3037,0.0967,0.1841,all common rows
+XGBoost,14,3215,1.6351,1.8723,0.1267,0.2373,all common rows
+XGBoost,30,3161,2.2964,2.5584,0.1024,0.1942,all common rows
+DLinear,1,2722,0.3872,0.3045,-0.2715,-0.6171,flat water level days left out
+DLinear,7,2698,1.1962,1.2119,0.013,0.0254,flat water level days left out
+DLinear,14,2670,1.793,1.7819,-0.0062,-0.0126,flat water level days left out
+DLinear,30,2616,2.7901,2.5324,-0.1018,-0.2141,flat water level days left out
+MLR,1,2722,0.3805,0.3045,-0.2497,-0.5624,flat water level days left out
+MLR,7,2698,1.2938,1.2119,-0.0676,-0.1398,flat water level days left out
+MLR,14,2670,1.963,1.7819,-0.1017,-0.2137,flat water level days left out
+MLR,30,2616,2.7913,2.5324,-0.1022,-0.2149,flat water level days left out
+RandomForest,1,2722,0.3425,0.3045,-0.1247,-0.265,flat water level days left out
+RandomForest,7,2698,1.2505,1.2119,-0.0319,-0.0648,flat water level days left out
+RandomForest,14,2670,1.6441,1.7819,0.0773,0.1485,flat water level days left out
+RandomForest,30,2616,2.1816,2.5324,0.1385,0.2578,flat water level days left out
+XGBoost,1,2722,0.3378,0.3045,-0.1092,-0.2319,flat water level days left out
+XGBoost,7,2698,1.0246,1.2119,0.1545,0.2852,flat water level days left out
+XGBoost,14,2670,1.3934,1.7819,0.218,0.3884,flat water level days left out
+XGBoost,30,2616,1.9912,2.5324,0.2137,0.3815,flat water level days left out

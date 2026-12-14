@@ -1,0 +1,273 @@
+lead,model,against,comparison,dates T,NW lags,mean loss difference,DM,HLN statistic,p,p Holm,"significant (Holm, 0.05)",lower loss,subset
+1,MLR,Damped persistence,against damped persistence,361,5,0.00021780846966971864,0.15209161556964748,0.15188081627836217,0.8793660180673158,1.0,False,Damped persistence,all common rows
+1,Random forest,Damped persistence,against damped persistence,361,5,0.04122914182249337,1.914958682831617,1.9123045461675434,0.056630527575147756,0.9060884412023641,False,Damped persistence,all common rows
+1,XGBoost,Damped persistence,against damped persistence,361,5,0.11708584822310189,3.4900418386885126,3.4852046335382076,0.0005524624056247173,0.017396609602744063,True,Damped persistence,all common rows
+1,DLinear,Damped persistence,against damped persistence,361,5,0.007510727604367325,1.7885618610331075,1.7860829106234244,0.07492735940991313,0.9740556723288707,False,Damped persistence,all common rows
+1,DLinear physics,Damped persistence,against damped persistence,361,5,0.006098406850904375,1.523113412563804,1.5210023742484235,0.12913705484854515,1.0,False,Damped persistence,all common rows
+1,GRU,Damped persistence,against damped persistence,361,5,0.0011240734347910501,0.5483756875812544,0.5476156377529502,0.5842951959883769,1.0,False,Damped persistence,all common rows
+1,GRU physics,Damped persistence,against damped persistence,361,5,-0.00027466682781180713,-1.7263723651308496,-1.7239796094901054,0.08557000808797371,1.0,False,GRU physics,all common rows
+1,LSTM,Damped persistence,against damped persistence,361,5,-0.0003732216213863871,-0.36019997147930666,-0.3597007335796733,0.7192818535552015,1.0,False,LSTM,all common rows
+1,LSTM physics,Damped persistence,against damped persistence,361,5,0.0007116586386188387,0.3993766521371741,0.3988231152777549,0.6902600006073518,1.0,False,Damped persistence,all common rows
+1,TCN,Damped persistence,against damped persistence,361,5,0.0007484349003275066,0.3446211162558356,0.3441434706815112,0.7309393219320475,1.0,False,Damped persistence,all common rows
+1,TCN physics,Damped persistence,against damped persistence,361,5,0.0020419079918885955,0.8581992819705353,0.8570098160046213,0.39200958886596293,1.0,False,Damped persistence,all common rows
+1,Transformer,Damped persistence,against damped persistence,361,5,0.01489143627906996,1.954572018208433,1.951862977380237,0.05172948354335568,0.8794012202370466,False,Damped persistence,all common rows
+1,Transformer physics,Damped persistence,against damped persistence,361,5,0.011750490065521904,1.859052693829546,1.8564760429809535,0.06420251077373054,0.9060884412023641,False,Damped persistence,all common rows
+1,Persistence,Damped persistence,against damped persistence,361,5,0.01974390616445003,2.0501195128791863,2.0472780430273043,0.04135623653547148,0.7857684941739581,False,Damped persistence,all common rows
+1,Climatology,Damped persistence,against damped persistence,361,5,13.886290792565292,8.503058074601425,8.491272818660981,5.438536205587726e-16,1.8491023098998267e-14,True,Damped persistence,all common rows
+1,MLR,XGBoost,against XGBoost,361,5,-0.11686803975343217,-3.4535862050461494,-3.4487995274788834,0.0006298043239645034,0.0182643253949706,True,MLR,all common rows
+1,Random forest,XGBoost,against XGBoost,361,5,-0.07585670640060853,-1.738685949854086,-1.736276127559647,0.08337053155349032,1.0,False,Random forest,all common rows
+1,DLinear,XGBoost,against XGBoost,361,5,-0.10957512061873455,-3.201123002574657,-3.1966862395240936,0.0015131739338519884,0.03480300047859573,True,DLinear,all common rows
+1,DLinear physics,XGBoost,against XGBoost,361,5,-0.11098744137219753,-3.23975042681043,-3.235260126070609,0.0013278911639467113,0.03186938793472107,True,DLinear physics,all common rows
+1,GRU,XGBoost,against XGBoost,361,5,-0.11596177478831086,-3.43475672605049,-3.429996146179752,0.0006736055939940874,0.018860956631834448,True,GRU,all common rows
+1,GRU physics,XGBoost,against XGBoost,361,5,-0.1173605150509137,-3.4944974947167324,-3.489654114018029,0.000543644050085752,0.017396609602744063,True,GRU physics,all common rows
+1,LSTM,XGBoost,against XGBoost,361,5,-0.11745906984448827,-3.465195572403912,-3.4603928042296643,0.0006041399750625602,0.018124199251876805,True,LSTM,all common rows
+1,LSTM physics,XGBoost,against XGBoost,361,5,-0.11637418958448305,-3.426516656546509,-3.4217674974290126,0.000693654521895287,0.018860956631834448,True,LSTM physics,all common rows
+1,TCN,XGBoost,against XGBoost,361,5,-0.11633741332277439,-3.4067256381528592,-3.4020039094274694,0.0007441056659301127,0.01934674731418293,True,TCN,all common rows
+1,TCN physics,XGBoost,against XGBoost,361,5,-0.11504394023121332,-3.35816739503636,-3.3535129681355755,0.0008827507682712258,0.022068769206780643,True,TCN physics,all common rows
+1,Transformer,XGBoost,against XGBoost,361,5,-0.10219441194403193,-2.913977067007418,-2.9099382888128003,0.003839730087574951,0.07679460175149902,False,Transformer,all common rows
+1,Transformer physics,XGBoost,against XGBoost,361,5,-0.10533535815758001,-3.036690358362393,-3.0324814992941387,0.0026013873837417443,0.05462913505857663,False,Transformer physics,all common rows
+1,Persistence,XGBoost,against XGBoost,361,5,-0.09734194205865188,-3.136438764718877,-3.13209165415472,0.0018777973100805182,0.0413115408217714,True,Persistence,all common rows
+1,Climatology,XGBoost,against XGBoost,361,5,13.769204944342192,8.461977901266376,8.450249582530475,7.294851329308088e-16,2.407300938671669e-14,True,XGBoost,all common rows
+1,DLinear physics,DLinear,penalty against no penalty,361,5,-0.0014123207534629473,-1.8999570638566334,-1.8973237194672439,0.05858519162971478,0.9060884412023641,False,DLinear physics,all common rows
+1,GRU physics,GRU,penalty against no penalty,361,5,-0.0013987402626028575,-0.714493205721001,-0.7135029166716668,0.47599689243170284,1.0,False,GRU physics,all common rows
+1,LSTM physics,LSTM,penalty against no penalty,361,5,0.0010848802600052258,0.866999755923915,0.8657980924830423,0.38717751413049406,1.0,False,LSTM,all common rows
+1,TCN physics,TCN,penalty against no penalty,361,5,0.001293473091561088,1.5427738902612613,1.5406356024834473,0.12428399813974209,1.0,False,TCN,all common rows
+1,Transformer physics,Transformer,penalty against no penalty,361,5,-0.003140946213548059,-1.999552978971347,-1.9967815944392286,0.04660143968432967,0.8388259143179341,False,Transformer physics,all common rows
+7,MLR,Damped persistence,against damped persistence,349,6,-0.005231159702529757,-0.16630857743052138,-0.16321096582624678,0.8704470703567093,1.0,False,MLR,all common rows
+7,Random forest,Damped persistence,against damped persistence,349,6,-0.08570945560380638,-0.3409408246574829,-0.33459056737582715,0.7381355283122382,1.0,False,Random forest,all common rows
+7,XGBoost,Damped persistence,against damped persistence,349,6,0.1793159189758674,0.9753596023017346,0.9571928590759217,0.33913441020884305,1.0,False,Damped persistence,all common rows
+7,DLinear,Damped persistence,against damped persistence,349,6,0.029786953967543654,0.4249279766812779,0.4170134009457074,0.6769257278434748,1.0,False,Damped persistence,all common rows
+7,DLinear physics,Damped persistence,against damped persistence,349,6,0.031401371692567556,0.44138436660380564,0.4331632792909247,0.6651645075068178,1.0,False,Damped persistence,all common rows
+7,GRU,Damped persistence,against damped persistence,349,6,0.00783842651154219,0.23016494118029832,0.2258779608951406,0.8214289398173772,1.0,False,Damped persistence,all common rows
+7,GRU physics,Damped persistence,against damped persistence,349,6,0.005614295872698723,1.3514275330449659,1.326256266034128,0.18562458391578862,1.0,False,Damped persistence,all common rows
+7,LSTM,Damped persistence,against damped persistence,349,6,-0.0020986908707721083,-0.05146585304808786,-0.0505072661484299,0.959747136043729,1.0,False,LSTM,all common rows
+7,LSTM physics,Damped persistence,against damped persistence,349,6,0.006879879571548643,0.12583312691714374,0.12348939840859137,0.9017908597154904,1.0,False,Damped persistence,all common rows
+7,TCN,Damped persistence,against damped persistence,349,6,-0.012660130283590205,-0.1888661955819465,-0.18534843282954583,0.8530637310048613,1.0,False,TCN,all common rows
+7,TCN physics,Damped persistence,against damped persistence,349,6,0.011829891051437405,0.18870191573576847,0.18518721280845757,0.8531900802334523,1.0,False,Damped persistence,all common rows
+7,Transformer,Damped persistence,against damped persistence,349,6,0.0220838228787788,1.1890551197960817,1.166908150625227,0.24404644876288348,1.0,False,Damped persistence,all common rows
+7,Transformer physics,Damped persistence,against damped persistence,349,6,-0.001742927596416463,-0.08955728713504343,-0.08788922108479562,0.9300152763803612,1.0,False,Transformer physics,all common rows
+7,Persistence,Damped persistence,against damped persistence,349,6,0.7102505148285644,1.4256347505023212,1.3990813230433075,0.16267924681188703,1.0,False,Damped persistence,all common rows
+7,Climatology,Damped persistence,against damped persistence,349,6,12.513680014469653,7.086817241756721,6.954820397910168,1.7556357552462043e-11,5.969161567837095e-10,True,Damped persistence,all common rows
+7,MLR,XGBoost,against XGBoost,349,6,-0.1845470786783972,-1.028974968423753,-1.0098096021393286,0.3132881160563945,1.0,False,MLR,all common rows
+7,Random forest,XGBoost,against XGBoost,349,6,-0.26502537457967384,-1.249840014778225,-1.2265608851441496,0.2208169168336094,1.0,False,Random forest,all common rows
+7,DLinear,XGBoost,against XGBoost,349,6,-0.1495289650083238,-0.7129244769108647,-0.6996457683393054,0.4846159531000487,1.0,False,DLinear,all common rows
+7,DLinear physics,XGBoost,against XGBoost,349,6,-0.1479145472832999,-0.7020737093016433,-0.688997103737523,0.49128419221710273,1.0,False,DLinear physics,all common rows
+7,GRU,XGBoost,against XGBoost,349,6,-0.17147749246432525,-0.9143293060306551,-0.897299294035801,0.3701795690464431,1.0,False,GRU,all common rows
+7,GRU physics,XGBoost,against XGBoost,349,6,-0.17370162310316872,-0.9456104399344388,-0.927997795312499,0.35405190039832124,1.0,False,GRU physics,all common rows
+7,LSTM,XGBoost,against XGBoost,349,6,-0.1814146098466395,-0.9496936374783421,-0.9320049404946423,0.35198010963706905,1.0,False,LSTM,all common rows
+7,LSTM physics,XGBoost,against XGBoost,349,6,-0.17243603940431879,-0.9202373597195518,-0.9030973061625116,0.36709893726638476,1.0,False,LSTM physics,all common rows
+7,TCN,XGBoost,against XGBoost,349,6,-0.1919760492594576,-0.9723213263286729,-0.954211173081901,0.3406390953075922,1.0,False,TCN,all common rows
+7,TCN physics,XGBoost,against XGBoost,349,6,-0.16748602792443001,-0.8429516875703804,-0.8272511327968197,0.4086616208627226,1.0,False,TCN physics,all common rows
+7,Transformer,XGBoost,against XGBoost,349,6,-0.15723209609708866,-0.8756329763187501,-0.8593237100714117,0.39075349254419933,1.0,False,Transformer,all common rows
+7,Transformer physics,XGBoost,against XGBoost,349,6,-0.1810588465722839,-1.000834449292288,-0.9821932195254064,0.326687011728619,1.0,False,Transformer physics,all common rows
+7,Persistence,XGBoost,against XGBoost,349,6,0.5309345958526969,1.020646900187915,1.0016366499005551,0.31721506741005817,1.0,False,XGBoost,all common rows
+7,Climatology,XGBoost,against XGBoost,349,6,12.334364095493786,6.99535754196708,6.865064197914518,3.06221988405283e-11,1.0105325617374338e-09,True,XGBoost,all common rows
+7,DLinear physics,DLinear,penalty against no penalty,349,6,0.0016144177250238842,0.653844346963241,0.6416660464339805,0.5215124485345883,1.0,False,DLinear,all common rows
+7,GRU physics,GRU,penalty against no penalty,349,6,-0.002224130638843464,-0.07114677618664429,-0.06982161856141869,0.9443757439898608,1.0,False,GRU physics,all common rows
+7,LSTM physics,LSTM,penalty against no penalty,349,6,0.008978570442320753,0.45097159640431156,0.442571940344456,0.6583503331321661,1.0,False,LSTM,all common rows
+7,TCN physics,TCN,penalty against no penalty,349,6,0.024490021335027597,2.04851432283793,2.0103593350677027,0.04516433213185512,1.0,False,TCN,all common rows
+7,Transformer physics,Transformer,penalty against no penalty,349,6,-0.02382675047519527,-3.7062162510267345,-3.6371854250494775,0.00031732100589143786,0.010154272188526011,True,Transformer physics,all common rows
+14,MLR,Damped persistence,against damped persistence,335,13,0.21555298660826278,1.2504978912962759,1.2001032413575132,0.23094977793501176,1.0,False,Damped persistence,all common rows
+14,Random forest,Damped persistence,against damped persistence,335,13,-1.8631462195895692,-1.9158191988821345,-1.8386123210892062,0.06685994732278729,1.0,False,Random forest,all common rows
+14,XGBoost,Damped persistence,against damped persistence,335,13,-0.8872834100860979,-1.1782372736102926,-1.1307547025786515,0.258969645397295,1.0,False,XGBoost,all common rows
+14,DLinear,Damped persistence,against damped persistence,335,13,-0.029343736529936486,-0.1295789446065368,-0.12435695615031349,0.9011074603046652,1.0,False,DLinear,all common rows
+14,DLinear physics,Damped persistence,against damped persistence,335,13,-0.02852314277765388,-0.1259409160778854,-0.12086553896378804,0.9038702150375939,1.0,False,DLinear physics,all common rows
+14,GRU,Damped persistence,against damped persistence,335,13,-0.042262692863441725,-0.3940913914869066,-0.37820963922159456,0.7055151268595139,1.0,False,GRU,all common rows
+14,GRU physics,Damped persistence,against damped persistence,335,13,0.008233746321293207,0.5115206475294966,0.4909065352242158,0.6238149362240257,1.0,False,Damped persistence,all common rows
+14,LSTM,Damped persistence,against damped persistence,335,13,-0.035802665112370645,-0.2045805366982148,-0.19633600897613798,0.8444665835439719,1.0,False,LSTM,all common rows
+14,LSTM physics,Damped persistence,against damped persistence,335,13,-0.008623001630849772,-0.046788080549796,-0.04490253643410828,0.9642118286468244,1.0,False,LSTM physics,all common rows
+14,TCN,Damped persistence,against damped persistence,335,13,0.0013155863153682867,0.005054728354385303,0.004851024479530521,0.9961323537139165,1.0,False,Damped persistence,all common rows
+14,TCN physics,Damped persistence,against damped persistence,335,13,-0.003867715259763497,-0.01483234738237888,-0.014234608706202247,0.9886513078710606,1.0,False,TCN physics,all common rows
+14,Transformer,Damped persistence,against damped persistence,335,13,0.015695774559314046,0.4011863326202913,0.3850186565823431,0.70046865408119,1.0,False,Damped persistence,all common rows
+14,Transformer physics,Damped persistence,against damped persistence,335,13,-0.004580820078412801,-0.11227888304686075,-0.10775408132904543,0.9142554671488984,1.0,False,Transformer physics,all common rows
+14,Persistence,Damped persistence,against damped persistence,335,13,1.9582117369685943,0.8728289444932313,0.8376542277501587,0.4028239228592605,1.0,False,Damped persistence,all common rows
+14,Climatology,Damped persistence,against damped persistence,335,13,10.201251704805383,4.4730116043360075,4.292750721417709,2.315279936338289e-05,0.0007640423789916354,True,Damped persistence,all common rows
+14,MLR,XGBoost,against XGBoost,335,13,1.1028363966943608,1.530716175389728,1.469028821615462,0.14276618820356476,1.0,False,XGBoost,all common rows
+14,Random forest,XGBoost,against XGBoost,335,13,-0.9758628095034714,-1.522188342971423,-1.4608446580129526,0.14499813611906834,1.0,False,Random forest,all common rows
+14,DLinear,XGBoost,against XGBoost,335,13,0.8579396735561613,0.9479954089941204,0.9097915086818295,0.3635885347783854,1.0,False,XGBoost,all common rows
+14,DLinear physics,XGBoost,against XGBoost,335,13,0.8587602673084442,0.9486425449719937,0.9104125652945998,0.3632615172476259,1.0,False,XGBoost,all common rows
+14,GRU,XGBoost,against XGBoost,335,13,0.8450207172226563,1.1353618156165743,1.0896071113103363,0.2766717603660491,1.0,False,XGBoost,all common rows
+14,GRU physics,XGBoost,against XGBoost,335,13,0.895517156407391,1.1831813346686593,1.1354995196174589,0.25698023730057806,1.0,False,XGBoost,all common rows
+14,LSTM,XGBoost,against XGBoost,335,13,0.8514807449737274,1.0903540469494832,1.0464131407810027,0.2961270046365872,1.0,False,XGBoost,all common rows
+14,LSTM physics,XGBoost,against XGBoost,335,13,0.8786604084552484,1.1791953603793996,1.1316741787689832,0.25858329225801674,1.0,False,XGBoost,all common rows
+14,TCN,XGBoost,against XGBoost,335,13,0.8885989964014663,1.0955257719606863,1.0513764469909161,0.29384580391952525,1.0,False,XGBoost,all common rows
+14,TCN physics,XGBoost,against XGBoost,335,13,0.8834156948263344,1.080559640095509,1.037013445272165,0.3004797734015543,1.0,False,XGBoost,all common rows
+14,Transformer,XGBoost,against XGBoost,335,13,0.9029791846454122,1.2172310271583269,1.168177020801981,0.24356853110802304,1.0,False,XGBoost,all common rows
+14,Transformer physics,XGBoost,against XGBoost,335,13,0.8827025900076851,1.1922297353780147,1.1441832727816825,0.2533669616064116,1.0,False,XGBoost,all common rows
+14,Persistence,XGBoost,against XGBoost,335,13,2.8454951470546925,1.0936822226860974,1.04960719214016,0.29465761497074017,1.0,False,XGBoost,all common rows
+14,Climatology,XGBoost,against XGBoost,335,13,11.088535114891483,4.956158294601066,4.756426760437015,2.9362781278109927e-06,9.983345634557375e-05,True,XGBoost,all common rows
+14,DLinear physics,DLinear,penalty against no penalty,335,13,0.0008205937522826417,0.5770480480053338,0.553793203211529,0.5800909282775699,1.0,False,DLinear,all common rows
+14,GRU physics,GRU,penalty against no penalty,335,13,0.050496439184734954,0.5318622364167336,0.5104283648313249,0.6100885564934503,1.0,False,GRU,all common rows
+14,LSTM physics,LSTM,penalty against no penalty,335,13,0.027179663481520906,0.45385750028550864,0.43556719367390706,0.6634321263271045,1.0,False,LSTM,all common rows
+14,TCN physics,TCN,penalty against no penalty,335,13,-0.005183301575131911,-0.26482042189344973,-0.2541482467935607,0.7995374203045238,1.0,False,TCN physics,all common rows
+14,Transformer physics,Transformer,penalty against no penalty,335,13,-0.02027659463772685,-3.6975497973226616,-3.548539767826282,0.0004428480754451646,0.014171138414245266,True,Transformer physics,all common rows
+30,MLR,Damped persistence,against damped persistence,308,29,1.0507757428944375,1.3611167992452258,1.2307481093348063,0.21935919965488726,1.0,False,Damped persistence,all common rows
+30,Random forest,Damped persistence,against damped persistence,308,29,-1.2422969415493308,-0.5812106382362081,-0.5255418892274011,0.5995859141665713,1.0,False,Random forest,all common rows
+30,XGBoost,Damped persistence,against damped persistence,308,29,-3.5828740023190235,-2.0736766019281028,-1.8750584509794337,0.06173383984188327,1.0,False,XGBoost,all common rows
+30,DLinear,Damped persistence,against damped persistence,308,29,-0.086045284609788,-0.12134126996491215,-0.10971912085459021,0.912703820645219,1.0,False,DLinear,all common rows
+30,DLinear physics,Damped persistence,against damped persistence,308,29,-0.08047406207940105,-0.11353015625397403,-0.10265616091105913,0.9183028894886298,1.0,False,DLinear physics,all common rows
+30,GRU,Damped persistence,against damped persistence,308,29,-0.5059992097293372,-1.438039992962155,-1.3003035474012559,0.19447226550975877,1.0,False,GRU,all common rows
+30,GRU physics,Damped persistence,against damped persistence,308,29,-0.06601973462016152,-1.5251840978174926,-1.379100930807188,0.168867505488516,1.0,False,GRU physics,all common rows
+30,LSTM,Damped persistence,against damped persistence,308,29,-0.9195265660077623,-1.461726802464444,-1.3217216182290363,0.18724492315835242,1.0,False,LSTM,all common rows
+30,LSTM physics,Damped persistence,against damped persistence,308,29,-0.8951484467462071,-1.371493400687296,-1.2401308328551026,0.2158740111373517,1.0,False,LSTM physics,all common rows
+30,TCN,Damped persistence,against damped persistence,308,29,-0.5821320295837068,-0.8098805818259142,-0.7323096705748875,0.46453827591267505,1.0,False,TCN,all common rows
+30,TCN physics,Damped persistence,against damped persistence,308,29,-0.6068020094808895,-0.8401248772209987,-0.759657146850476,0.4480424792057808,1.0,False,TCN physics,all common rows
+30,Transformer,Damped persistence,against damped persistence,308,29,-0.057179574240365426,-0.6562339584526137,-0.5933794249653795,0.5533641583899696,1.0,False,Transformer,all common rows
+30,Transformer physics,Damped persistence,against damped persistence,308,29,-0.04794520794076822,-0.5806232012400493,-0.5250107173450346,0.599954670160037,1.0,False,Transformer physics,all common rows
+30,Persistence,Damped persistence,against damped persistence,308,29,12.189790755503275,1.2401689756369851,1.121384750278077,0.2630004900904941,1.0,False,Damped persistence,all common rows
+30,Climatology,Damped persistence,against damped persistence,308,29,5.607217842973313,2.4406678628706038,2.206899040117592,0.02806092143221042,0.8979494858307334,False,Damped persistence,all common rows
+30,MLR,XGBoost,against XGBoost,308,29,4.633649745213461,2.723318196158006,2.4624769328371783,0.014347060996368786,0.47345301288016994,False,XGBoost,all common rows
+30,Random forest,XGBoost,against XGBoost,308,29,2.3405770607696934,1.780868344438374,1.610295566925002,0.1083610295235013,1.0,False,XGBoost,all common rows
+30,DLinear,XGBoost,against XGBoost,308,29,3.4968287177092354,1.6937733920020066,1.5315426280860247,0.12666512132066834,1.0,False,XGBoost,all common rows
+30,DLinear physics,XGBoost,against XGBoost,308,29,3.5023999402396235,1.696460058506551,1.533971963851122,0.12606642442657257,1.0,False,XGBoost,all common rows
+30,GRU,XGBoost,against XGBoost,308,29,3.076874792589687,1.8778045537429862,1.6979471603767116,0.09053103139111157,1.0,False,XGBoost,all common rows
+30,GRU physics,XGBoost,against XGBoost,308,29,3.5168542676988626,2.0309031806201516,1.8363818969660426,0.06726799096556223,1.0,False,XGBoost,all common rows
+30,LSTM,XGBoost,against XGBoost,308,29,2.6633474363112613,1.705023508889484,1.5417152011500972,0.1241729177198524,1.0,False,XGBoost,all common rows
+30,LSTM physics,XGBoost,against XGBoost,308,29,2.687725555572817,1.7374310820224732,1.5710187549550854,0.11720833078831812,1.0,False,XGBoost,all common rows
+30,TCN,XGBoost,against XGBoost,308,29,3.0007419727353177,1.7537258321918312,1.5857527829048845,0.11382485835664426,1.0,False,XGBoost,all common rows
+30,TCN physics,XGBoost,against XGBoost,308,29,2.9760719928381345,1.7124627964395776,1.5484419486945786,0.12254614397291617,1.0,False,XGBoost,all common rows
+30,Transformer,XGBoost,against XGBoost,308,29,3.525694428078659,2.0472208662749942,1.8511366636249758,0.06511018160514756,1.0,False,XGBoost,all common rows
+30,Transformer physics,XGBoost,against XGBoost,308,29,3.534928794378256,2.0482867154822437,1.8521004250724766,0.06497125564649155,1.0,False,XGBoost,all common rows
+30,Persistence,XGBoost,against XGBoost,308,29,15.772664757822296,1.521632727538877,1.3758897131817955,0.1698586819505922,1.0,False,XGBoost,all common rows
+30,Climatology,XGBoost,against XGBoost,308,29,9.190091845292338,3.388207146632651,3.0636823688203703,0.002380145657904096,0.08092495236873926,False,XGBoost,all common rows
+30,DLinear physics,DLinear,penalty against no penalty,308,29,0.00557122253038686,1.1166397931029763,1.0096872766037295,0.3134402637791476,1.0,False,DLinear,all common rows
+30,GRU physics,GRU,penalty against no penalty,308,29,0.43997947510917573,1.322769417665509,1.1960736659634892,0.23259077050852905,1.0,False,GRU,all common rows
+30,LSTM physics,LSTM,penalty against no penalty,308,29,0.024378119261555246,0.10727343001522611,0.09699870815370974,0.922790712953155,1.0,False,LSTM,all common rows
+30,TCN physics,TCN,penalty against no penalty,308,29,-0.0246699798971827,-0.5063569302636242,-0.4578577201575287,0.6473785508444232,1.0,False,TCN physics,all common rows
+30,Transformer physics,Transformer,penalty against no penalty,308,29,0.009234366299597205,0.9058318674350082,0.8190706769904439,0.4133814576922329,1.0,False,Transformer,all common rows
+1,MLR,Damped persistence,against damped persistence,277,5,0.001077032729314924,0.7245508595151001,0.7232418234693837,0.4701437986709641,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,Random forest,Damped persistence,against damped persistence,277,5,0.04345533825411253,1.6345647163477945,1.6316115708167998,0.10390178766306916,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,XGBoost,Damped persistence,against damped persistence,277,5,0.07586262876591138,2.338593259252328,2.334368155062017,0.02029398401570599,0.6340339027387033,False,Damped persistence,without the corrected EC equals TDS days
+1,DLinear,Damped persistence,against damped persistence,277,5,0.00736479884072647,1.6189843995189606,1.6160594027315147,0.10722390524071435,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,DLinear physics,Damped persistence,against damped persistence,277,5,0.005712590948147537,1.3712829753320628,1.368805497291683,0.17217308639860232,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,GRU,Damped persistence,against damped persistence,277,5,-0.0005196583414619903,-0.2665604288170484,-0.2660788377663985,0.7903771511181923,1.0,False,GRU,without the corrected EC equals TDS days
+1,GRU physics,Damped persistence,against damped persistence,277,5,-0.0003667940097968569,-2.0306964866634507,-2.027027655326019,0.04362068768575788,0.9596551290866734,False,GRU physics,without the corrected EC equals TDS days
+1,LSTM,Damped persistence,against damped persistence,277,5,-0.00020969106439293355,-0.20555153300339793,-0.20518016588345028,0.8375826062674261,1.0,False,LSTM,without the corrected EC equals TDS days
+1,LSTM physics,Damped persistence,against damped persistence,277,5,0.000628378115463056,0.316414407270906,0.3158427457249121,0.7523605770803367,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,TCN,Damped persistence,against damped persistence,277,5,0.001995274845602188,0.949117841161354,0.947403083046866,0.3442621633817722,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,TCN physics,Damped persistence,against damped persistence,277,5,0.0032283528357796992,1.3451850523954796,1.342754725112557,0.18045465400858607,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,Transformer,Damped persistence,against damped persistence,277,5,0.019164294856167403,1.9646193788883866,1.9610699281503128,0.05087623054836755,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,Transformer physics,Damped persistence,against damped persistence,277,5,0.015278406502711108,1.892212551868634,1.8887939175463853,0.059967847232580314,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,Persistence,Damped persistence,against damped persistence,277,5,0.018065935131948513,1.6403825421569287,1.6374188856402774,0.10268256843937115,1.0,False,Damped persistence,without the corrected EC equals TDS days
+1,Climatology,Damped persistence,against damped persistence,277,5,10.616773997766911,6.392400784722509,6.380851722381367,7.407372764286657e-10,2.5185067398574634e-08,True,Damped persistence,without the corrected EC equals TDS days
+1,MLR,XGBoost,against XGBoost,277,5,-0.07478559603659644,-2.3111967858082636,-2.3070211784487036,0.021794041202940942,0.6340339027387033,False,MLR,without the corrected EC equals TDS days
+1,Random forest,XGBoost,against XGBoost,277,5,-0.03240729051179884,-0.6858896728769415,-0.6846504854639538,0.49413902175374824,1.0,False,Random forest,without the corrected EC equals TDS days
+1,DLinear,XGBoost,against XGBoost,277,5,-0.06849782992518488,-2.1153981669883546,-2.1115763062931876,0.03562161806371124,0.8192972154653585,False,DLinear,without the corrected EC equals TDS days
+1,DLinear physics,XGBoost,against XGBoost,277,5,-0.07015003781776383,-2.1722149236535633,-2.1682904129076803,0.030990965311236535,0.7437831674696769,False,DLinear physics,without the corrected EC equals TDS days
+1,GRU,XGBoost,against XGBoost,277,5,-0.07638228710737335,-2.3355973776095458,-2.3313776860372832,0.020453486508624778,0.6340339027387033,False,GRU,without the corrected EC equals TDS days
+1,GRU physics,XGBoost,against XGBoost,277,5,-0.07622942277570822,-2.34774342372359,-2.343501788057317,0.019813559460584478,0.6340339027387033,False,GRU physics,without the corrected EC equals TDS days
+1,LSTM,XGBoost,against XGBoost,277,5,-0.07607231983030431,-2.326491088020535,-2.3222878486560896,0.02094507932086287,0.6340339027387033,False,LSTM,without the corrected EC equals TDS days
+1,LSTM physics,XGBoost,against XGBoost,277,5,-0.07523425065044831,-2.302835002427112,-2.2986745021862705,0.022270802383840993,0.6340339027387033,False,LSTM physics,without the corrected EC equals TDS days
+1,TCN,XGBoost,against XGBoost,277,5,-0.07386735392030917,-2.2612821696209484,-2.257196742310089,0.024777666034517927,0.6442193168974661,False,TCN,without the corrected EC equals TDS days
+1,TCN physics,XGBoost,against XGBoost,277,5,-0.07263427593013166,-2.212330285804522,-2.208333299187066,0.028043101778410268,0.7010775444602567,False,TCN physics,without the corrected EC equals TDS days
+1,Transformer,XGBoost,against XGBoost,277,5,-0.056698333909743964,-1.6314977904789005,-1.6285501859205775,0.10454915138330413,1.0,False,Transformer,without the corrected EC equals TDS days
+1,Transformer physics,XGBoost,against XGBoost,277,5,-0.06058422226320027,-1.7725940125692154,-1.7693914914122781,0.07793280194586394,1.0,False,Transformer physics,without the corrected EC equals TDS days
+1,Persistence,XGBoost,against XGBoost,277,5,-0.05779669363396285,-1.8329930093109006,-1.8296813661195035,0.06837622141516314,1.0,False,Persistence,without the corrected EC equals TDS days
+1,Climatology,XGBoost,against XGBoost,277,5,10.540911369000998,6.374687911183389,6.363170850446595,8.190602173757406e-10,2.702898717339944e-08,True,XGBoost,without the corrected EC equals TDS days
+1,DLinear physics,DLinear,penalty against no penalty,277,5,-0.0016522078925789324,-1.8027833109422384,-1.7995262471962667,0.07302760082230315,1.0,False,DLinear physics,without the corrected EC equals TDS days
+1,GRU physics,GRU,penalty against no penalty,277,5,0.00015286433166513354,0.08299498580414139,0.08284503990786014,0.9340348063714348,1.0,False,GRU,without the corrected EC equals TDS days
+1,LSTM physics,LSTM,penalty against no penalty,277,5,0.0008380691798559898,0.5508382196546124,0.5498430278396876,0.5828716997406134,1.0,False,LSTM,without the corrected EC equals TDS days
+1,TCN physics,TCN,penalty against no penalty,277,5,0.001233077990177511,1.3472250195790973,1.344791006715597,0.179796788187788,1.0,False,TCN,without the corrected EC equals TDS days
+1,Transformer physics,Transformer,penalty against no penalty,277,5,-0.0038858883534562947,-1.940933977271769,-1.9374273186221544,0.053713250694899115,1.0,False,Transformer physics,without the corrected EC equals TDS days
+7,MLR,Damped persistence,against damped persistence,271,6,0.00803827325485789,0.20746411167791745,0.2024876734070117,0.839687988740197,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,Random forest,Damped persistence,against damped persistence,271,6,-0.10600620551550424,-0.3439364685251759,-0.3356864700512903,0.7373680046376969,1.0,False,Random forest,without the corrected EC equals TDS days
+7,XGBoost,Damped persistence,against damped persistence,271,6,-0.06659253053381908,-0.3360607881608888,-0.32799970350374613,0.7431660924314321,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,DLinear,Damped persistence,against damped persistence,271,6,0.05166905637511774,0.7621789175584003,0.7438965442653097,0.45758594322084634,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,DLinear physics,Damped persistence,against damped persistence,271,6,0.05410635892451469,0.7765146482764816,0.7578884040439313,0.4491787635647235,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,GRU,Damped persistence,against damped persistence,271,6,0.026695483712604048,0.8545874682104181,0.8340884925165346,0.4049684419988181,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,GRU physics,Damped persistence,against damped persistence,271,6,0.007033352989940572,1.4792686493540417,1.4437854563330483,0.1499586348523442,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,LSTM,Damped persistence,against damped persistence,271,6,0.025138032822071905,0.5959869996710078,0.581691069207962,0.5612601193107412,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,LSTM physics,Damped persistence,against damped persistence,271,6,0.018585692551752953,0.31134212820475105,0.3038739696417475,0.7614579548022906,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,TCN,Damped persistence,against damped persistence,271,6,0.03567621688559894,0.5149666405144734,0.50261414408813,0.6156452816302066,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,TCN physics,Damped persistence,against damped persistence,271,6,0.06894330824300586,1.0960074058678775,1.0697174940578555,0.2857018569542131,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,Transformer,Damped persistence,against damped persistence,271,6,0.011377796326391928,0.49415377336592675,0.4823005148452029,0.6299832359935378,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,Transformer physics,Damped persistence,against damped persistence,271,6,-0.010136611915592668,-0.4305797797085123,-0.42025146953915554,0.6746360107929934,1.0,False,Transformer physics,without the corrected EC equals TDS days
+7,Persistence,Damped persistence,against damped persistence,271,6,0.7251335876126493,1.290107177776145,1.2591613978958036,0.20905953331522054,1.0,False,Damped persistence,without the corrected EC equals TDS days
+7,Climatology,Damped persistence,against damped persistence,271,6,9.514138419760657,5.259948297489965,5.1337780032693825,5.439902026566907e-07,1.7951676687670794e-05,True,Damped persistence,without the corrected EC equals TDS days
+7,MLR,XGBoost,against XGBoost,271,6,0.07463080378867687,0.39223801505162054,0.38282940816718103,0.7021474624469627,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,Random forest,XGBoost,against XGBoost,271,6,-0.039413674981685236,-0.17358190480311061,-0.16941819847717038,0.8655945708719531,1.0,False,Random forest,without the corrected EC equals TDS days
+7,DLinear,XGBoost,against XGBoost,271,6,0.1182615869089368,0.5146468676280714,0.5023020415887508,0.6158644793127752,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,DLinear physics,XGBoost,against XGBoost,271,6,0.12069888945833371,0.5230902158464629,0.5105428593508201,0.6100883458392226,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,GRU,XGBoost,against XGBoost,271,6,0.09328801424642315,0.4633214675927181,0.45220778308886456,0.6514823913612122,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,GRU physics,XGBoost,against XGBoost,271,6,0.07362588352375958,0.37297770080906495,0.36403109076895257,0.7161196974970883,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,LSTM,XGBoost,against XGBoost,271,6,0.09173056335589087,0.4549181998376233,0.44400608438067096,0.6573938195888815,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,LSTM physics,XGBoost,against XGBoost,271,6,0.085178223085572,0.43628657777841945,0.4258213787366224,0.670577245351304,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,TCN,XGBoost,against XGBoost,271,6,0.10226874741941792,0.5041648577365363,0.49207146349791775,0.6230686648562191,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,TCN physics,XGBoost,against XGBoost,271,6,0.13553583877682485,0.656994038777139,0.6412347334597776,0.521914115125606,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,Transformer,XGBoost,against XGBoost,271,6,0.07797032686021096,0.4043764593902982,0.3946766878390269,0.6933930932326466,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,Transformer physics,XGBoost,against XGBoost,271,6,0.05645591861822634,0.28917452206483235,0.2822380975095897,0.7779771727839608,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,Persistence,XGBoost,against XGBoost,271,6,0.7917261181464682,1.2705105294941381,1.2400348140972552,0.21603911180121252,1.0,False,XGBoost,without the corrected EC equals TDS days
+7,Climatology,XGBoost,against XGBoost,271,6,9.580730950294477,5.269114625583093,5.142724458799698,5.20912578649286e-07,1.7711027674075722e-05,True,XGBoost,without the corrected EC equals TDS days
+7,DLinear physics,DLinear,penalty against no penalty,271,6,0.0024373025493969434,0.8338791825958983,0.8138769362120795,0.416432634789731,1.0,False,DLinear,without the corrected EC equals TDS days
+7,GRU physics,GRU,penalty against no penalty,271,6,-0.019662130722663474,-0.6966663452618791,-0.6799554209744267,0.49711526075603896,1.0,False,GRU physics,without the corrected EC equals TDS days
+7,LSTM physics,LSTM,penalty against no penalty,271,6,-0.006552340270318951,-0.29192020654146494,-0.2849179212973599,0.7759254448455923,1.0,False,LSTM physics,without the corrected EC equals TDS days
+7,TCN physics,TCN,penalty against no penalty,271,6,0.03326709135740694,2.408407855510424,2.350637415470563,0.01946094220819513,0.603289208454049,False,TCN,without the corrected EC equals TDS days
+7,Transformer physics,Transformer,penalty against no penalty,271,6,-0.02151440824198459,-2.960356377881319,-2.8893463576168044,0.004173631347627147,0.1335562031240687,False,Transformer physics,without the corrected EC equals TDS days
+14,MLR,Damped persistence,against damped persistence,264,13,0.2866246513227662,1.3368683514268316,1.2685032383779586,0.20573993863326137,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,Random forest,Damped persistence,against damped persistence,264,13,-1.9130475356961827,-1.6163459382645071,-1.533688829449266,0.12630826506025156,1.0,False,Random forest,without the corrected EC equals TDS days
+14,XGBoost,Damped persistence,against damped persistence,264,13,-1.750771347369264,-2.084486640571016,-1.977889633708368,0.048984886689221,1.0,False,XGBoost,without the corrected EC equals TDS days
+14,DLinear,Damped persistence,against damped persistence,264,13,0.28506581303477213,1.7329365207535128,1.6443171731405715,0.10130545731112577,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,DLinear physics,Damped persistence,against damped persistence,264,13,0.2851847434679319,1.728479461669668,1.640088040275346,0.10218233054842951,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,GRU,Damped persistence,against damped persistence,264,13,0.024296478336130172,0.22124754710999747,0.20993333389385146,0.8338822421077967,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,GRU physics,Damped persistence,against damped persistence,264,13,0.019773170994654397,1.2580993314696376,1.193762328554702,0.233646603652915,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,LSTM,Damped persistence,against damped persistence,264,13,0.14088672101078661,0.8470551422468536,0.8037382214023073,0.4222740171990903,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,LSTM physics,Damped persistence,against damped persistence,264,13,0.09576572588792764,0.48381368497493793,0.45907229796207194,0.6465614316162426,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,TCN,Damped persistence,against damped persistence,264,13,0.26333999225237736,1.0616364431304393,1.0073462092611485,0.31469431972299605,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,TCN physics,Damped persistence,against damped persistence,264,13,0.2676671496274279,1.097753296899582,1.041616110195884,0.2985462509551096,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,Transformer,Damped persistence,against damped persistence,264,13,0.02604388252330123,0.5371086392299012,0.5096418413202282,0.6107297800035543,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,Transformer physics,Damped persistence,against damped persistence,264,13,0.00828046809078782,0.16795423282983735,0.15936534664505062,0.873503355611329,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,Persistence,Damped persistence,against damped persistence,264,13,2.5799511483783086,0.9513881754620349,0.9027358454854862,0.3674921484107667,1.0,False,Damped persistence,without the corrected EC equals TDS days
+14,Climatology,Damped persistence,against damped persistence,264,13,7.641158121649791,3.1495103334791077,2.9884498747083645,0.0030691269625040935,0.09821206280013099,False,Damped persistence,without the corrected EC equals TDS days
+14,MLR,XGBoost,against XGBoost,264,13,2.0373959986920305,2.6284396273182637,2.4940258145655236,0.013244953295149872,0.41059355214964605,False,XGBoost,without the corrected EC equals TDS days
+14,Random forest,XGBoost,against XGBoost,264,13,-0.16227618832691887,-0.26955010006538527,-0.25576577863714806,0.7983316231312017,1.0,False,Random forest,without the corrected EC equals TDS days
+14,DLinear,XGBoost,against XGBoost,264,13,2.035837160404036,2.1434852115201255,2.0338711207626026,0.042968231258770306,1.0,False,XGBoost,without the corrected EC equals TDS days
+14,DLinear physics,XGBoost,against XGBoost,264,13,2.035956090837196,2.142202888754468,2.0326543737439855,0.043091997601755166,1.0,False,XGBoost,without the corrected EC equals TDS days
+14,GRU,XGBoost,against XGBoost,264,13,1.7750678257053945,2.2125128502044475,2.099368806540856,0.03673754280983415,0.9551761130556878,False,XGBoost,without the corrected EC equals TDS days
+14,GRU physics,XGBoost,against XGBoost,264,13,1.7705445183639184,2.103803006404492,1.99621819432341,0.04694113041508192,1.0,False,XGBoost,without the corrected EC equals TDS days
+14,LSTM,XGBoost,against XGBoost,264,13,1.8916580683800508,2.3107889967887387,2.192619282598897,0.029211055785299006,0.7886985062030731,False,XGBoost,without the corrected EC equals TDS days
+14,LSTM physics,XGBoost,against XGBoost,264,13,1.8465370732571917,2.3450907132675956,2.225166869194774,0.02691845465951371,0.7537167304663839,False,XGBoost,without the corrected EC equals TDS days
+14,TCN,XGBoost,against XGBoost,264,13,2.0141113396216412,2.4454048953712104,2.320351159194504,0.0210873989362848,0.632621968088544,False,XGBoost,without the corrected EC equals TDS days
+14,TCN physics,XGBoost,against XGBoost,264,13,2.018438496996692,2.427956672934515,2.303795208385088,0.02201416975921684,0.6384109230172883,False,XGBoost,without the corrected EC equals TDS days
+14,Transformer,XGBoost,against XGBoost,264,13,1.7768152298925652,2.162908707231546,2.0523013328207016,0.04113017449791246,1.0,False,XGBoost,without the corrected EC equals TDS days
+14,Transformer physics,XGBoost,against XGBoost,264,13,1.7590518154600518,2.1481769461534266,2.0383229282794764,0.042517969980180204,1.0,False,XGBoost,without the corrected EC equals TDS days
+14,Persistence,XGBoost,against XGBoost,264,13,4.3307224957475725,1.396224272404401,1.3248238012042033,0.18637953331933277,1.0,False,XGBoost,without the corrected EC equals TDS days
+14,Climatology,XGBoost,against XGBoost,264,13,9.391929469019056,3.6963531137969756,3.507328070139104,0.0005321244186936074,0.017560105816889042,True,XGBoost,without the corrected EC equals TDS days
+14,DLinear physics,DLinear,penalty against no penalty,264,13,0.00011893043315971605,0.0678675161453082,0.06439688988007558,0.9487031254504023,1.0,False,DLinear,without the corrected EC equals TDS days
+14,GRU physics,GRU,penalty against no penalty,264,13,-0.004523307341475772,-0.045326691160869015,-0.04300876332449166,0.9657271825116023,1.0,False,GRU physics,without the corrected EC equals TDS days
+14,LSTM physics,LSTM,penalty against no penalty,264,13,-0.04512099512285895,-0.7182043281791531,-0.6814766129663924,0.4961695924227667,1.0,False,LSTM physics,without the corrected EC equals TDS days
+14,TCN physics,TCN,penalty against no penalty,264,13,0.00432715737505055,0.18905614018216524,0.17938813930358757,0.857771069185614,1.0,False,TCN,without the corrected EC equals TDS days
+14,Transformer physics,Transformer,penalty against no penalty,264,13,-0.017763414432513412,-4.045539253113026,-3.8386574400403037,0.00015502347131482444,0.0052707980247040315,True,Transformer physics,without the corrected EC equals TDS days
+30,MLR,Damped persistence,against damped persistence,248,29,1.6333449193663527,1.8501317688538492,1.6300513430056252,0.1043651785424769,1.0,False,Damped persistence,without the corrected EC equals TDS days
+30,Random forest,Damped persistence,against damped persistence,248,29,-0.7353541044619838,-0.2929566986612235,-0.25810835105601837,0.7965382163754675,1.0,False,Random forest,without the corrected EC equals TDS days
+30,XGBoost,Damped persistence,against damped persistence,248,29,-3.8638941850764708,-1.8239844522870265,-1.6070143522338023,0.10932877851684172,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,DLinear,Damped persistence,against damped persistence,248,29,0.8868805426350627,2.739686453384891,2.4137900110330666,0.016515869629521306,0.5285078281446818,False,Damped persistence,without the corrected EC equals TDS days
+30,DLinear physics,Damped persistence,against damped persistence,248,29,0.8925758710861448,2.765845979413859,2.4368377589036556,0.015523340185066816,0.512270226107205,False,Damped persistence,without the corrected EC equals TDS days
+30,GRU,Damped persistence,against damped persistence,248,29,-0.28265546485171045,-0.7642045490073845,-0.6732994224580003,0.5013863142033836,1.0,False,GRU,without the corrected EC equals TDS days
+30,GRU physics,Damped persistence,against damped persistence,248,29,-0.014007914283841927,-0.6995420067643805,-0.6163287430719242,0.5382451680296441,1.0,False,GRU physics,without the corrected EC equals TDS days
+30,LSTM,Damped persistence,against damped persistence,248,29,-0.4005134623015943,-0.6643532765706398,-0.585325850263644,0.5588630003074156,1.0,False,LSTM,without the corrected EC equals TDS days
+30,LSTM physics,Damped persistence,against damped persistence,248,29,-0.4784120596396041,-0.689705755932884,-0.6076625528318885,0.5439695737060706,1.0,False,LSTM physics,without the corrected EC equals TDS days
+30,TCN,Damped persistence,against damped persistence,248,29,0.1786069922848512,0.30525743472297323,0.26894586634815043,0.7881958514352001,1.0,False,Damped persistence,without the corrected EC equals TDS days
+30,TCN physics,Damped persistence,against damped persistence,248,29,0.16888971937943525,0.2903625974016713,0.2558228283093628,0.7983005629081019,1.0,False,Damped persistence,without the corrected EC equals TDS days
+30,Transformer,Damped persistence,against damped persistence,248,29,0.00962913921934356,0.1031045090826789,0.09083982358957739,0.9276934893466116,1.0,False,Damped persistence,without the corrected EC equals TDS days
+30,Transformer physics,Damped persistence,against damped persistence,248,29,0.013288460575975197,0.14818163386647337,0.13055484769198267,0.8962337285076734,1.0,False,Damped persistence,without the corrected EC equals TDS days
+30,Persistence,Damped persistence,against damped persistence,248,29,15.017501097676949,1.2597195296776171,1.1098709539123766,0.26813399003680916,1.0,False,Damped persistence,without the corrected EC equals TDS days
+30,Climatology,Damped persistence,against damped persistence,248,29,4.100290733134812,1.603337034856924,1.412613809976494,0.1590280669414468,1.0,False,Damped persistence,without the corrected EC equals TDS days
+30,MLR,XGBoost,against XGBoost,248,29,5.497239104442823,2.801042202878305,2.4678472536287193,0.014271408574084448,0.48522789151887125,False,XGBoost,without the corrected EC equals TDS days
+30,Random forest,XGBoost,against XGBoost,248,29,3.128540080614486,2.2206635449452783,1.9565069119612684,0.05153228332816286,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,DLinear,XGBoost,against XGBoost,248,29,4.750774727711533,2.053229823786144,1.8089900882223016,0.07166837231568315,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,DLinear physics,XGBoost,against XGBoost,248,29,4.756470056162615,2.0557603422336275,1.8112195915816087,0.07132159842539704,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,GRU,XGBoost,against XGBoost,248,29,3.5812387202247593,1.8175438766493575,1.6013399083132942,0.11057979106361178,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,GRU physics,XGBoost,against XGBoost,248,29,3.849886270792628,1.817649291237423,1.6014327834229167,0.11055922424214401,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,LSTM,XGBoost,against XGBoost,248,29,3.463380722774876,1.9444512258298676,1.7131511308713105,0.08793951127796315,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,LSTM physics,XGBoost,against XGBoost,248,29,3.3854821254368654,1.8990243527236434,1.6731279623803337,0.09556809667926978,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,TCN,XGBoost,against XGBoost,248,29,4.042501177361322,2.1152580561753878,1.8636398192374002,0.06355891048070961,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,TCN physics,XGBoost,against XGBoost,248,29,4.032783904455905,2.0726242893187092,1.8260775060594747,0.06904579651538673,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,Transformer,XGBoost,against XGBoost,248,29,3.8735233242958143,1.8419590497501932,1.6228508008738747,0.10589689811934042,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,Transformer physics,XGBoost,against XGBoost,248,29,3.8771826456524456,1.8391028205034596,1.6203343312915734,0.10643641948346416,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,Persistence,XGBoost,against XGBoost,248,29,18.881395282753417,1.504315529048004,1.3253713004171546,0.18627263990197362,1.0,False,XGBoost,without the corrected EC equals TDS days
+30,Climatology,XGBoost,against XGBoost,248,29,7.9641849182112825,2.487512456726866,2.1916130997214154,0.0293415909205004,0.9095893185355124,False,XGBoost,without the corrected EC equals TDS days
+30,DLinear physics,DLinear,penalty against no penalty,248,29,0.0056953284510821356,0.9293209842108066,0.8187746104887296,0.4137042689979492,1.0,False,DLinear,without the corrected EC equals TDS days
+30,GRU physics,GRU,penalty against no penalty,248,29,0.26864755056786854,0.7258187829298701,0.6394797937157111,0.5231034909762491,1.0,False,GRU,without the corrected EC equals TDS days
+30,LSTM physics,LSTM,penalty against no penalty,248,29,-0.07789859733800965,-0.3019540569378648,-0.26603543829879767,0.7904338480084606,1.0,False,LSTM physics,without the corrected EC equals TDS days
+30,TCN physics,TCN,penalty against no penalty,248,29,-0.009717272905415998,-0.17163483363580898,-0.15121819741948236,0.8799270246541229,1.0,False,TCN physics,without the corrected EC equals TDS days
+30,Transformer physics,Transformer,penalty against no penalty,248,29,0.003659321356631635,0.3157475315960684,0.27818812508026275,0.7811006815540669,1.0,False,Transformer,without the corrected EC equals TDS days

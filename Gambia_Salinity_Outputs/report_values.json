@@ -1,0 +1,143 @@
+{
+ "summary_bullets": [
+  "Neither test set was opened or scored. All results are for the development period, June 2014 to May 2018.",
+  "The target has 7,645 station days. Against 7,735 in the earlier build, 33 Tendaba days have TDS of zero, and 57 Banjul days in March and April 2016 were excluded by the owner on 11 November as sensor drift (February was already excluded).",
+  "Damped persistence is the strongest baseline at every lead, which differs from what the proposal expected.",
+  "XGBoost beats that baseline at leads 7, 14 and 30 (skill 0.09, 0.15 and 0.10). No model beats it at lead 1.",
+  "The gain comes mainly from Ballingho and Kaur. Results by station must be read alongside pooled scores.",
+  "Three facts in the brief did not fully match the data (facts 7, 8 and 12). The owner decided how each was handled.",
+  "The last part of the work ran overnight at the owner's request, so a few choices listed in Section 6 still await approval.",
+  "On 11 November the owner set seven target and evaluation decisions (Section 1b). Everything from Step 5 on was rerun and the tuned models were refitted, not retuned.",
+  "On 12 November the owner kept the year type rule, fixed how test set 1 will be reported, and asked for a Banjul drift sensitivity run (Section 1c).",
+  "With the Banjul drift days put back, XGBoost still beats damped persistence at leads 7, 14 and 30, but the small random forest gains disappear.",
+  "On 13 November the owner kept 35 °C as the only temperature limit (Section 1d). The 60 days between 32 and 35 °C are flagged, and leaving them out of training changes no conclusion."
+ ],
+ "year_type": "Terciles of hydrological year (June to May) mean discharge for 1981/82 to 2012/13: dry below 138.3, wet above 202.8 m3/s. Approved by the owner on 12 November. Each year is reported with its mean discharge and reference percentile, and 2017/18 (140.9, percentile 37.5) is described as at the dry edge of normal.",
+ "tree_settings": "Random forest: 100 to 200 trees, depth 4 to 24, leaf 1 to 20, features 0.2 to 1.0. XGBoost: 100 to 600 trees, learning rate 0.01 to 0.3, depth 2 to 8, plus sampling and regularisation ranges. No early stopping. Awaiting approval.",
+ "events": [
+  "The Colab runtime disconnected during the first random forest tuning run, after about an hour. Those trials were lost. Drive outputs were safe, and the state was restored from them with a runtime restore cell. Linear model results reproduced exactly.",
+  "The random forest tree range was cut from 100 to 400 down to 100 to 200 to fit Colab's free CPU. Every trial was then saved to Drive as it finished. The best setting used 125 trees, so the cut is unlikely to have mattered. Awaiting approval.",
+  "Drive had to be reconnected after the disconnect. The owner had already approved this connection.",
+  "On 6 November the owner asked for the task to be completed while asleep, so Phases 8 and 9 and both reports were finished without the approval stops in the brief.",
+  "Run all rebuilds the notebook once the input files are uploaded to the runtime again. Two full reruns on 11 November reproduced the part A results, with DLinear differing only in the seventh decimal place.",
+  "Part A item 2 was revised by the owner on 11 November after a first rerun: the rule excluding values above 42 was replaced by the Banjul drift window, and everything from Step 6 on was rerun again.",
+  "On 12 November the work resumed on a fresh runtime. Five pinned packages were missing and were installed at the pinned versions. All saved numbers matched summary.md and the part A reference, and no tuning was repeated.",
+  "Rerunning Steps 25 and 26 in that session from the saved prediction files (rounded to five significant digits) rewrote model_scores_pooled.csv and skill_by_station.csv with rounding differences in the fourth or fifth decimal. Both files were restored to their earlier contents, which match the part A reference. A full Run all regenerates the Step 25 and 26 outputs exactly."
+ ],
+ "open_issues": [
+  "The cause of the 0.05 difference from DWR's salinity is unknown.",
+  "All 246 EC equals TDS days fall in test set 1. They were corrected to EC / 0.64 on 11 November. Test set 1 should be scored with and without them.",
+  "Pakaliba: 725 flat water level days stay in by the owner's decision. Leaving them out raises XGBoost skill at lead 14 from 0.150 to 0.251. A sound water level record for Pakaliba from 2016 is a priority for future work.",
+  "Banjul Harbour from February to April 2016 (86 days) is excluded as sensor drift. DWR could confirm the sensor history for that period.",
+  "Bansang's January peak and small upward trend may be sensor behaviour. A question for DWR.",
+  "Fresh stations: no model beats simple baselines at Kuntaur, Bansang or Tendaba. A log target or station rule could be tested.",
+  "Both validation years are normal by flow, 2017/18 at the dry edge of normal, and test set 1 holds one wet and one normal year, so dry year skill stays untested.",
+  "Basse was never validated, and Banjul has only August to October 2016 rows against persistence.",
+  "GloFAS overstates gauged flow by 33.6% for the years checked (to 1989), and low flow by more.",
+  "Discharge for July and August 2026 should be replaced when consolidated GloFAS data appear.",
+  "48 of 670 test set 1 days have discharge above anything in the development period. Tree models cannot extrapolate, so these days should be reported separately.",
+  "The random forest gains at leads 14 and 30 depend on the Banjul drift exclusion. Report them as fragile.",
+  "The old Banjul removal test in Steps 18, 20 and 22 still has no rows to remove. It can be dropped or repurposed like Steps 23 and 24.",
+  "Later tasks: deep sequence models, physics penalty, transfer learning, second input setting, SHAP, warning scores, test sets, and the full record trend rerun."
+ ],
+ "verification": [
+  [
+   "Every step has its Markdown cell with the three column table",
+   "Done, Steps 1 to 28, with Step 25b added in part A and Steps 23b and 24b on 12 November"
+  ],
+  [
+   "No row from test set 1 or test set 2 used in fitting, tuning, screening or scoring",
+   "0 rows from June 2018. Test set 2 never uploaded"
+  ],
+  [
+   "Date split assertion passed in every fold",
+   "8 of 8, and again after restore"
+  ],
+  [
+   "Scalers, imputers, screens and models fitted on training rows only",
+   "Yes, inside each fold and lead"
+  ],
+  [
+   "Timestamp audit shows no future information except target date tide",
+   "Passed, 160 rows and direct checks on 26,428 rows"
+  ],
+  [
+   "Target uses PSS-78 salinity, never DWR's column",
+   "Yes, 0 rows equal DWR's column"
+  ],
+  [
+   "Counts reconcile with fact 15",
+   "-0.43% before part A, explained. 7,645 after the owner's exclusion"
+  ],
+  [
+   "Tuning budget and seeds",
+   "100 trials each for DLinear, random forest and XGBoost, 5 seeds for all models"
+  ],
+  [
+   "Banjul drift sensitivity control",
+   "Main target through the same path gives the saved forecast rows exactly. Seed 42 refits reproduce saved predictions within 0.0005"
+  ],
+  [
+   "Temperature flag",
+   "flag_temp_32_35 marks 60 days. Every other column unchanged, and forecast rows, baselines and predictions are byte identical to the part A reference"
+  ]
+ ],
+ "fig_season": "fig_seasonal_cycle_by_station.png",
+ "fig_front": "fig_front_position.png",
+ "dwr_key": [
+  "Salinity peaks in June or July, then falls quickly once the river rises. Each year the edge of fresh water (0.5 psu) reached about 267 to 300 km from Banjul.",
+  "Four years is too short to say whether salt is advancing inland.",
+  "A machine learning model (XGBoost) forecast salinity 7 to 30 days ahead 9 to 15 percent more accurately than the best simple method, mainly at Ballingho and Kaur. One day ahead, the latest reading remains best.",
+  "The record contains several points where the Department's knowledge is needed. These are listed in this report."
+ ],
+ "dwr_forecast_intro": "Each model was compared with simple reference forecasts, such as carrying today's value forward. The strongest reference was damped persistence, which blends today's value with the normal value for the time of year. Models were trained on earlier years and tested on later ones, so they never saw the data used to score them, though their settings were tuned on those same years.",
+ "dwr_table_head": [
+  "Days ahead",
+  "Today's value carried forward",
+  "Best simple method",
+  "Random forest",
+  "XGBoost"
+ ],
+ "dwr_table": [
+  [
+   "1",
+   "0.37",
+   "0.37",
+   "0.40",
+   "0.40"
+  ],
+  [
+   "7",
+   "1.33",
+   "1.30",
+   "1.31",
+   "1.19"
+  ],
+  [
+   "14",
+   "2.13",
+   "1.87",
+   "1.81",
+   "1.59"
+  ],
+  [
+   "30",
+   "3.62",
+   "2.56",
+   "2.41",
+   "2.30"
+  ]
+ ],
+ "dwr_table_w": [
+  26,
+  40,
+  36,
+  34,
+  34
+ ],
+ "dwr_forecast_points": [
+  "XGBoost was clearly better than the best simple method at 7, 14 and 30 days, and gained most in the August to October flushing period.",
+  "The improvement is mainly at Ballingho and Kaur, the stations where salinity changes most. At Kuntaur, Bansang and Tendaba simple methods were still better, and at Pakaliba the model did not improve on them.",
+  "Both test years had normal river flow, so performance in a dry year is unknown."
+ ]
+}

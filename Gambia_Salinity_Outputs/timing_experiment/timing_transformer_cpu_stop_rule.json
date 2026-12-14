@@ -1,0 +1,8 @@
+{
+ "model": "Transformer",
+ "hardware": "CPU",
+ "status": "interrupted by the stop rule",
+ "started_utc": "2026-12-02 01:28",
+ "interrupted_utc": "2026-12-02 03:13",
+ "note": "warm up, three fold 2 repeats and one fold 1 run not completed within 105 minutes"
+}

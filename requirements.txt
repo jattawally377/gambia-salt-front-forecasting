@@ -1,0 +1,21 @@
+# Exact package versions of the Google Colab runtime that produced the results (Python 3.13.18).
+# torch: the CPU runtime used 2.14.1+cpu and the T4 GPU runtime 2.14.1+cu130. The CPU build is installed with:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+torch==2.14.1
+optuna==5.0.0
+gsw==3.6.23
+pymannkendall==1.4.3
+pyTMD==3.0.9
+matplotlib==3.10.0
+ipython==7.34.0
+reportlab==5.1.0
+pymupdf==2.1
+pillow==11.3.0
+# shap is installed by the first cell without a version pin; the version used for the SHAP values was not recorded.
+# It is needed only to recompute the per row SHAP values, which also needs the DWR records.
+shap

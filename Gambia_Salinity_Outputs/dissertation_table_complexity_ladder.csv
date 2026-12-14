@@ -1,0 +1,9 @@
+Model,Tuning score,Parameters or tree nodes,Training time per fit (s),Inference time per row (ms),Hardware,Tuning study (min)
+Multiple linear regression,–,37,0.03,0.0006,"CPU, 2 threads",–
+Random forest,0.9925,"125,655",11.87,0.0312,"CPU, 2 threads",84
+XGBoost,0.9310,"1,655",1.10,0.0075,"CPU, 2 threads",8
+DLinear,1.0139,"1,692",9.03,0.0004,T4 GPU,31
+GRU,0.9884,"5,477",2.53,0.0012,T4 GPU,123
+LSTM,0.9867,"5,778",2.88,0.0012,T4 GPU,8
+TCN,0.9936,"9,113",4.09,0.0024,T4 GPU,11
+Transformer,0.9797,"51,878",29.21,0.0378,T4 GPU,47

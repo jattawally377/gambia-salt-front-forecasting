@@ -1,0 +1,14 @@
+model,study,role,trials,complete,best objective,study minutes
+"Random forest, with start",rf_common,first study (main),100,83,1.0083359897728454,34.512306933333335
+"Random forest, without start",rf_common_nostart,first study (main),100,54,0.9924712097821822,83.86855005000001
+"XGBoost, with start",xgb_common,first study (main),100,73,1.002771979690223,5.52178025
+"XGBoost, without start",xgb_common_nostart,first study (main),100,89,0.9309513364993698,7.666515700000001
+DLinear,dlinear_e2,first study (main),100,57,1.0138947971461127,31.414657466666664
+DLinear,dlinear_e2_w1,edge rule study (sensitivity),100,48,1.0007028237977766,15.216066516666665
+GRU,gru_e2_l0,first study (main),96,50,0.988435810370466,123.30595755
+GRU,gru_e2_l0_w1,edge rule study (sensitivity),96,33,0.9805037942946158,7.218221783333333
+LSTM,lstm_e2_l0,first study (main),96,58,0.9866668923108858,8.088308466666666
+LSTM,lstm_e2_l0_w1,edge rule study (sensitivity),96,43,0.9842771570532416,4.435686316666666
+TCN,tcn_e2_l0,first study (main),96,32,0.99359562319601,10.872845883333332
+TCN,tcn_e2_l0_w1,edge rule study (sensitivity),96,62,0.9909463953558576,38.58580796666667
+Transformer,transformer_e2_l0,first study (main),96,33,0.9797026950939214,47.242028383333334
